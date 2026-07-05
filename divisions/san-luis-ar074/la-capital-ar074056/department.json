@@ -1,0 +1,47 @@
+{
+  "id": "AR074056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "La Capital",
+    "en": "La Capital",
+    "slug": "la-capital-ar074056"
+  },
+  "code": {
+    "id": "AR074056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR074",
+    "level": 1,
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-ar074"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.331",
+    "lon": "-60.647"
+  },
+  "metadata": {},
+  "source": {}
+}

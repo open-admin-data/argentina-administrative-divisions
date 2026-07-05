@@ -1,0 +1,34 @@
+{
+  "id": "AR002",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Ciudad de Buenos Aires",
+    "en": "Ciudad de Buenos Aires",
+    "slug": "ciudad-de-buenos-aires-ar002"
+  },
+  "code": {
+    "id": "AR002",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 15,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.613",
+    "lon": "-58.446"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/ciudad-de-buenos-aires-ar002/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

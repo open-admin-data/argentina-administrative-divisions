@@ -1,0 +1,47 @@
+{
+  "id": "AR014161",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tercero Arriba",
+    "en": "Tercero Arriba",
+    "slug": "tercero-arriba-ar014161"
+  },
+  "code": {
+    "id": "AR014161",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR014",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ar014"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.257",
+    "lon": "-63.737"
+  },
+  "metadata": {},
+  "source": {}
+}

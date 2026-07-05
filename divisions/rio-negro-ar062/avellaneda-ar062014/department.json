@@ -1,0 +1,47 @@
+{
+  "id": "AR062014",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Avellaneda",
+    "en": "Avellaneda",
+    "slug": "avellaneda-ar062014"
+  },
+  "code": {
+    "id": "AR062014",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR062",
+    "level": 1,
+    "name": {
+      "local": "Río negro",
+      "en": "Rio negro",
+      "slug": "rio-negro-ar062"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.482",
+    "lon": "-63.227"
+  },
+  "metadata": {},
+  "source": {}
+}

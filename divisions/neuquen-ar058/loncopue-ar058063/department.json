@@ -1,0 +1,47 @@
+{
+  "id": "AR058063",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Loncopué",
+    "en": "Loncopue",
+    "slug": "loncopue-ar058063"
+  },
+  "code": {
+    "id": "AR058063",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR058",
+    "level": 1,
+    "name": {
+      "local": "Neuquén",
+      "en": "Neuquen",
+      "slug": "neuquen-ar058"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR058",
+      "level": 1,
+      "name": {
+        "local": "Neuquén",
+        "en": "Neuquen",
+        "slug": "neuquen-ar058"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-38.058",
+    "lon": "-70.185"
+  },
+  "metadata": {},
+  "source": {}
+}

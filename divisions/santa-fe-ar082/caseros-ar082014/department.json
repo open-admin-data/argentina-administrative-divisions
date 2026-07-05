@@ -1,0 +1,47 @@
+{
+  "id": "AR082014",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Caseros",
+    "en": "Caseros",
+    "slug": "caseros-ar082014"
+  },
+  "code": {
+    "id": "AR082014",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR082",
+    "level": 1,
+    "name": {
+      "local": "Santa Fe",
+      "en": "Santa Fe",
+      "slug": "santa-fe-ar082"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.222",
+    "lon": "-61.489"
+  },
+  "metadata": {},
+  "source": {}
+}

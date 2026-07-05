@@ -1,0 +1,47 @@
+{
+  "id": "AR026035",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Futaleufú",
+    "en": "Futaleufu",
+    "slug": "futaleufu-ar026035"
+  },
+  "code": {
+    "id": "AR026035",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR026",
+    "level": 1,
+    "name": {
+      "local": "Chubut",
+      "en": "Chubut",
+      "slug": "chubut-ar026"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-43.199",
+    "lon": "-71.321"
+  },
+  "metadata": {},
+  "source": {}
+}

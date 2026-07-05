@@ -1,0 +1,47 @@
+{
+  "id": "AR006840",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tres de Febrero",
+    "en": "Tres de Febrero",
+    "slug": "tres-de-febrero-ar006840"
+  },
+  "code": {
+    "id": "AR006840",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR006",
+    "level": 1,
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.612",
+    "lon": "-58.559"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,94 @@
+# Misiones — Argentina Administrative Divisions
+
+> 17 departments, 0 localitys
+> Code: AR054
+> Coordinates: -29.112, -59.914
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### 25 de Mayo
+
+Code: AR054119, Coordinates: -32.014, -67.759
+Localitys: 0
+
+### Apostoles
+
+Code: AR054007, Coordinates: -27.854, -55.716
+Localitys: 0
+
+### Cainguás (Cainguas)
+
+Code: AR054014, Coordinates: -27.125, -54.824
+Localitys: 0
+
+### Candelaria
+
+Code: AR054021, Coordinates: -27.446, -55.608
+Localitys: 0
+
+### Capital
+
+Code: AR054028, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### Concepción (Concepcion)
+
+Code: AR054035, Coordinates: -27.907, -55.463
+Localitys: 0
+
+### El Dorado
+
+Code: AR054042, Coordinates: -26.315, -54.423
+Localitys: 0
+
+### General Manuel Belgrano
+
+Code: AR054049, Coordinates: -26, -54.01
+Localitys: 0
+
+### Guaraní (Guarani)
+
+Code: AR054056, Coordinates: -27.026, -54.268
+Localitys: 0
+
+### Iguazú (Iguazu)
+
+Code: AR054063, Coordinates: -25.897, -54.398
+Localitys: 0
+
+### Leandro N. Alem
+
+Code: AR054070, Coordinates: -27.627, -55.381
+Localitys: 0
+
+### Libertador General San Martín (Libertador General San Martin)
+
+Code: AR054077, Coordinates: -32.589, -65.703
+Localitys: 0
+
+### Montecarlo
+
+Code: AR054084, Coordinates: -26.653, -54.565
+Localitys: 0
+
+### Oberá (Obera)
+
+Code: AR054091, Coordinates: -27.445, -55.091
+Localitys: 0
+
+### San Ignacio
+
+Code: AR054098, Coordinates: -27.17, -55.308
+Localitys: 0
+
+### San Javier
+
+Code: AR054105, Coordinates: -30.12, -59.857
+Localitys: 0
+
+### San Pedro
+
+Code: AR054112, Coordinates: -33.784, -59.784
+Localitys: 0
+

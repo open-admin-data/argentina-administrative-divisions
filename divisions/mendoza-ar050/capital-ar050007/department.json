@@ -1,0 +1,47 @@
+{
+  "id": "AR050007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Capital",
+    "en": "Capital",
+    "slug": "capital-ar050007"
+  },
+  "code": {
+    "id": "AR050007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR050",
+    "level": 1,
+    "name": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "slug": "mendoza-ar050"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.83",
+    "lon": "-65.217"
+  },
+  "metadata": {},
+  "source": {}
+}

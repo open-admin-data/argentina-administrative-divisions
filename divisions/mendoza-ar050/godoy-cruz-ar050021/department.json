@@ -1,0 +1,47 @@
+{
+  "id": "AR050021",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Godoy Cruz",
+    "en": "Godoy Cruz",
+    "slug": "godoy-cruz-ar050021"
+  },
+  "code": {
+    "id": "AR050021",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR050",
+    "level": 1,
+    "name": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "slug": "mendoza-ar050"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.928",
+    "lon": "-68.883"
+  },
+  "metadata": {},
+  "source": {}
+}

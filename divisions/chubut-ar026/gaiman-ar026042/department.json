@@ -1,0 +1,47 @@
+{
+  "id": "AR026042",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Gaiman",
+    "en": "Gaiman",
+    "slug": "gaiman-ar026042"
+  },
+  "code": {
+    "id": "AR026042",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR026",
+    "level": 1,
+    "name": {
+      "local": "Chubut",
+      "en": "Chubut",
+      "slug": "chubut-ar026"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-43.323",
+    "lon": "-66.085"
+  },
+  "metadata": {},
+  "source": {}
+}

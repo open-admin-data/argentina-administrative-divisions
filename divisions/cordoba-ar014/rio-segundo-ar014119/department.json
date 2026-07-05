@@ -1,0 +1,47 @@
+{
+  "id": "AR014119",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Río Segundo",
+    "en": "Rio Segundo",
+    "slug": "rio-segundo-ar014119"
+  },
+  "code": {
+    "id": "AR014119",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR014",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ar014"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.717",
+    "lon": "-63.475"
+  },
+  "metadata": {},
+  "source": {}
+}

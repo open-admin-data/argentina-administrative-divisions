@@ -1,0 +1,34 @@
+{
+  "id": "AR078",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Santa Cruz",
+    "en": "Santa Cruz",
+    "slug": "santa-cruz-ar078"
+  },
+  "code": {
+    "id": "AR078",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 7,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-45.481",
+    "lon": "-69.428"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/santa-cruz-ar078/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

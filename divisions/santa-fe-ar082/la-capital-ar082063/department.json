@@ -1,0 +1,47 @@
+{
+  "id": "AR082063",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "La Capital",
+    "en": "La Capital",
+    "slug": "la-capital-ar082063"
+  },
+  "code": {
+    "id": "AR082063",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR082",
+    "level": 1,
+    "name": {
+      "local": "Santa Fe",
+      "en": "Santa Fe",
+      "slug": "santa-fe-ar082"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.331",
+    "lon": "-60.647"
+  },
+  "metadata": {},
+  "source": {}
+}

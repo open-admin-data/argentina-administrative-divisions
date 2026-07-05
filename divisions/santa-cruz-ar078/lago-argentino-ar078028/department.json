@@ -1,0 +1,47 @@
+{
+  "id": "AR078028",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Lago Argentino",
+    "en": "Lago Argentino",
+    "slug": "lago-argentino-ar078028"
+  },
+  "code": {
+    "id": "AR078028",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR078",
+    "level": 1,
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-ar078"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-49.794",
+    "lon": "-72.166"
+  },
+  "metadata": {},
+  "source": {}
+}

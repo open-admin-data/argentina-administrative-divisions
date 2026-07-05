@@ -1,0 +1,47 @@
+{
+  "id": "AR030015",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Concordia",
+    "en": "Concordia",
+    "slug": "concordia-ar030015"
+  },
+  "code": {
+    "id": "AR030015",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR030",
+    "level": 1,
+    "name": {
+      "local": "Entre Ríos",
+      "en": "Entre Rios",
+      "slug": "entre-rios-ar030"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.261",
+    "lon": "-58.194"
+  },
+  "metadata": {},
+  "source": {}
+}

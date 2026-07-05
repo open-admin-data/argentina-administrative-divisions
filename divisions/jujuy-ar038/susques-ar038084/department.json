@@ -1,0 +1,47 @@
+{
+  "id": "AR038084",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Susques",
+    "en": "Susques",
+    "slug": "susques-ar038084"
+  },
+  "code": {
+    "id": "AR038084",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR038",
+    "level": 1,
+    "name": {
+      "local": "Jujuy",
+      "en": "Jujuy",
+      "slug": "jujuy-ar038"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.503",
+    "lon": "-66.717"
+  },
+  "metadata": {},
+  "source": {}
+}

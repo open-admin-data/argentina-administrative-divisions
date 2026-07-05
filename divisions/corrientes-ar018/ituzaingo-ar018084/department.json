@@ -1,0 +1,47 @@
+{
+  "id": "AR018084",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Ituzaingó",
+    "en": "Ituzaingo",
+    "slug": "ituzaingo-ar018084"
+  },
+  "code": {
+    "id": "AR018084",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR018",
+    "level": 1,
+    "name": {
+      "local": "Corrientes",
+      "en": "Corrientes",
+      "slug": "corrientes-ar018"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.635",
+    "lon": "-58.688"
+  },
+  "metadata": {},
+  "source": {}
+}

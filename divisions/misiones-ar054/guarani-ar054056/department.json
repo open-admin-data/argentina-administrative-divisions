@@ -1,0 +1,47 @@
+{
+  "id": "AR054056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Guaraní",
+    "en": "Guarani",
+    "slug": "guarani-ar054056"
+  },
+  "code": {
+    "id": "AR054056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR054",
+    "level": 1,
+    "name": {
+      "local": "Misiones",
+      "en": "Misiones",
+      "slug": "misiones-ar054"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.026",
+    "lon": "-54.268"
+  },
+  "metadata": {},
+  "source": {}
+}

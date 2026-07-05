@@ -1,0 +1,47 @@
+{
+  "id": "AR026028",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Florentino Ameghino",
+    "en": "Florentino Ameghino",
+    "slug": "florentino-ameghino-ar026028"
+  },
+  "code": {
+    "id": "AR026028",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR026",
+    "level": 1,
+    "name": {
+      "local": "Chubut",
+      "en": "Chubut",
+      "slug": "chubut-ar026"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-44.439",
+    "lon": "-66.147"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,34 @@
+{
+  "id": "AR042",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "La Pampa",
+    "en": "La Pampa",
+    "slug": "la-pampa-ar042"
+  },
+  "code": {
+    "id": "AR042",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 22,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.254",
+    "lon": "-64.695"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/la-pampa-ar042/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR090049",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "La Cocha",
+    "en": "La Cocha",
+    "slug": "la-cocha-ar090049"
+  },
+  "code": {
+    "id": "AR090049",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR090",
+    "level": 1,
+    "name": {
+      "local": "Tucumán",
+      "en": "Tucuman",
+      "slug": "tucuman-ar090"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.79",
+    "lon": "-65.598"
+  },
+  "metadata": {},
+  "source": {}
+}

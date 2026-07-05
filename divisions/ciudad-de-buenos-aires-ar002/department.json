@@ -1,0 +1,707 @@
+[
+  {
+    "id": "AR002007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 1",
+      "en": "Comuna 1",
+      "slug": "comuna-1-ar002007"
+    },
+    "code": {
+      "id": "AR002007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.609",
+      "lon": "-58.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 10",
+      "en": "Comuna 10",
+      "slug": "comuna-10-ar002070"
+    },
+    "code": {
+      "id": "AR002070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.628",
+      "lon": "-58.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 11",
+      "en": "Comuna 11",
+      "slug": "comuna-11-ar002077"
+    },
+    "code": {
+      "id": "AR002077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.602",
+      "lon": "-58.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 12",
+      "en": "Comuna 12",
+      "slug": "comuna-12-ar002084"
+    },
+    "code": {
+      "id": "AR002084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.566",
+      "lon": "-58.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 13",
+      "en": "Comuna 13",
+      "slug": "comuna-13-ar002091"
+    },
+    "code": {
+      "id": "AR002091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.554",
+      "lon": "-58.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 14",
+      "en": "Comuna 14",
+      "slug": "comuna-14-ar002098"
+    },
+    "code": {
+      "id": "AR002098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.574",
+      "lon": "-58.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 15",
+      "en": "Comuna 15",
+      "slug": "comuna-15-ar002105"
+    },
+    "code": {
+      "id": "AR002105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.591",
+      "lon": "-58.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 2",
+      "en": "Comuna 2",
+      "slug": "comuna-2-ar002014"
+    },
+    "code": {
+      "id": "AR002014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.59",
+      "lon": "-58.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 3",
+      "en": "Comuna 3",
+      "slug": "comuna-3-ar002021"
+    },
+    "code": {
+      "id": "AR002021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.614",
+      "lon": "-58.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 4",
+      "en": "Comuna 4",
+      "slug": "comuna-4-ar002028"
+    },
+    "code": {
+      "id": "AR002028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.647",
+      "lon": "-58.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 5",
+      "en": "Comuna 5",
+      "slug": "comuna-5-ar002035"
+    },
+    "code": {
+      "id": "AR002035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.617",
+      "lon": "-58.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 6",
+      "en": "Comuna 6",
+      "slug": "comuna-6-ar002042"
+    },
+    "code": {
+      "id": "AR002042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.618",
+      "lon": "-58.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 7",
+      "en": "Comuna 7",
+      "slug": "comuna-7-ar002049"
+    },
+    "code": {
+      "id": "AR002049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.641",
+      "lon": "-58.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 8",
+      "en": "Comuna 8",
+      "slug": "comuna-8-ar002056"
+    },
+    "code": {
+      "id": "AR002056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.678",
+      "lon": "-58.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR002063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comuna 9",
+      "en": "Comuna 9",
+      "slug": "comuna-9-ar002063"
+    },
+    "code": {
+      "id": "AR002063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR002",
+        "level": 1,
+        "name": {
+          "local": "Ciudad de Buenos Aires",
+          "en": "Ciudad de Buenos Aires",
+          "slug": "ciudad-de-buenos-aires-ar002"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.658",
+      "lon": "-58.504"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

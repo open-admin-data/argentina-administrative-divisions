@@ -1,0 +1,144 @@
+# Santiago del Estero — Argentina Administrative Divisions
+
+> 27 departments, 0 localitys
+> Code: AR086
+> Coordinates: -30.023, -63.957
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Aguirre
+
+Code: AR086007, Coordinates: -29.435, -62.417
+Localitys: 0
+
+### Alberdi
+
+Code: AR086014, Coordinates: -26.54, -62.711
+Localitys: 0
+
+### Atamisqui
+
+Code: AR086021, Coordinates: -28.67, -63.906
+Localitys: 0
+
+### Avellaneda
+
+Code: AR086028, Coordinates: -28.482, -63.227
+Localitys: 0
+
+### Banda
+
+Code: AR086035, Coordinates: -27.457, -64.206
+Localitys: 0
+
+### Belgrano
+
+Code: AR086042, Coordinates: -29.102, -62.141
+Localitys: 0
+
+### Capital
+
+Code: AR086049, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### Choya
+
+Code: AR086063, Coordinates: -28.549, -64.859
+Localitys: 0
+
+### Copo
+
+Code: AR086056, Coordinates: -25.951, -62.743
+Localitys: 0
+
+### Figueroa
+
+Code: AR086070, Coordinates: -27.326, -63.551
+Localitys: 0
+
+### General Taboada
+
+Code: AR086077, Coordinates: -28.609, -62.341
+Localitys: 0
+
+### Guasayán (Guasayan)
+
+Code: AR086084, Coordinates: -27.969, -64.874
+Localitys: 0
+
+### Jiménez (Jimenez)
+
+Code: AR086091, Coordinates: -26.918, -64.402
+Localitys: 0
+
+### Juan F. Ibarra
+
+Code: AR086098, Coordinates: -28.075, -62.543
+Localitys: 0
+
+### Loreto
+
+Code: AR086105, Coordinates: -28.559, -64.372
+Localitys: 0
+
+### Mitre
+
+Code: AR086112, Coordinates: -29.485, -62.769
+Localitys: 0
+
+### Moreno
+
+Code: AR086119, Coordinates: -27.3, -62.458
+Localitys: 0
+
+### Ojo de agua
+
+Code: AR086126, Coordinates: -29.235, -64.044
+Localitys: 0
+
+### Pelegrini
+
+Code: AR086133, Coordinates: -30.023, -63.957
+Localitys: 0
+
+### Quebrachos
+
+Code: AR086140, Coordinates: -29.389, -63.329
+Localitys: 0
+
+### Río Hondo (Rio Hondo)
+
+Code: AR086147, Coordinates: -27.476, -64.78
+Localitys: 0
+
+### Rivadavia
+
+Code: AR086154, Coordinates: -29.989, -62.317
+Localitys: 0
+
+### Robles
+
+Code: AR086161, Coordinates: -27.85, -63.875
+Localitys: 0
+
+### Salavina
+
+Code: AR086168, Coordinates: -28.883, -63.332
+Localitys: 0
+
+### San Martín (San Martin)
+
+Code: AR086175, Coordinates: -28.194, -63.825
+Localitys: 0
+
+### Sarmiento
+
+Code: AR086182, Coordinates: -28.037, -63.51
+Localitys: 0
+
+### Silípica (Silipica)
+
+Code: AR086189, Coordinates: -28.209, -64.278
+Localitys: 0
+

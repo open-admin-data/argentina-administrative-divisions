@@ -1,0 +1,47 @@
+{
+  "id": "AR026084",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Río Senguer",
+    "en": "Rio Senguer",
+    "slug": "rio-senguer-ar026084"
+  },
+  "code": {
+    "id": "AR026084",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR026",
+    "level": 1,
+    "name": {
+      "local": "Chubut",
+      "en": "Chubut",
+      "slug": "chubut-ar026"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-45.333",
+    "lon": "-70.64"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR010070",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "La Paz",
+    "en": "La Paz",
+    "slug": "la-paz-ar010070"
+  },
+  "code": {
+    "id": "AR010070",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR010",
+    "level": 1,
+    "name": {
+      "local": "Catamarca",
+      "en": "Catamarca",
+      "slug": "catamarca-ar010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.753",
+    "lon": "-67.24"
+  },
+  "metadata": {},
+  "source": {}
+}

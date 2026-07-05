@@ -1,0 +1,47 @@
+{
+  "id": "AR010056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "El Alto",
+    "en": "El Alto",
+    "slug": "el-alto-ar010056"
+  },
+  "code": {
+    "id": "AR010056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR010",
+    "level": 1,
+    "name": {
+      "local": "Catamarca",
+      "en": "Catamarca",
+      "slug": "catamarca-ar010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.421",
+    "lon": "-65.364"
+  },
+  "metadata": {},
+  "source": {}
+}

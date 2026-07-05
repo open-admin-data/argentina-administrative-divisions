@@ -1,0 +1,47 @@
+{
+  "id": "AR062077",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "San Antonio",
+    "en": "San Antonio",
+    "slug": "san-antonio-ar062077"
+  },
+  "code": {
+    "id": "AR062077",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR062",
+    "level": 1,
+    "name": {
+      "local": "Río negro",
+      "en": "Rio negro",
+      "slug": "rio-negro-ar062"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-40.722",
+    "lon": "-65.441"
+  },
+  "metadata": {},
+  "source": {}
+}

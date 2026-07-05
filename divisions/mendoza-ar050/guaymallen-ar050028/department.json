@@ -1,0 +1,47 @@
+{
+  "id": "AR050028",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Guaymallén",
+    "en": "Guaymallen",
+    "slug": "guaymallen-ar050028"
+  },
+  "code": {
+    "id": "AR050028",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR050",
+    "level": 1,
+    "name": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "slug": "mendoza-ar050"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.894",
+    "lon": "-68.721"
+  },
+  "metadata": {},
+  "source": {}
+}

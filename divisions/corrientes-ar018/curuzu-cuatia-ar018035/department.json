@@ -1,0 +1,47 @@
+{
+  "id": "AR018035",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Curuzú Cuatiá",
+    "en": "Curuzu Cuatia",
+    "slug": "curuzu-cuatia-ar018035"
+  },
+  "code": {
+    "id": "AR018035",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR018",
+    "level": 1,
+    "name": {
+      "local": "Corrientes",
+      "en": "Corrientes",
+      "slug": "corrientes-ar018"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.651",
+    "lon": "-58.278"
+  },
+  "metadata": {},
+  "source": {}
+}

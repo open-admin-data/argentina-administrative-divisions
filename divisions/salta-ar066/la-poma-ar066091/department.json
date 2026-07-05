@@ -1,0 +1,47 @@
+{
+  "id": "AR066091",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "La Poma",
+    "en": "La Poma",
+    "slug": "la-poma-ar066091"
+  },
+  "code": {
+    "id": "AR066091",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR066",
+    "level": 1,
+    "name": {
+      "local": "Salta",
+      "en": "Salta",
+      "slug": "salta-ar066"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.766",
+    "lon": "-66.186"
+  },
+  "metadata": {},
+  "source": {}
+}

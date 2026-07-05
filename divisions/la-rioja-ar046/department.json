@@ -1,0 +1,848 @@
+[
+  {
+    "id": "AR046007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Arauco",
+      "en": "Arauco",
+      "slug": "arauco-ar046007"
+    },
+    "code": {
+      "id": "AR046007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.489",
+      "lon": "-66.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar046014"
+    },
+    "code": {
+      "id": "AR046014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Castro Barros",
+      "en": "Castro Barros",
+      "slug": "castro-barros-ar046021"
+    },
+    "code": {
+      "id": "AR046021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.84",
+      "lon": "-66.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chamical",
+      "en": "Chamical",
+      "slug": "chamical-ar046035"
+    },
+    "code": {
+      "id": "AR046035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.144",
+      "lon": "-65.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chilecito",
+      "en": "Chilecito",
+      "slug": "chilecito-ar046042"
+    },
+    "code": {
+      "id": "AR046042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.4",
+      "lon": "-67.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Coronel Felipe Varela",
+      "en": "Coronel Felipe Varela",
+      "slug": "coronel-felipe-varela-ar046028"
+    },
+    "code": {
+      "id": "AR046028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.444",
+      "lon": "-68.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Famatina",
+      "en": "Famatina",
+      "slug": "famatina-ar046049"
+    },
+    "code": {
+      "id": "AR046049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.695",
+      "lon": "-67.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Angel V. Peñaloza",
+      "en": "General Angel V. Penaloza",
+      "slug": "general-angel-v-penaloza-ar046056"
+    },
+    "code": {
+      "id": "AR046056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.086",
+      "lon": "-64.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Belgrano",
+      "en": "General Belgrano",
+      "slug": "general-belgrano-ar046063"
+    },
+    "code": {
+      "id": "AR046063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.57",
+      "lon": "-65.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Juan F.Quiroga",
+      "en": "General Juan F.Quiroga",
+      "slug": "general-juan-f-quiroga-ar046070"
+    },
+    "code": {
+      "id": "AR046070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.837",
+      "lon": "-66.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Lamadrid",
+      "en": "General Lamadrid",
+      "slug": "general-lamadrid-ar046077"
+    },
+    "code": {
+      "id": "AR046077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.832",
+      "lon": "-68.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Ocampo",
+      "en": "General Ocampo",
+      "slug": "general-ocampo-ar046084"
+    },
+    "code": {
+      "id": "AR046084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.01",
+      "lon": "-66.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General San Martín",
+      "en": "General San Martin",
+      "slug": "general-san-martin-ar046091"
+    },
+    "code": {
+      "id": "AR046091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.6",
+      "lon": "-66.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ar046105"
+    },
+    "code": {
+      "id": "AR046105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.161",
+      "lon": "-67.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rosario Vera Peñaloza",
+      "en": "Rosario Vera Penaloza",
+      "slug": "rosario-vera-penaloza-ar046112"
+    },
+    "code": {
+      "id": "AR046112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.086",
+      "lon": "-64.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Blas de los Sauces",
+      "en": "San Blas de los Sauces",
+      "slug": "san-blas-de-los-sauces-ar046119"
+    },
+    "code": {
+      "id": "AR046119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.512",
+      "lon": "-67.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Sanagasta",
+      "en": "Sanagasta",
+      "slug": "sanagasta-ar046126"
+    },
+    "code": {
+      "id": "AR046126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.17",
+      "lon": "-67.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR046098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Vinchina",
+      "en": "Vinchina",
+      "slug": "vinchina-ar046098"
+    },
+    "code": {
+      "id": "AR046098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR046",
+        "level": 1,
+        "name": {
+          "local": "La Rioja",
+          "en": "La Rioja",
+          "slug": "la-rioja-ar046"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.331",
+      "lon": "-68.525"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

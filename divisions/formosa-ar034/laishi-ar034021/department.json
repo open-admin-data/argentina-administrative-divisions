@@ -1,0 +1,47 @@
+{
+  "id": "AR034021",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Laishi",
+    "en": "Laishi",
+    "slug": "laishi-ar034021"
+  },
+  "code": {
+    "id": "AR034021",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR034",
+    "level": 1,
+    "name": {
+      "local": "Formosa",
+      "en": "Formosa",
+      "slug": "formosa-ar034"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.553",
+    "lon": "-58.426"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR006175",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Colón",
+    "en": "Colon",
+    "slug": "colon-ar006175"
+  },
+  "code": {
+    "id": "AR006175",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR006",
+    "level": 1,
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.017",
+    "lon": "-58.369"
+  },
+  "metadata": {},
+  "source": {}
+}

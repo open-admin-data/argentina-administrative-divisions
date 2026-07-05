@@ -1,0 +1,47 @@
+{
+  "id": "AR066105",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Los Andes",
+    "en": "Los Andes",
+    "slug": "los-andes-ar066105"
+  },
+  "code": {
+    "id": "AR066105",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR066",
+    "level": 1,
+    "name": {
+      "local": "Salta",
+      "en": "Salta",
+      "slug": "salta-ar066"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.64",
+    "lon": "-67.34"
+  },
+  "metadata": {},
+  "source": {}
+}

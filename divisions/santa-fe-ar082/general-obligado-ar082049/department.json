@@ -1,0 +1,47 @@
+{
+  "id": "AR082049",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "General Obligado",
+    "en": "General Obligado",
+    "slug": "general-obligado-ar082049"
+  },
+  "code": {
+    "id": "AR082049",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR082",
+    "level": 1,
+    "name": {
+      "local": "Santa Fe",
+      "en": "Santa Fe",
+      "slug": "santa-fe-ar082"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.643",
+    "lon": "-59.467"
+  },
+  "metadata": {},
+  "source": {}
+}

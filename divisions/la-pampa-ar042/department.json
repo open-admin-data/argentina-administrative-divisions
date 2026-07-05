@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "AR042007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Atreuco",
+      "en": "Atreuco",
+      "slug": "atreuco-ar042007"
+    },
+    "code": {
+      "id": "AR042007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.038",
+      "lon": "-63.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Caleu Caleu",
+      "en": "Caleu Caleu",
+      "slug": "caleu-caleu-ar042014"
+    },
+    "code": {
+      "id": "AR042014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.648",
+      "lon": "-63.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar042021"
+    },
+    "code": {
+      "id": "AR042021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Catriló",
+      "en": "Catrilo",
+      "slug": "catrilo-ar042028"
+    },
+    "code": {
+      "id": "AR042028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.585",
+      "lon": "-63.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chalileo",
+      "en": "Chalileo",
+      "slug": "chalileo-ar042049"
+    },
+    "code": {
+      "id": "AR042049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.395",
+      "lon": "-66.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chapaleufú",
+      "en": "Chapaleufu",
+      "slug": "chapaleufu-ar042056"
+    },
+    "code": {
+      "id": "AR042056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.23",
+      "lon": "-63.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chical Có",
+      "en": "Chical Co",
+      "slug": "chical-co-ar042063"
+    },
+    "code": {
+      "id": "AR042063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.405",
+      "lon": "-67.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Conhelo",
+      "en": "Conhelo",
+      "slug": "conhelo-ar042035"
+    },
+    "code": {
+      "id": "AR042035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.04",
+      "lon": "-64.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Curacó",
+      "en": "Curaco",
+      "slug": "curaco-ar042042"
+    },
+    "code": {
+      "id": "AR042042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.215",
+      "lon": "-66.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Guatraché",
+      "en": "Guatrache",
+      "slug": "guatrache-ar042070"
+    },
+    "code": {
+      "id": "AR042070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.494",
+      "lon": "-63.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Hucal",
+      "en": "Hucal",
+      "slug": "hucal-ar042077"
+    },
+    "code": {
+      "id": "AR042077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.992",
+      "lon": "-63.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lihuel Calel",
+      "en": "Lihuel Calel",
+      "slug": "lihuel-calel-ar042084"
+    },
+    "code": {
+      "id": "AR042084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.26",
+      "lon": "-65.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Limay Mahuida",
+      "en": "Limay Mahuida",
+      "slug": "limay-mahuida-ar042091"
+    },
+    "code": {
+      "id": "AR042091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.245",
+      "lon": "-66.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Loventué",
+      "en": "Loventue",
+      "slug": "loventue-ar042098"
+    },
+    "code": {
+      "id": "AR042098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.489",
+      "lon": "-65.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Maracó",
+      "en": "Maraco",
+      "slug": "maraco-ar042105"
+    },
+    "code": {
+      "id": "AR042105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.685",
+      "lon": "-63.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Puelén",
+      "en": "Puelen",
+      "slug": "puelen-ar042112"
+    },
+    "code": {
+      "id": "AR042112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.257",
+      "lon": "-67.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Quemú Quemú",
+      "en": "Quemu Quemu",
+      "slug": "quemu-quemu-ar042119"
+    },
+    "code": {
+      "id": "AR042119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.136",
+      "lon": "-63.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rancul",
+      "en": "Rancul",
+      "slug": "rancul-ar042126"
+    },
+    "code": {
+      "id": "AR042126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.405",
+      "lon": "-64.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042133",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Realicó",
+      "en": "Realico",
+      "slug": "realico-ar042133"
+    },
+    "code": {
+      "id": "AR042133",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.23",
+      "lon": "-64.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042140",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Toay",
+      "en": "Toay",
+      "slug": "toay-ar042140"
+    },
+    "code": {
+      "id": "AR042140",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.707",
+      "lon": "-64.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042147",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Trenel",
+      "en": "Trenel",
+      "slug": "trenel-ar042147"
+    },
+    "code": {
+      "id": "AR042147",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.642",
+      "lon": "-64.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR042154",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Utracán",
+      "en": "Utracan",
+      "slug": "utracan-ar042154"
+    },
+    "code": {
+      "id": "AR042154",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR042",
+        "level": 1,
+        "name": {
+          "local": "La Pampa",
+          "en": "La Pampa",
+          "slug": "la-pampa-ar042"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.346",
+      "lon": "-65.07"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

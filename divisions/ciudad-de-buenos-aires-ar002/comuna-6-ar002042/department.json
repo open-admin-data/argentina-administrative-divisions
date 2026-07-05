@@ -1,0 +1,47 @@
+{
+  "id": "AR002042",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Comuna 6",
+    "en": "Comuna 6",
+    "slug": "comuna-6-ar002042"
+  },
+  "code": {
+    "id": "AR002042",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR002",
+    "level": 1,
+    "name": {
+      "local": "Ciudad de Buenos Aires",
+      "en": "Ciudad de Buenos Aires",
+      "slug": "ciudad-de-buenos-aires-ar002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.618",
+    "lon": "-58.443"
+  },
+  "metadata": {},
+  "source": {}
+}

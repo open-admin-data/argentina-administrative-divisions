@@ -1,0 +1,47 @@
+{
+  "id": "AR014126",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "San Alberto",
+    "en": "San Alberto",
+    "slug": "san-alberto-ar014126"
+  },
+  "code": {
+    "id": "AR014126",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR014",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ar014"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.683",
+    "lon": "-65.027"
+  },
+  "metadata": {},
+  "source": {}
+}

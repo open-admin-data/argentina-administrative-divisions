@@ -1,0 +1,47 @@
+{
+  "id": "AR090119",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Yerba Buena",
+    "en": "Yerba Buena",
+    "slug": "yerba-buena-ar090119"
+  },
+  "code": {
+    "id": "AR090119",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR090",
+    "level": 1,
+    "name": {
+      "local": "Tucumán",
+      "en": "Tucuman",
+      "slug": "tucuman-ar090"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.783",
+    "lon": "-65.32"
+  },
+  "metadata": {},
+  "source": {}
+}

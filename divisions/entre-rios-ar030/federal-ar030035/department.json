@@ -1,0 +1,47 @@
+{
+  "id": "AR030035",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Federal",
+    "en": "Federal",
+    "slug": "federal-ar030035"
+  },
+  "code": {
+    "id": "AR030035",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR030",
+    "level": 1,
+    "name": {
+      "local": "Entre Ríos",
+      "en": "Entre Rios",
+      "slug": "entre-rios-ar030"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.924",
+    "lon": "-58.85"
+  },
+  "metadata": {},
+  "source": {}
+}

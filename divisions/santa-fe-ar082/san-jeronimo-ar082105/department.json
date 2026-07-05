@@ -1,0 +1,47 @@
+{
+  "id": "AR082105",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "San Jerónimo",
+    "en": "San Jeronimo",
+    "slug": "san-jeronimo-ar082105"
+  },
+  "code": {
+    "id": "AR082105",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR082",
+    "level": 1,
+    "name": {
+      "local": "Santa Fe",
+      "en": "Santa Fe",
+      "slug": "santa-fe-ar082"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.153",
+    "lon": "-61.056"
+  },
+  "metadata": {},
+  "source": {}
+}

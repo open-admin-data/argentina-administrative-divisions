@@ -1,0 +1,47 @@
+{
+  "id": "AR050126",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tupungato",
+    "en": "Tupungato",
+    "slug": "tupungato-ar050126"
+  },
+  "code": {
+    "id": "AR050126",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR050",
+    "level": 1,
+    "name": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "slug": "mendoza-ar050"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.264",
+    "lon": "-69.309"
+  },
+  "metadata": {},
+  "source": {}
+}

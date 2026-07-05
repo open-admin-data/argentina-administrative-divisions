@@ -1,0 +1,47 @@
+{
+  "id": "AR070035",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Caucete",
+    "en": "Caucete",
+    "slug": "caucete-ar070035"
+  },
+  "code": {
+    "id": "AR070035",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR070",
+    "level": 1,
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ar070"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.49",
+    "lon": "-67.626"
+  },
+  "metadata": {},
+  "source": {}
+}

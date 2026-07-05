@@ -1,0 +1,679 @@
+# Buenos Aires — Argentina Administrative Divisions
+
+> 134 departments, 0 localitys
+> Code: AR006
+> Coordinates: -34.479, -60.536
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### 25 de Mayo
+
+Code: AR006854, Coordinates: -32.014, -67.759
+Localitys: 0
+
+### 9 de Julio
+
+Code: AR006588, Coordinates: -28.835, -61.398
+Localitys: 0
+
+### Adolfo Alsina
+
+Code: AR006007, Coordinates: -37.18, -63.06
+Localitys: 0
+
+### Adolfo Gonzáles Chaves (Adolfo Gonzales Chaves)
+
+Code: AR006014, Coordinates: -37.935, -60.24
+Localitys: 0
+
+### Alberti
+
+Code: AR006021, Coordinates: -35.036, -60.283
+Localitys: 0
+
+### Almirante Brown
+
+Code: AR006028, Coordinates: -34.84, -58.368
+Localitys: 0
+
+### Arrecifes
+
+Code: AR006077, Coordinates: -33.979, -60.066
+Localitys: 0
+
+### Avellaneda
+
+Code: AR006035, Coordinates: -28.482, -63.227
+Localitys: 0
+
+### Ayacucho
+
+Code: AR006042, Coordinates: -37.039, -58.561
+Localitys: 0
+
+### Azul
+
+Code: AR006049, Coordinates: -36.805, -59.688
+Localitys: 0
+
+### Bahía Blanca (Bahia Blanca)
+
+Code: AR006056, Coordinates: -38.622, -62.216
+Localitys: 0
+
+### Balcarce
+
+Code: AR006063, Coordinates: -37.751, -58.264
+Localitys: 0
+
+### Baradero
+
+Code: AR006070, Coordinates: -33.949, -59.489
+Localitys: 0
+
+### Benito Juárez (Benito Juarez)
+
+Code: AR006084, Coordinates: -37.606, -59.73
+Localitys: 0
+
+### Berazategui
+
+Code: AR006091, Coordinates: -34.805, -58.144
+Localitys: 0
+
+### Berisso
+
+Code: AR006098, Coordinates: -34.904, -57.835
+Localitys: 0
+
+### Bolívar (Bolivar)
+
+Code: AR006105, Coordinates: -36.319, -61.159
+Localitys: 0
+
+### Bragado
+
+Code: AR006112, Coordinates: -35.125, -60.6
+Localitys: 0
+
+### Brandsen
+
+Code: AR006119, Coordinates: -35.222, -58.203
+Localitys: 0
+
+### Campana
+
+Code: AR006126, Coordinates: -34.16, -58.88
+Localitys: 0
+
+### Cañuelas (Canuelas)
+
+Code: AR006134, Coordinates: -34.479, -60.536
+Localitys: 0
+
+### Capitán Sarmiento (Capitan Sarmiento)
+
+Code: AR006140, Coordinates: -34.153, -59.852
+Localitys: 0
+
+### Carlos Casares
+
+Code: AR006147, Coordinates: -35.809, -61.312
+Localitys: 0
+
+### Carlos Tejedor
+
+Code: AR006154, Coordinates: -35.384, -62.422
+Localitys: 0
+
+### Carmen de Areco
+
+Code: AR006161, Coordinates: -34.397, -59.885
+Localitys: 0
+
+### Castelli
+
+Code: AR006168, Coordinates: -35.985, -57.516
+Localitys: 0
+
+### Chacabuco
+
+Code: AR006210, Coordinates: -32.718, -65.157
+Localitys: 0
+
+### Chascomús (Chascomus)
+
+Code: AR006218, Coordinates: -35.677, -57.902
+Localitys: 0
+
+### Chivilcoy
+
+Code: AR006224, Coordinates: -34.905, -59.983
+Localitys: 0
+
+### Colón (Colon)
+
+Code: AR006175, Coordinates: -32.017, -58.369
+Localitys: 0
+
+### Coronel de Marina L. Rosales
+
+Code: AR006182, Coordinates: -34.479, -60.536
+Localitys: 0
+
+### Coronel Dorrego
+
+Code: AR006189, Coordinates: -38.621, -61.094
+Localitys: 0
+
+### Coronel Pringles
+
+Code: AR006196, Coordinates: -38.083, -61.303
+Localitys: 0
+
+### Coronel Suárez (Coronel Suarez)
+
+Code: AR006203, Coordinates: -37.536, -61.882
+Localitys: 0
+
+### Daireaux
+
+Code: AR006231, Coordinates: -36.69, -61.851
+Localitys: 0
+
+### Dolores
+
+Code: AR006238, Coordinates: -36.43, -57.611
+Localitys: 0
+
+### Ensenada
+
+Code: AR006245, Coordinates: -34.839, -57.991
+Localitys: 0
+
+### Escobar
+
+Code: AR006252, Coordinates: -34.345, -58.773
+Localitys: 0
+
+### Esteban Echeverría (Esteban Echeverria)
+
+Code: AR006260, Coordinates: -34.832, -58.477
+Localitys: 0
+
+### Exaltación de la Cruz (Exaltacion de la Cruz)
+
+Code: AR006266, Coordinates: -34.314, -59.12
+Localitys: 0
+
+### Ezeiza
+
+Code: AR006270, Coordinates: -34.874, -58.571
+Localitys: 0
+
+### Florencio Varela
+
+Code: AR006274, Coordinates: -34.854, -58.246
+Localitys: 0
+
+### Florentino Ameghino
+
+Code: AR006277, Coordinates: -44.439, -66.147
+Localitys: 0
+
+### General Alvarado
+
+Code: AR006280, Coordinates: -38.203, -58.077
+Localitys: 0
+
+### General Alvear
+
+Code: AR006287, Coordinates: -36.023, -60.223
+Localitys: 0
+
+### General Arenales
+
+Code: AR006294, Coordinates: -34.25, -61.29
+Localitys: 0
+
+### General Belgrano
+
+Code: AR006301, Coordinates: -30.57, -65.923
+Localitys: 0
+
+### General Guido
+
+Code: AR006308, Coordinates: -36.667, -57.971
+Localitys: 0
+
+### General Juan Madariaga
+
+Code: AR006315, Coordinates: -37.21, -57.237
+Localitys: 0
+
+### General La Madrid
+
+Code: AR006322, Coordinates: -28.832, -68.711
+Localitys: 0
+
+### General Las Heras
+
+Code: AR006329, Coordinates: -34.905, -58.995
+Localitys: 0
+
+### General Lavalle
+
+Code: AR006336, Coordinates: -36.636, -56.948
+Localitys: 0
+
+### General Paz
+
+Code: AR006343, Coordinates: -27.689, -57.815
+Localitys: 0
+
+### General Pinto
+
+Code: AR006351, Coordinates: -34.693, -62.033
+Localitys: 0
+
+### General Pueyrredón (General Pueyrredon)
+
+Code: AR006357, Coordinates: -37.955, -57.703
+Localitys: 0
+
+### General Rodríguez (General Rodriguez)
+
+Code: AR006364, Coordinates: -34.66, -58.997
+Localitys: 0
+
+### General San Martín (General San Martin)
+
+Code: AR006371, Coordinates: -31.6, -66.022
+Localitys: 0
+
+### General Viamonte
+
+Code: AR006385, Coordinates: -35.009, -61.027
+Localitys: 0
+
+### General Villegas
+
+Code: AR006392, Coordinates: -34.772, -62.994
+Localitys: 0
+
+### Guaminí (Guamini)
+
+Code: AR006399, Coordinates: -36.894, -62.41
+Localitys: 0
+
+### Hipólito Yrigoyen (Hipolito Yrigoyen)
+
+Code: AR006406, Coordinates: -36.281, -61.665
+Localitys: 0
+
+### Hurlingham
+
+Code: AR006408, Coordinates: -34.598, -58.649
+Localitys: 0
+
+### Ituzaingó (Ituzaingo)
+
+Code: AR006410, Coordinates: -34.635, -58.688
+Localitys: 0
+
+### José C. Paz (Jose C. Paz)
+
+Code: AR006412, Coordinates: -34.516, -58.777
+Localitys: 0
+
+### Junín (Junin)
+
+Code: AR006413, Coordinates: -33.124, -68.458
+Localitys: 0
+
+### La Costa
+
+Code: AR006420, Coordinates: -36.913, -56.718
+Localitys: 0
+
+### La Matanza
+
+Code: AR006427, Coordinates: -34.705, -58.573
+Localitys: 0
+
+### La Plata
+
+Code: AR006441, Coordinates: -35.015, -57.999
+Localitys: 0
+
+### Lanús (Lanus)
+
+Code: AR006434, Coordinates: -34.706, -58.403
+Localitys: 0
+
+### Laprida
+
+Code: AR006448, Coordinates: -37.524, -60.693
+Localitys: 0
+
+### Las Flores
+
+Code: AR006455, Coordinates: -36.01, -59.176
+Localitys: 0
+
+### Leandro N. Alem
+
+Code: AR006462, Coordinates: -27.627, -55.381
+Localitys: 0
+
+### Lincoln
+
+Code: AR006469, Coordinates: -35.143, -61.691
+Localitys: 0
+
+### Lobería (Loberia)
+
+Code: AR006476, Coordinates: -38.101, -58.701
+Localitys: 0
+
+### Lobos
+
+Code: AR006483, Coordinates: -35.221, -59.14
+Localitys: 0
+
+### Lomas de Zamora
+
+Code: AR006490, Coordinates: -34.762, -58.43
+Localitys: 0
+
+### Luján (Lujan)
+
+Code: AR006497, Coordinates: -34.554, -59.175
+Localitys: 0
+
+### Magdalena
+
+Code: AR006505, Coordinates: -35.122, -57.685
+Localitys: 0
+
+### Maipú (Maipu)
+
+Code: AR006511, Coordinates: -26.338, -60.417
+Localitys: 0
+
+### Malvinas Argentinas
+
+Code: AR006515, Coordinates: -34.487, -58.711
+Localitys: 0
+
+### Mar Chiquita
+
+Code: AR006518, Coordinates: -37.469, -57.675
+Localitys: 0
+
+### Marcos Paz
+
+Code: AR006525, Coordinates: -34.802, -58.837
+Localitys: 0
+
+### Mercedes
+
+Code: AR006532, Coordinates: -34.695, -59.403
+Localitys: 0
+
+### Merlo
+
+Code: AR006539, Coordinates: -34.709, -58.74
+Localitys: 0
+
+### Monte
+
+Code: AR006547, Coordinates: -35.503, -58.748
+Localitys: 0
+
+### Monte Hermoso
+
+Code: AR006553, Coordinates: -38.971, -61.294
+Localitys: 0
+
+### Moreno
+
+Code: AR006560, Coordinates: -27.3, -62.458
+Localitys: 0
+
+### Morón (Moron)
+
+Code: AR006568, Coordinates: -34.658, -58.63
+Localitys: 0
+
+### Navarro
+
+Code: AR006574, Coordinates: -35.025, -59.436
+Localitys: 0
+
+### Necochea
+
+Code: AR006581, Coordinates: -38.435, -59.071
+Localitys: 0
+
+### Olavarría (Olavarria)
+
+Code: AR006595, Coordinates: -36.772, -60.671
+Localitys: 0
+
+### Patagones
+
+Code: AR006602, Coordinates: -40.184, -62.92
+Localitys: 0
+
+### Pehuajó (Pehuajo)
+
+Code: AR006609, Coordinates: -35.881, -61.935
+Localitys: 0
+
+### Pellegrini
+
+Code: AR006616, Coordinates: -26.305, -64.125
+Localitys: 0
+
+### Pergamino
+
+Code: AR006623, Coordinates: -33.875, -60.538
+Localitys: 0
+
+### Pila
+
+Code: AR006630, Coordinates: -36.217, -58.334
+Localitys: 0
+
+### Pilar
+
+Code: AR006638, Coordinates: -34.465, -58.89
+Localitys: 0
+
+### Pinamar
+
+Code: AR006644, Coordinates: -37.124, -56.883
+Localitys: 0
+
+### Presidente Perón (Presidente Peron)
+
+Code: AR006648, Coordinates: -34.939, -58.425
+Localitys: 0
+
+### Puán (Puan)
+
+Code: AR006651, Coordinates: -38.091, -63.09
+Localitys: 0
+
+### Punta Indio
+
+Code: AR006655, Coordinates: -35.421, -57.317
+Localitys: 0
+
+### Quilmes
+
+Code: AR006658, Coordinates: -34.729, -58.277
+Localitys: 0
+
+### Ramallo
+
+Code: AR006665, Coordinates: -33.59, -60.062
+Localitys: 0
+
+### Rauch
+
+Code: AR006672, Coordinates: -36.536, -58.899
+Localitys: 0
+
+### Rivadavia
+
+Code: AR006679, Coordinates: -29.989, -62.317
+Localitys: 0
+
+### Rojas
+
+Code: AR006686, Coordinates: -34.219, -60.766
+Localitys: 0
+
+### Roque Pérez (Roque Perez)
+
+Code: AR006693, Coordinates: -35.509, -59.252
+Localitys: 0
+
+### Saavedra
+
+Code: AR006700, Coordinates: -37.769, -62.407
+Localitys: 0
+
+### Saladillo
+
+Code: AR006707, Coordinates: -35.654, -59.696
+Localitys: 0
+
+### Salliqueló (Salliquelo)
+
+Code: AR006721, Coordinates: -36.669, -63.053
+Localitys: 0
+
+### Salto
+
+Code: AR006714, Coordinates: -34.293, -60.335
+Localitys: 0
+
+### San Andrés de Giles (San Andres de Giles)
+
+Code: AR006728, Coordinates: -34.444, -59.472
+Localitys: 0
+
+### San Antonio de Areco
+
+Code: AR006735, Coordinates: -34.231, -59.502
+Localitys: 0
+
+### San Cayetano
+
+Code: AR006742, Coordinates: -38.332, -59.582
+Localitys: 0
+
+### San Fernando
+
+Code: AR006749, Coordinates: -34.145, -58.549
+Localitys: 0
+
+### San Isidro
+
+Code: AR006756, Coordinates: -34.491, -58.54
+Localitys: 0
+
+### San Miguel
+
+Code: AR006760, Coordinates: -27.833, -57.465
+Localitys: 0
+
+### San Nicolás (San Nicolas)
+
+Code: AR006763, Coordinates: -33.505, -60.293
+Localitys: 0
+
+### San Pedro
+
+Code: AR006770, Coordinates: -33.784, -59.784
+Localitys: 0
+
+### San Vicente
+
+Code: AR006778, Coordinates: -35.102, -58.46
+Localitys: 0
+
+### Suipacha
+
+Code: AR006784, Coordinates: -34.786, -59.68
+Localitys: 0
+
+### Tandil
+
+Code: AR006791, Coordinates: -37.334, -59.191
+Localitys: 0
+
+### Tapalqué (Tapalque)
+
+Code: AR006798, Coordinates: -36.47, -60.183
+Localitys: 0
+
+### Tigre
+
+Code: AR006805, Coordinates: -34.366, -58.614
+Localitys: 0
+
+### Tordillo
+
+Code: AR006812, Coordinates: -36.379, -57.222
+Localitys: 0
+
+### Tornquist
+
+Code: AR006819, Coordinates: -38.183, -62.132
+Localitys: 0
+
+### Trenque Lauquen
+
+Code: AR006826, Coordinates: -36.079, -62.643
+Localitys: 0
+
+### Tres Arroyos
+
+Code: AR006833, Coordinates: -38.565, -60.248
+Localitys: 0
+
+### Tres de Febrero
+
+Code: AR006840, Coordinates: -34.612, -58.559
+Localitys: 0
+
+### Tres Lomas
+
+Code: AR006847, Coordinates: -36.506, -62.859
+Localitys: 0
+
+### Vicente López (Vicente Lopez)
+
+Code: AR006861, Coordinates: -34.526, -58.502
+Localitys: 0
+
+### Villa Gesell
+
+Code: AR006868, Coordinates: -37.396, -57.079
+Localitys: 0
+
+### Villarino
+
+Code: AR006875, Coordinates: -39.052, -62.811
+Localitys: 0
+
+### Zárate (Zarate)
+
+Code: AR006882, Coordinates: -34.019, -59.129
+Localitys: 0
+

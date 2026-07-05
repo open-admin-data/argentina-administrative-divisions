@@ -1,0 +1,47 @@
+{
+  "id": "AR014056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Juárez Celman",
+    "en": "Juarez Celman",
+    "slug": "juarez-celman-ar014056"
+  },
+  "code": {
+    "id": "AR014056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR014",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ar014"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.45",
+    "lon": "-63.562"
+  },
+  "metadata": {},
+  "source": {}
+}

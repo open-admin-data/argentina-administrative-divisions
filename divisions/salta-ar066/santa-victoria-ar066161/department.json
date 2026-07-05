@@ -1,0 +1,47 @@
+{
+  "id": "AR066161",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Santa Victoria",
+    "en": "Santa Victoria",
+    "slug": "santa-victoria-ar066161"
+  },
+  "code": {
+    "id": "AR066161",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR066",
+    "level": 1,
+    "name": {
+      "local": "Salta",
+      "en": "Salta",
+      "slug": "salta-ar066"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-22.333",
+    "lon": "-65.019"
+  },
+  "metadata": {},
+  "source": {}
+}

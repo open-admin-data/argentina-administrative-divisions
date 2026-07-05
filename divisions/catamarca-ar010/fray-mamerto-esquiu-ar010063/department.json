@@ -1,0 +1,47 @@
+{
+  "id": "AR010063",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Fray Mamerto Esquiú",
+    "en": "Fray Mamerto Esquiu",
+    "slug": "fray-mamerto-esquiu-ar010063"
+  },
+  "code": {
+    "id": "AR010063",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR010",
+    "level": 1,
+    "name": {
+      "local": "Catamarca",
+      "en": "Catamarca",
+      "slug": "catamarca-ar010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.338",
+    "lon": "-65.732"
+  },
+  "metadata": {},
+  "source": {}
+}

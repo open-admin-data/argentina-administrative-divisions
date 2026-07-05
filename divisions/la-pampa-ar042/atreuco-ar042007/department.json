@@ -1,0 +1,47 @@
+{
+  "id": "AR042007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Atreuco",
+    "en": "Atreuco",
+    "slug": "atreuco-ar042007"
+  },
+  "code": {
+    "id": "AR042007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR042",
+    "level": 1,
+    "name": {
+      "local": "La Pampa",
+      "en": "La Pampa",
+      "slug": "la-pampa-ar042"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-37.038",
+    "lon": "-63.775"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR006196",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Coronel Pringles",
+    "en": "Coronel Pringles",
+    "slug": "coronel-pringles-ar006196"
+  },
+  "code": {
+    "id": "AR006196",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR006",
+    "level": 1,
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-38.083",
+    "lon": "-61.303"
+  },
+  "metadata": {},
+  "source": {}
+}

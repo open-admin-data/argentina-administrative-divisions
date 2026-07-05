@@ -1,0 +1,84 @@
+# Chubut — Argentina Administrative Divisions
+
+> 15 departments, 0 localitys
+> Code: AR026
+> Coordinates: -40.865, -67.601
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Biedma
+
+Code: AR026007, Coordinates: -42.425, -65.317
+Localitys: 0
+
+### Cushamen
+
+Code: AR026014, Coordinates: -42.429, -70.823
+Localitys: 0
+
+### Escalante
+
+Code: AR026021, Coordinates: -45.228, -67.725
+Localitys: 0
+
+### Florentino Ameghino
+
+Code: AR026028, Coordinates: -44.439, -66.147
+Localitys: 0
+
+### Futaleufú (Futaleufu)
+
+Code: AR026035, Coordinates: -43.199, -71.321
+Localitys: 0
+
+### Gaiman
+
+Code: AR026042, Coordinates: -43.323, -66.085
+Localitys: 0
+
+### Gastre
+
+Code: AR026049, Coordinates: -42.716, -68.908
+Localitys: 0
+
+### Languiñeo (Languineo)
+
+Code: AR026056, Coordinates: -40.865, -67.601
+Localitys: 0
+
+### Martires
+
+Code: AR026063, Coordinates: -43.856, -67.24
+Localitys: 0
+
+### Paso de los Indios
+
+Code: AR026070, Coordinates: -40.865, -67.601
+Localitys: 0
+
+### Rawson
+
+Code: AR026077, Coordinates: -31.678, -68.469
+Localitys: 0
+
+### Río Senguer (Rio Senguer)
+
+Code: AR026084, Coordinates: -45.333, -70.64
+Localitys: 0
+
+### Sarmiento
+
+Code: AR026091, Coordinates: -28.037, -63.51
+Localitys: 0
+
+### Tehuelches
+
+Code: AR026098, Coordinates: -44.22, -70.577
+Localitys: 0
+
+### Telsen
+
+Code: AR026105, Coordinates: -42.443, -67.176
+Localitys: 0
+

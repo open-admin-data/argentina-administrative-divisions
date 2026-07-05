@@ -1,0 +1,47 @@
+{
+  "id": "AR014168",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Totoral",
+    "en": "Totoral",
+    "slug": "totoral-ar014168"
+  },
+  "code": {
+    "id": "AR014168",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR014",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ar014"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.724",
+    "lon": "-63.912"
+  },
+  "metadata": {},
+  "source": {}
+}

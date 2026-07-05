@@ -1,0 +1,96 @@
+[
+  {
+    "id": "AR094007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Río Grande",
+      "en": "Rio Grande",
+      "slug": "rio-grande-ar094007"
+    },
+    "code": {
+      "id": "AR094007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR094",
+      "level": 1,
+      "name": {
+        "local": "Tierra del Fuego",
+        "en": "Tierra del Fuego",
+        "slug": "tierra-del-fuego-ar094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR094",
+        "level": 1,
+        "name": {
+          "local": "Tierra del Fuego",
+          "en": "Tierra del Fuego",
+          "slug": "tierra-del-fuego-ar094"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-54.112",
+      "lon": "-68.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR094014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ushuaia",
+      "en": "Ushuaia",
+      "slug": "ushuaia-ar094014"
+    },
+    "code": {
+      "id": "AR094014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR094",
+      "level": 1,
+      "name": {
+        "local": "Tierra del Fuego",
+        "en": "Tierra del Fuego",
+        "slug": "tierra-del-fuego-ar094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR094",
+        "level": 1,
+        "name": {
+          "local": "Tierra del Fuego",
+          "en": "Tierra del Fuego",
+          "slug": "tierra-del-fuego-ar094"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-54.793",
+      "lon": "-66.558"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

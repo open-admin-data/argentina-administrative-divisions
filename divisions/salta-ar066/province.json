@@ -1,0 +1,34 @@
+{
+  "id": "AR066",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Salta",
+    "en": "Salta",
+    "slug": "salta-ar066"
+  },
+  "code": {
+    "id": "AR066",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 23,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.22",
+    "lon": "-64.998"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/salta-ar066/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

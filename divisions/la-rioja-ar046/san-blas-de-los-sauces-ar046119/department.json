@@ -1,0 +1,47 @@
+{
+  "id": "AR046119",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "San Blas de los Sauces",
+    "en": "San Blas de los Sauces",
+    "slug": "san-blas-de-los-sauces-ar046119"
+  },
+  "code": {
+    "id": "AR046119",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR046",
+    "level": 1,
+    "name": {
+      "local": "La Rioja",
+      "en": "La Rioja",
+      "slug": "la-rioja-ar046"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.512",
+    "lon": "-67.134"
+  },
+  "metadata": {},
+  "source": {}
+}

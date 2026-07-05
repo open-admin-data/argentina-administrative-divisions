@@ -1,0 +1,47 @@
+{
+  "id": "AR058028",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Collón Curá",
+    "en": "Collon Cura",
+    "slug": "collon-cura-ar058028"
+  },
+  "code": {
+    "id": "AR058028",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR058",
+    "level": 1,
+    "name": {
+      "local": "Neuquén",
+      "en": "Neuquen",
+      "slug": "neuquen-ar058"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR058",
+      "level": 1,
+      "name": {
+        "local": "Neuquén",
+        "en": "Neuquen",
+        "slug": "neuquen-ar058"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-40.096",
+    "lon": "-70.345"
+  },
+  "metadata": {},
+  "source": {}
+}

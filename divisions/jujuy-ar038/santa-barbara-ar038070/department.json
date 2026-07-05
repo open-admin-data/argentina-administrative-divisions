@@ -1,0 +1,47 @@
+{
+  "id": "AR038070",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Santa Bárbara",
+    "en": "Santa Barbara",
+    "slug": "santa-barbara-ar038070"
+  },
+  "code": {
+    "id": "AR038070",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR038",
+    "level": 1,
+    "name": {
+      "local": "Jujuy",
+      "en": "Jujuy",
+      "slug": "jujuy-ar038"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.997",
+    "lon": "-64.408"
+  },
+  "metadata": {},
+  "source": {}
+}

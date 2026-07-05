@@ -1,0 +1,47 @@
+{
+  "id": "AR006602",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Patagones",
+    "en": "Patagones",
+    "slug": "patagones-ar006602"
+  },
+  "code": {
+    "id": "AR006602",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR006",
+    "level": 1,
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-40.184",
+    "lon": "-62.92"
+  },
+  "metadata": {},
+  "source": {}
+}

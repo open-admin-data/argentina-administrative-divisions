@@ -1,0 +1,47 @@
+{
+  "id": "AR090098",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tafí del Valle",
+    "en": "Tafi del Valle",
+    "slug": "tafi-del-valle-ar090098"
+  },
+  "code": {
+    "id": "AR090098",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR090",
+    "level": 1,
+    "name": {
+      "local": "Tucumán",
+      "en": "Tucuman",
+      "slug": "tucuman-ar090"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.479",
+    "lon": "-65.908"
+  },
+  "metadata": {},
+  "source": {}
+}

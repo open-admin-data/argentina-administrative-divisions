@@ -1,0 +1,47 @@
+{
+  "id": "AR066056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "General José de San Martín",
+    "en": "General Jose de San Martin",
+    "slug": "general-jose-de-san-martin-ar066056"
+  },
+  "code": {
+    "id": "AR066056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR066",
+    "level": 1,
+    "name": {
+      "local": "Salta",
+      "en": "Salta",
+      "slug": "salta-ar066"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-22.679",
+    "lon": "-63.67"
+  },
+  "metadata": {},
+  "source": {}
+}

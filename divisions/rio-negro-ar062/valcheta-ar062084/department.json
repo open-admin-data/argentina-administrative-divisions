@@ -1,0 +1,47 @@
+{
+  "id": "AR062084",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Valcheta",
+    "en": "Valcheta",
+    "slug": "valcheta-ar062084"
+  },
+  "code": {
+    "id": "AR062084",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR062",
+    "level": 1,
+    "name": {
+      "local": "Río negro",
+      "en": "Rio negro",
+      "slug": "rio-negro-ar062"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-40.98",
+    "lon": "-66.319"
+  },
+  "metadata": {},
+  "source": {}
+}

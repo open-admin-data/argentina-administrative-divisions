@@ -1,0 +1,34 @@
+{
+  "id": "AR094",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Tierra del Fuego",
+    "en": "Tierra del Fuego",
+    "slug": "tierra-del-fuego-ar094"
+  },
+  "code": {
+    "id": "AR094",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 2,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-54.452",
+    "lon": "-67.315"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/tierra-del-fuego-ar094/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

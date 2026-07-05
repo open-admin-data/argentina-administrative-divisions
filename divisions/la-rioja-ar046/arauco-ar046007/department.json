@@ -1,0 +1,47 @@
+{
+  "id": "AR046007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Arauco",
+    "en": "Arauco",
+    "slug": "arauco-ar046007"
+  },
+  "code": {
+    "id": "AR046007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR046",
+    "level": 1,
+    "name": {
+      "local": "La Rioja",
+      "en": "La Rioja",
+      "slug": "la-rioja-ar046"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.489",
+    "lon": "-66.713"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR002091",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Comuna 13",
+    "en": "Comuna 13",
+    "slug": "comuna-13-ar002091"
+  },
+  "code": {
+    "id": "AR002091",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR002",
+    "level": 1,
+    "name": {
+      "local": "Ciudad de Buenos Aires",
+      "en": "Ciudad de Buenos Aires",
+      "slug": "ciudad-de-buenos-aires-ar002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.554",
+    "lon": "-58.455"
+  },
+  "metadata": {},
+  "source": {}
+}

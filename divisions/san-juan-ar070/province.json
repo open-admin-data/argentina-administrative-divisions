@@ -1,0 +1,34 @@
+{
+  "id": "AR070",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "San Juan",
+    "en": "San Juan",
+    "slug": "san-juan-ar070"
+  },
+  "code": {
+    "id": "AR070",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 19,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.516",
+    "lon": "-65.431"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/san-juan-ar070/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

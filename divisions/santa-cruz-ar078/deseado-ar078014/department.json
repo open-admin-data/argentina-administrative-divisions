@@ -1,0 +1,47 @@
+{
+  "id": "AR078014",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Deseado",
+    "en": "Deseado",
+    "slug": "deseado-ar078014"
+  },
+  "code": {
+    "id": "AR078014",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR078",
+    "level": 1,
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-ar078"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-47.194",
+    "lon": "-68.432"
+  },
+  "metadata": {},
+  "source": {}
+}

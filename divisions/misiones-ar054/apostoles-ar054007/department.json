@@ -1,0 +1,47 @@
+{
+  "id": "AR054007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Apostoles",
+    "en": "Apostoles",
+    "slug": "apostoles-ar054007"
+  },
+  "code": {
+    "id": "AR054007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR054",
+    "level": 1,
+    "name": {
+      "local": "Misiones",
+      "en": "Misiones",
+      "slug": "misiones-ar054"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.854",
+    "lon": "-55.716"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR046077",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "General Lamadrid",
+    "en": "General Lamadrid",
+    "slug": "general-lamadrid-ar046077"
+  },
+  "code": {
+    "id": "AR046077",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR046",
+    "level": 1,
+    "name": {
+      "local": "La Rioja",
+      "en": "La Rioja",
+      "slug": "la-rioja-ar046"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.832",
+    "lon": "-68.711"
+  },
+  "metadata": {},
+  "source": {}
+}

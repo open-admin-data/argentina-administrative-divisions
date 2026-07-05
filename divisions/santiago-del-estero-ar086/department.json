@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "AR086007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Aguirre",
+      "en": "Aguirre",
+      "slug": "aguirre-ar086007"
+    },
+    "code": {
+      "id": "AR086007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.435",
+      "lon": "-62.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Alberdi",
+      "en": "Alberdi",
+      "slug": "alberdi-ar086014"
+    },
+    "code": {
+      "id": "AR086014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.54",
+      "lon": "-62.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Atamisqui",
+      "en": "Atamisqui",
+      "slug": "atamisqui-ar086021"
+    },
+    "code": {
+      "id": "AR086021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.67",
+      "lon": "-63.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Avellaneda",
+      "en": "Avellaneda",
+      "slug": "avellaneda-ar086028"
+    },
+    "code": {
+      "id": "AR086028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.482",
+      "lon": "-63.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Banda",
+      "en": "Banda",
+      "slug": "banda-ar086035"
+    },
+    "code": {
+      "id": "AR086035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.457",
+      "lon": "-64.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Belgrano",
+      "en": "Belgrano",
+      "slug": "belgrano-ar086042"
+    },
+    "code": {
+      "id": "AR086042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.102",
+      "lon": "-62.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar086049"
+    },
+    "code": {
+      "id": "AR086049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Choya",
+      "en": "Choya",
+      "slug": "choya-ar086063"
+    },
+    "code": {
+      "id": "AR086063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.549",
+      "lon": "-64.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Copo",
+      "en": "Copo",
+      "slug": "copo-ar086056"
+    },
+    "code": {
+      "id": "AR086056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.951",
+      "lon": "-62.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Figueroa",
+      "en": "Figueroa",
+      "slug": "figueroa-ar086070"
+    },
+    "code": {
+      "id": "AR086070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.326",
+      "lon": "-63.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Taboada",
+      "en": "General Taboada",
+      "slug": "general-taboada-ar086077"
+    },
+    "code": {
+      "id": "AR086077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.609",
+      "lon": "-62.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Guasayán",
+      "en": "Guasayan",
+      "slug": "guasayan-ar086084"
+    },
+    "code": {
+      "id": "AR086084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.969",
+      "lon": "-64.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Jiménez",
+      "en": "Jimenez",
+      "slug": "jimenez-ar086091"
+    },
+    "code": {
+      "id": "AR086091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.918",
+      "lon": "-64.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Juan F. Ibarra",
+      "en": "Juan F. Ibarra",
+      "slug": "juan-f-ibarra-ar086098"
+    },
+    "code": {
+      "id": "AR086098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.075",
+      "lon": "-62.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Loreto",
+      "en": "Loreto",
+      "slug": "loreto-ar086105"
+    },
+    "code": {
+      "id": "AR086105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.559",
+      "lon": "-64.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Mitre",
+      "en": "Mitre",
+      "slug": "mitre-ar086112"
+    },
+    "code": {
+      "id": "AR086112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.485",
+      "lon": "-62.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Moreno",
+      "en": "Moreno",
+      "slug": "moreno-ar086119"
+    },
+    "code": {
+      "id": "AR086119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.3",
+      "lon": "-62.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ojo de agua",
+      "en": "Ojo de agua",
+      "slug": "ojo-de-agua-ar086126"
+    },
+    "code": {
+      "id": "AR086126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.235",
+      "lon": "-64.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086133",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pelegrini",
+      "en": "Pelegrini",
+      "slug": "pelegrini-ar086133"
+    },
+    "code": {
+      "id": "AR086133",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.023",
+      "lon": "-63.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086140",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Quebrachos",
+      "en": "Quebrachos",
+      "slug": "quebrachos-ar086140"
+    },
+    "code": {
+      "id": "AR086140",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.389",
+      "lon": "-63.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086147",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Río Hondo",
+      "en": "Rio Hondo",
+      "slug": "rio-hondo-ar086147"
+    },
+    "code": {
+      "id": "AR086147",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.476",
+      "lon": "-64.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086154",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rivadavia",
+      "en": "Rivadavia",
+      "slug": "rivadavia-ar086154"
+    },
+    "code": {
+      "id": "AR086154",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.989",
+      "lon": "-62.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086161",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Robles",
+      "en": "Robles",
+      "slug": "robles-ar086161"
+    },
+    "code": {
+      "id": "AR086161",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.85",
+      "lon": "-63.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086168",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Salavina",
+      "en": "Salavina",
+      "slug": "salavina-ar086168"
+    },
+    "code": {
+      "id": "AR086168",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.883",
+      "lon": "-63.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086175",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Martín",
+      "en": "San Martin",
+      "slug": "san-martin-ar086175"
+    },
+    "code": {
+      "id": "AR086175",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.194",
+      "lon": "-63.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086182",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Sarmiento",
+      "en": "Sarmiento",
+      "slug": "sarmiento-ar086182"
+    },
+    "code": {
+      "id": "AR086182",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.037",
+      "lon": "-63.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR086189",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Silípica",
+      "en": "Silipica",
+      "slug": "silipica-ar086189"
+    },
+    "code": {
+      "id": "AR086189",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR086",
+        "level": 1,
+        "name": {
+          "local": "Santiago del Estero",
+          "en": "Santiago del Estero",
+          "slug": "santiago-del-estero-ar086"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.209",
+      "lon": "-64.278"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

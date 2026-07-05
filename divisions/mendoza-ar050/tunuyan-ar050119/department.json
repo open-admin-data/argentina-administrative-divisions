@@ -1,0 +1,47 @@
+{
+  "id": "AR050119",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tunuyán",
+    "en": "Tunuyan",
+    "slug": "tunuyan-ar050119"
+  },
+  "code": {
+    "id": "AR050119",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR050",
+    "level": 1,
+    "name": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "slug": "mendoza-ar050"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.625",
+    "lon": "-69.499"
+  },
+  "metadata": {},
+  "source": {}
+}

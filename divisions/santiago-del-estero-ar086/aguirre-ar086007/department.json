@@ -1,0 +1,47 @@
+{
+  "id": "AR086007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Aguirre",
+    "en": "Aguirre",
+    "slug": "aguirre-ar086007"
+  },
+  "code": {
+    "id": "AR086007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR086",
+    "level": 1,
+    "name": {
+      "local": "Santiago del Estero",
+      "en": "Santiago del Estero",
+      "slug": "santiago-del-estero-ar086"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.435",
+    "lon": "-62.417"
+  },
+  "metadata": {},
+  "source": {}
+}

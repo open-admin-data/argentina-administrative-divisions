@@ -1,0 +1,47 @@
+{
+  "id": "AR058098",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Picún Leufú",
+    "en": "Picun Leufu",
+    "slug": "picun-leufu-ar058098"
+  },
+  "code": {
+    "id": "AR058098",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR058",
+    "level": 1,
+    "name": {
+      "local": "Neuquén",
+      "en": "Neuquen",
+      "slug": "neuquen-ar058"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR058",
+      "level": 1,
+      "name": {
+        "local": "Neuquén",
+        "en": "Neuquen",
+        "slug": "neuquen-ar058"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-39.473",
+    "lon": "-69.486"
+  },
+  "metadata": {},
+  "source": {}
+}

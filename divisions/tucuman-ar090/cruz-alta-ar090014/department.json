@@ -1,0 +1,47 @@
+{
+  "id": "AR090014",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Cruz Alta",
+    "en": "Cruz Alta",
+    "slug": "cruz-alta-ar090014"
+  },
+  "code": {
+    "id": "AR090014",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR090",
+    "level": 1,
+    "name": {
+      "local": "Tucumán",
+      "en": "Tucuman",
+      "slug": "tucuman-ar090"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.915",
+    "lon": "-64.975"
+  },
+  "metadata": {},
+  "source": {}
+}

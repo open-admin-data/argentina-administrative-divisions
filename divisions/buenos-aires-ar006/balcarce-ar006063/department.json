@@ -1,0 +1,47 @@
+{
+  "id": "AR006063",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Balcarce",
+    "en": "Balcarce",
+    "slug": "balcarce-ar006063"
+  },
+  "code": {
+    "id": "AR006063",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR006",
+    "level": 1,
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-37.751",
+    "lon": "-58.264"
+  },
+  "metadata": {},
+  "source": {}
+}

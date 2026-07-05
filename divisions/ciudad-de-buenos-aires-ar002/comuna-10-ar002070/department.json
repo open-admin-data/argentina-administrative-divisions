@@ -1,0 +1,47 @@
+{
+  "id": "AR002070",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Comuna 10",
+    "en": "Comuna 10",
+    "slug": "comuna-10-ar002070"
+  },
+  "code": {
+    "id": "AR002070",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR002",
+    "level": 1,
+    "name": {
+      "local": "Ciudad de Buenos Aires",
+      "en": "Ciudad de Buenos Aires",
+      "slug": "ciudad-de-buenos-aires-ar002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.628",
+    "lon": "-58.498"
+  },
+  "metadata": {},
+  "source": {}
+}

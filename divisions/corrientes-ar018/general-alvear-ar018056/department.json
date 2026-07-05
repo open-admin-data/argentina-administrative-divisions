@@ -1,0 +1,47 @@
+{
+  "id": "AR018056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "General Alvear",
+    "en": "General Alvear",
+    "slug": "general-alvear-ar018056"
+  },
+  "code": {
+    "id": "AR018056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR018",
+    "level": 1,
+    "name": {
+      "local": "Corrientes",
+      "en": "Corrientes",
+      "slug": "corrientes-ar018"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-36.023",
+    "lon": "-60.223"
+  },
+  "metadata": {},
+  "source": {}
+}

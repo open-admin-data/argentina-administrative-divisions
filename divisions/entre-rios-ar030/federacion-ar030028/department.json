@@ -1,0 +1,47 @@
+{
+  "id": "AR030028",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Federación",
+    "en": "Federacion",
+    "slug": "federacion-ar030028"
+  },
+  "code": {
+    "id": "AR030028",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR030",
+    "level": 1,
+    "name": {
+      "local": "Entre Ríos",
+      "en": "Entre Rios",
+      "slug": "entre-rios-ar030"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.714",
+    "lon": "-58.164"
+  },
+  "metadata": {},
+  "source": {}
+}

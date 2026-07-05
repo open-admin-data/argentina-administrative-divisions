@@ -1,0 +1,895 @@
+[
+  {
+    "id": "AR070126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "25 de Mayo",
+      "en": "25 de Mayo",
+      "slug": "25-de-mayo-ar070126"
+    },
+    "code": {
+      "id": "AR070126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.014",
+      "lon": "-67.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "9 de julio",
+      "en": "9 de julio",
+      "slug": "9-de-julio-ar070063"
+    },
+    "code": {
+      "id": "AR070063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.835",
+      "lon": "-61.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Albardón",
+      "en": "Albardon",
+      "slug": "albardon-ar070007"
+    },
+    "code": {
+      "id": "AR070007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.195",
+      "lon": "-68.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Angaco",
+      "en": "Angaco",
+      "slug": "angaco-ar070014"
+    },
+    "code": {
+      "id": "AR070014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.185",
+      "lon": "-68.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Calingasta",
+      "en": "Calingasta",
+      "slug": "calingasta-ar070021"
+    },
+    "code": {
+      "id": "AR070021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.481",
+      "lon": "-69.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar070028"
+    },
+    "code": {
+      "id": "AR070028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Caucete",
+      "en": "Caucete",
+      "slug": "caucete-ar070035"
+    },
+    "code": {
+      "id": "AR070035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.49",
+      "lon": "-67.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chimbas",
+      "en": "Chimbas",
+      "slug": "chimbas-ar070042"
+    },
+    "code": {
+      "id": "AR070042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.475",
+      "lon": "-68.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Iglesia",
+      "en": "Iglesia",
+      "slug": "iglesia-ar070049"
+    },
+    "code": {
+      "id": "AR070049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.487",
+      "lon": "-69.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Jáchal",
+      "en": "Jachal",
+      "slug": "jachal-ar070056"
+    },
+    "code": {
+      "id": "AR070056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.424",
+      "lon": "-68.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pocito",
+      "en": "Pocito",
+      "slug": "pocito-ar070070"
+    },
+    "code": {
+      "id": "AR070070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.745",
+      "lon": "-68.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rawson",
+      "en": "Rawson",
+      "slug": "rawson-ar070077"
+    },
+    "code": {
+      "id": "AR070077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.678",
+      "lon": "-68.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rivadavia",
+      "en": "Rivadavia",
+      "slug": "rivadavia-ar070084"
+    },
+    "code": {
+      "id": "AR070084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.989",
+      "lon": "-62.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Martín",
+      "en": "San Martin",
+      "slug": "san-martin-ar070091"
+    },
+    "code": {
+      "id": "AR070091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.194",
+      "lon": "-63.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Santa Lucía",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-ar070098"
+    },
+    "code": {
+      "id": "AR070098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.519",
+      "lon": "-68.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Sarmiento",
+      "en": "Sarmiento",
+      "slug": "sarmiento-ar070105"
+    },
+    "code": {
+      "id": "AR070105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.037",
+      "lon": "-63.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ullum",
+      "en": "Ullum",
+      "slug": "ullum-ar070112"
+    },
+    "code": {
+      "id": "AR070112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.08",
+      "lon": "-68.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Valle Fértil",
+      "en": "Valle Fertil",
+      "slug": "valle-fertil-ar070119"
+    },
+    "code": {
+      "id": "AR070119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.697",
+      "lon": "-67.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR070133",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Zonda",
+      "en": "Zonda",
+      "slug": "zonda-ar070133"
+    },
+    "code": {
+      "id": "AR070133",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR070",
+        "level": 1,
+        "name": {
+          "local": "San Juan",
+          "en": "San Juan",
+          "slug": "san-juan-ar070"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.7",
+      "lon": "-68.936"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

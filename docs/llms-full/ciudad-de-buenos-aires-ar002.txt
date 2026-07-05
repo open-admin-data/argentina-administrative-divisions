@@ -1,0 +1,84 @@
+# Ciudad de Buenos Aires — Argentina Administrative Divisions
+
+> 15 departments, 0 localitys
+> Code: AR002
+> Coordinates: -34.613, -58.446
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Comuna 1
+
+Code: AR002007, Coordinates: -34.609, -58.379
+Localitys: 0
+
+### Comuna 10
+
+Code: AR002070, Coordinates: -34.628, -58.498
+Localitys: 0
+
+### Comuna 11
+
+Code: AR002077, Coordinates: -34.602, -58.512
+Localitys: 0
+
+### Comuna 12
+
+Code: AR002084, Coordinates: -34.566, -58.49
+Localitys: 0
+
+### Comuna 13
+
+Code: AR002091, Coordinates: -34.554, -58.455
+Localitys: 0
+
+### Comuna 14
+
+Code: AR002098, Coordinates: -34.574, -58.422
+Localitys: 0
+
+### Comuna 15
+
+Code: AR002105, Coordinates: -34.591, -58.46
+Localitys: 0
+
+### Comuna 2
+
+Code: AR002014, Coordinates: -34.59, -58.395
+Localitys: 0
+
+### Comuna 3
+
+Code: AR002021, Coordinates: -34.614, -58.402
+Localitys: 0
+
+### Comuna 4
+
+Code: AR002028, Coordinates: -34.647, -58.396
+Localitys: 0
+
+### Comuna 5
+
+Code: AR002035, Coordinates: -34.617, -58.421
+Localitys: 0
+
+### Comuna 6
+
+Code: AR002042, Coordinates: -34.618, -58.443
+Localitys: 0
+
+### Comuna 7
+
+Code: AR002049, Coordinates: -34.641, -58.454
+Localitys: 0
+
+### Comuna 8
+
+Code: AR002056, Coordinates: -34.678, -58.462
+Localitys: 0
+
+### Comuna 9
+
+Code: AR002063, Coordinates: -34.658, -58.504
+Localitys: 0
+

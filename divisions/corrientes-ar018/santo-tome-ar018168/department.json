@@ -1,0 +1,47 @@
+{
+  "id": "AR018168",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Santo Tomé",
+    "en": "Santo Tome",
+    "slug": "santo-tome-ar018168"
+  },
+  "code": {
+    "id": "AR018168",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR018",
+    "level": 1,
+    "name": {
+      "local": "Corrientes",
+      "en": "Corrientes",
+      "slug": "corrientes-ar018"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.197",
+    "lon": "-56.157"
+  },
+  "metadata": {},
+  "source": {}
+}

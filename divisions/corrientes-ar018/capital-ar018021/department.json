@@ -1,0 +1,47 @@
+{
+  "id": "AR018021",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Capital",
+    "en": "Capital",
+    "slug": "capital-ar018021"
+  },
+  "code": {
+    "id": "AR018021",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR018",
+    "level": 1,
+    "name": {
+      "local": "Corrientes",
+      "en": "Corrientes",
+      "slug": "corrientes-ar018"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.83",
+    "lon": "-65.217"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR054098",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "San Ignacio",
+    "en": "San Ignacio",
+    "slug": "san-ignacio-ar054098"
+  },
+  "code": {
+    "id": "AR054098",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR054",
+    "level": 1,
+    "name": {
+      "local": "Misiones",
+      "en": "Misiones",
+      "slug": "misiones-ar054"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.17",
+    "lon": "-55.308"
+  },
+  "metadata": {},
+  "source": {}
+}

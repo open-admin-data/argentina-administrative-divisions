@@ -1,0 +1,47 @@
+{
+  "id": "AR054021",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Candelaria",
+    "en": "Candelaria",
+    "slug": "candelaria-ar054021"
+  },
+  "code": {
+    "id": "AR054021",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR054",
+    "level": 1,
+    "name": {
+      "local": "Misiones",
+      "en": "Misiones",
+      "slug": "misiones-ar054"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.446",
+    "lon": "-55.608"
+  },
+  "metadata": {},
+  "source": {}
+}

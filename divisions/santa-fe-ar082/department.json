@@ -1,0 +1,895 @@
+[
+  {
+    "id": "AR082077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "9 de Julio",
+      "en": "9 de Julio",
+      "slug": "9-de-julio-ar082077"
+    },
+    "code": {
+      "id": "AR082077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.835",
+      "lon": "-61.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Belgrano",
+      "en": "Belgrano",
+      "slug": "belgrano-ar082007"
+    },
+    "code": {
+      "id": "AR082007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.102",
+      "lon": "-62.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Caseros",
+      "en": "Caseros",
+      "slug": "caseros-ar082014"
+    },
+    "code": {
+      "id": "AR082014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.222",
+      "lon": "-61.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Castellanos",
+      "en": "Castellanos",
+      "slug": "castellanos-ar082021"
+    },
+    "code": {
+      "id": "AR082021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.225",
+      "lon": "-61.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Constitución",
+      "en": "Constitucion",
+      "slug": "constitucion-ar082028"
+    },
+    "code": {
+      "id": "AR082028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.422",
+      "lon": "-60.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Garay",
+      "en": "Garay",
+      "slug": "garay-ar082035"
+    },
+    "code": {
+      "id": "AR082035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.026",
+      "lon": "-60.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General López",
+      "en": "General Lopez",
+      "slug": "general-lopez-ar082042"
+    },
+    "code": {
+      "id": "AR082042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.895",
+      "lon": "-61.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Obligado",
+      "en": "General Obligado",
+      "slug": "general-obligado-ar082049"
+    },
+    "code": {
+      "id": "AR082049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.643",
+      "lon": "-59.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Iriondo",
+      "en": "Iriondo",
+      "slug": "iriondo-ar082056"
+    },
+    "code": {
+      "id": "AR082056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.658",
+      "lon": "-61.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Capital",
+      "en": "La Capital",
+      "slug": "la-capital-ar082063"
+    },
+    "code": {
+      "id": "AR082063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.331",
+      "lon": "-60.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Las Colonias",
+      "en": "Las Colonias",
+      "slug": "las-colonias-ar082070"
+    },
+    "code": {
+      "id": "AR082070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.528",
+      "lon": "-61.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rosario",
+      "en": "Rosario",
+      "slug": "rosario-ar082084"
+    },
+    "code": {
+      "id": "AR082084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.131",
+      "lon": "-60.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Cristobal",
+      "en": "San Cristobal",
+      "slug": "san-cristobal-ar082091"
+    },
+    "code": {
+      "id": "AR082091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.285",
+      "lon": "-61.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Javier",
+      "en": "San Javier",
+      "slug": "san-javier-ar082098"
+    },
+    "code": {
+      "id": "AR082098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.12",
+      "lon": "-59.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Jerónimo",
+      "en": "San Jeronimo",
+      "slug": "san-jeronimo-ar082105"
+    },
+    "code": {
+      "id": "AR082105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.153",
+      "lon": "-61.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Justo",
+      "en": "San Justo",
+      "slug": "san-justo-ar082112"
+    },
+    "code": {
+      "id": "AR082112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.233",
+      "lon": "-60.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Lorenzo",
+      "en": "San Lorenzo",
+      "slug": "san-lorenzo-ar082119"
+    },
+    "code": {
+      "id": "AR082119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.357",
+      "lon": "-60.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Martín",
+      "en": "San Martin",
+      "slug": "san-martin-ar082126"
+    },
+    "code": {
+      "id": "AR082126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.194",
+      "lon": "-63.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR082133",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Vera",
+      "en": "Vera",
+      "slug": "vera-ar082133"
+    },
+    "code": {
+      "id": "AR082133",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR082",
+        "level": 1,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-ar082"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.783",
+      "lon": "-60.468"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

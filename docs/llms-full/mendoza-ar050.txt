@@ -1,0 +1,99 @@
+# Mendoza — Argentina Administrative Divisions
+
+> 18 departments, 0 localitys
+> Code: AR050
+> Coordinates: -31.266, -64.954
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Capital
+
+Code: AR050007, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### General Alvear
+
+Code: AR050014, Coordinates: -36.023, -60.223
+Localitys: 0
+
+### Godoy Cruz
+
+Code: AR050021, Coordinates: -32.928, -68.883
+Localitys: 0
+
+### Guaymallén (Guaymallen)
+
+Code: AR050028, Coordinates: -32.894, -68.721
+Localitys: 0
+
+### Junín (Junin)
+
+Code: AR050035, Coordinates: -33.124, -68.458
+Localitys: 0
+
+### La Paz
+
+Code: AR050042, Coordinates: -33.753, -67.24
+Localitys: 0
+
+### Las Heras
+
+Code: AR050049, Coordinates: -32.394, -69.211
+Localitys: 0
+
+### Lavalle
+
+Code: AR050056, Coordinates: -28.921, -58.903
+Localitys: 0
+
+### Luján de Cuyo (Lujan de Cuyo)
+
+Code: AR050063, Coordinates: -32.851, -69.454
+Localitys: 0
+
+### Maipú (Maipu)
+
+Code: AR050070, Coordinates: -26.338, -60.417
+Localitys: 0
+
+### Malargüe (Malargue)
+
+Code: AR050077, Coordinates: -31.266, -64.954
+Localitys: 0
+
+### Rivadavia
+
+Code: AR050084, Coordinates: -29.989, -62.317
+Localitys: 0
+
+### San Carlos
+
+Code: AR050091, Coordinates: -25.778, -66.141
+Localitys: 0
+
+### San Martín (San Martin)
+
+Code: AR050098, Coordinates: -28.194, -63.825
+Localitys: 0
+
+### San Rafael
+
+Code: AR050105, Coordinates: -34.849, -68.357
+Localitys: 0
+
+### Santa Rosa
+
+Code: AR050112, Coordinates: -33.628, -68.002
+Localitys: 0
+
+### Tunuyán (Tunuyan)
+
+Code: AR050119, Coordinates: -33.625, -69.499
+Localitys: 0
+
+### Tupungato
+
+Code: AR050126, Coordinates: -33.264, -69.309
+Localitys: 0
+

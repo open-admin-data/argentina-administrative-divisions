@@ -1,0 +1,47 @@
+{
+  "id": "AR042119",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Quemú Quemú",
+    "en": "Quemu Quemu",
+    "slug": "quemu-quemu-ar042119"
+  },
+  "code": {
+    "id": "AR042119",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR042",
+    "level": 1,
+    "name": {
+      "local": "La Pampa",
+      "en": "La Pampa",
+      "slug": "la-pampa-ar042"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-36.136",
+    "lon": "-63.661"
+  },
+  "metadata": {},
+  "source": {}
+}

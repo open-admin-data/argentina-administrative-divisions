@@ -1,0 +1,801 @@
+[
+  {
+    "id": "AR090007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Burruyacú",
+      "en": "Burruyacu",
+      "slug": "burruyacu-ar090007"
+    },
+    "code": {
+      "id": "AR090007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.526",
+      "lon": "-64.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar090084"
+    },
+    "code": {
+      "id": "AR090084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chicligasta",
+      "en": "Chicligasta",
+      "slug": "chicligasta-ar090021"
+    },
+    "code": {
+      "id": "AR090021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.256",
+      "lon": "-65.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cruz Alta",
+      "en": "Cruz Alta",
+      "slug": "cruz-alta-ar090014"
+    },
+    "code": {
+      "id": "AR090014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.915",
+      "lon": "-64.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Famallá",
+      "en": "Famalla",
+      "slug": "famalla-ar090028"
+    },
+    "code": {
+      "id": "AR090028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.903",
+      "lon": "-65.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Graneros",
+      "en": "Graneros",
+      "slug": "graneros-ar090035"
+    },
+    "code": {
+      "id": "AR090035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.736",
+      "lon": "-65.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Juan B. Alberdi",
+      "en": "Juan B. Alberdi",
+      "slug": "juan-b-alberdi-ar090042"
+    },
+    "code": {
+      "id": "AR090042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.903",
+      "lon": "-65.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Cocha",
+      "en": "La Cocha",
+      "slug": "la-cocha-ar090049"
+    },
+    "code": {
+      "id": "AR090049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.79",
+      "lon": "-65.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Leales",
+      "en": "Leales",
+      "slug": "leales-ar090056"
+    },
+    "code": {
+      "id": "AR090056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.209",
+      "lon": "-65.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lules",
+      "en": "Lules",
+      "slug": "lules-ar090063"
+    },
+    "code": {
+      "id": "AR090063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.89",
+      "lon": "-65.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Monteros",
+      "en": "Monteros",
+      "slug": "monteros-ar090070"
+    },
+    "code": {
+      "id": "AR090070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.109",
+      "lon": "-65.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Río Chico",
+      "en": "Rio Chico",
+      "slug": "rio-chico-ar090077"
+    },
+    "code": {
+      "id": "AR090077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.444",
+      "lon": "-65.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Simoca",
+      "en": "Simoca",
+      "slug": "simoca-ar090091"
+    },
+    "code": {
+      "id": "AR090091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.408",
+      "lon": "-65.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tafí del Valle",
+      "en": "Tafi del Valle",
+      "slug": "tafi-del-valle-ar090098"
+    },
+    "code": {
+      "id": "AR090098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.479",
+      "lon": "-65.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tafí Viejo",
+      "en": "Tafi Viejo",
+      "slug": "tafi-viejo-ar090105"
+    },
+    "code": {
+      "id": "AR090105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.648",
+      "lon": "-65.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Trancas",
+      "en": "Trancas",
+      "slug": "trancas-ar090112"
+    },
+    "code": {
+      "id": "AR090112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.332",
+      "lon": "-65.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR090119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Yerba Buena",
+      "en": "Yerba Buena",
+      "slug": "yerba-buena-ar090119"
+    },
+    "code": {
+      "id": "AR090119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR090",
+        "level": 1,
+        "name": {
+          "local": "Tucumán",
+          "en": "Tucuman",
+          "slug": "tucuman-ar090"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.783",
+      "lon": "-65.32"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,119 @@
+# La Pampa — Argentina Administrative Divisions
+
+> 22 departments, 0 localitys
+> Code: AR042
+> Coordinates: -34.254, -64.695
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Atreuco
+
+Code: AR042007, Coordinates: -37.038, -63.775
+Localitys: 0
+
+### Caleu Caleu
+
+Code: AR042014, Coordinates: -38.648, -63.876
+Localitys: 0
+
+### Capital
+
+Code: AR042021, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### Catriló (Catrilo)
+
+Code: AR042028, Coordinates: -36.585, -63.66
+Localitys: 0
+
+### Chalileo
+
+Code: AR042049, Coordinates: -36.395, -66.558
+Localitys: 0
+
+### Chapaleufú (Chapaleufu)
+
+Code: AR042056, Coordinates: -35.23, -63.66
+Localitys: 0
+
+### Chical Có (Chical Co)
+
+Code: AR042063, Coordinates: -36.405, -67.689
+Localitys: 0
+
+### Conhelo
+
+Code: AR042035, Coordinates: -36.04, -64.51
+Localitys: 0
+
+### Curacó (Curaco)
+
+Code: AR042042, Coordinates: -38.215, -66.224
+Localitys: 0
+
+### Guatraché (Guatrache)
+
+Code: AR042070, Coordinates: -37.494, -63.775
+Localitys: 0
+
+### Hucal
+
+Code: AR042077, Coordinates: -37.992, -63.944
+Localitys: 0
+
+### Lihuel Calel
+
+Code: AR042084, Coordinates: -38.26, -65.076
+Localitys: 0
+
+### Limay Mahuida
+
+Code: AR042091, Coordinates: -37.245, -66.537
+Localitys: 0
+
+### Loventué (Loventue)
+
+Code: AR042098, Coordinates: -36.489, -65.518
+Localitys: 0
+
+### Maracó (Maraco)
+
+Code: AR042105, Coordinates: -35.685, -63.66
+Localitys: 0
+
+### Puelén (Puelen)
+
+Code: AR042112, Coordinates: -37.257, -67.584
+Localitys: 0
+
+### Quemú Quemú (Quemu Quemu)
+
+Code: AR042119, Coordinates: -36.136, -63.661
+Localitys: 0
+
+### Rancul
+
+Code: AR042126, Coordinates: -35.405, -64.8
+Localitys: 0
+
+### Realicó (Realico)
+
+Code: AR042133, Coordinates: -35.23, -64.214
+Localitys: 0
+
+### Toay
+
+Code: AR042140, Coordinates: -36.707, -64.767
+Localitys: 0
+
+### Trenel
+
+Code: AR042147, Coordinates: -35.642, -64.217
+Localitys: 0
+
+### Utracán (Utracan)
+
+Code: AR042154, Coordinates: -37.346, -65.07
+Localitys: 0
+

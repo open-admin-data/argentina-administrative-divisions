@@ -1,0 +1,47 @@
+{
+  "id": "AR022043",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Fray Justo Santa María de Oro",
+    "en": "Fray Justo Santa Maria de Oro",
+    "slug": "fray-justo-santa-maria-de-oro-ar022043"
+  },
+  "code": {
+    "id": "AR022043",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR022",
+    "level": 1,
+    "name": {
+      "local": "Chaco",
+      "en": "Chaco",
+      "slug": "chaco-ar022"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.9",
+    "lon": "-61.299"
+  },
+  "metadata": {},
+  "source": {}
+}

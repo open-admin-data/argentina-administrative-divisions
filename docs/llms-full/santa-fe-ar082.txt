@@ -1,0 +1,104 @@
+# Santa Fe — Argentina Administrative Divisions
+
+> 19 departments, 0 localitys
+> Code: AR082
+> Coordinates: -31.36, -61.991
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### 9 de Julio
+
+Code: AR082077, Coordinates: -28.835, -61.398
+Localitys: 0
+
+### Belgrano
+
+Code: AR082007, Coordinates: -29.102, -62.141
+Localitys: 0
+
+### Caseros
+
+Code: AR082014, Coordinates: -33.222, -61.489
+Localitys: 0
+
+### Castellanos
+
+Code: AR082021, Coordinates: -31.225, -61.649
+Localitys: 0
+
+### Constitución (Constitucion)
+
+Code: AR082028, Coordinates: -33.422, -60.791
+Localitys: 0
+
+### Garay
+
+Code: AR082035, Coordinates: -31.026, -60.126
+Localitys: 0
+
+### General López (General Lopez)
+
+Code: AR082042, Coordinates: -33.895, -61.928
+Localitys: 0
+
+### General Obligado
+
+Code: AR082049, Coordinates: -28.643, -59.467
+Localitys: 0
+
+### Iriondo
+
+Code: AR082056, Coordinates: -32.658, -61.267
+Localitys: 0
+
+### La Capital
+
+Code: AR082063, Coordinates: -31.331, -60.647
+Localitys: 0
+
+### Las Colonias
+
+Code: AR082070, Coordinates: -31.528, -61.116
+Localitys: 0
+
+### Rosario
+
+Code: AR082084, Coordinates: -33.131, -60.711
+Localitys: 0
+
+### San Cristobal
+
+Code: AR082091, Coordinates: -30.285, -61.514
+Localitys: 0
+
+### San Javier
+
+Code: AR082098, Coordinates: -30.12, -59.857
+Localitys: 0
+
+### San Jerónimo (San Jeronimo)
+
+Code: AR082105, Coordinates: -32.153, -61.056
+Localitys: 0
+
+### San Justo
+
+Code: AR082112, Coordinates: -30.233, -60.423
+Localitys: 0
+
+### San Lorenzo
+
+Code: AR082119, Coordinates: -27.357, -60.37
+Localitys: 0
+
+### San Martín (San Martin)
+
+Code: AR082126, Coordinates: -28.194, -63.825
+Localitys: 0
+
+### Vera
+
+Code: AR082133, Coordinates: -28.783, -60.468
+Localitys: 0
+

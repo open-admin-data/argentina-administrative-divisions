@@ -1,0 +1,47 @@
+{
+  "id": "AR010007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Ambato",
+    "en": "Ambato",
+    "slug": "ambato-ar010007"
+  },
+  "code": {
+    "id": "AR010007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR010",
+    "level": 1,
+    "name": {
+      "local": "Catamarca",
+      "en": "Catamarca",
+      "slug": "catamarca-ar010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.987",
+    "lon": "-65.926"
+  },
+  "metadata": {},
+  "source": {}
+}

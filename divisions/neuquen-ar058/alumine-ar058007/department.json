@@ -1,0 +1,47 @@
+{
+  "id": "AR058007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Aluminé",
+    "en": "Alumine",
+    "slug": "alumine-ar058007"
+  },
+  "code": {
+    "id": "AR058007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR058",
+    "level": 1,
+    "name": {
+      "local": "Neuquén",
+      "en": "Neuquen",
+      "slug": "neuquen-ar058"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR058",
+      "level": 1,
+      "name": {
+        "local": "Neuquén",
+        "en": "Neuquen",
+        "slug": "neuquen-ar058"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-39.141",
+    "lon": "-71.055"
+  },
+  "metadata": {},
+  "source": {}
+}

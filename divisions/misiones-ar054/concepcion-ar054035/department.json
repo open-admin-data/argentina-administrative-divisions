@@ -1,0 +1,47 @@
+{
+  "id": "AR054035",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Concepción",
+    "en": "Concepcion",
+    "slug": "concepcion-ar054035"
+  },
+  "code": {
+    "id": "AR054035",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR054",
+    "level": 1,
+    "name": {
+      "local": "Misiones",
+      "en": "Misiones",
+      "slug": "misiones-ar054"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.907",
+    "lon": "-55.463"
+  },
+  "metadata": {},
+  "source": {}
+}

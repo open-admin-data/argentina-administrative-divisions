@@ -1,0 +1,17 @@
+id,name.local,name.en,name.slug,code.id,children_count.locality,geo.lat,geo.lon
+AR010007,Ambato,Ambato,ambato-ar010007,AR010007,0,-27.987,-65.926
+AR010014,Ancasti,Ancasti,ancasti-ar010014,AR010014,0,-28.877,-65.501
+AR010021,Andalgalá,Andalgala,andalgala-ar010021,AR010021,0,-27.556,-66.365
+AR010028,Antofagasta de la Sierra,Antofagasta de la Sierra,antofagasta-de-la-sierra-ar010028,AR010028,0,-25.953,-67.697
+AR010035,Belén,Belen,belen-ar010035,AR010035,0,-27.145,-66.931
+AR010042,Capayán,Capayan,capayan-ar010042,AR010042,0,-28.939,-65.835
+AR010049,Capital,Capital,capital-ar010049,AR010049,0,-26.83,-65.217
+AR010056,El Alto,El Alto,el-alto-ar010056,AR010056,0,-28.421,-65.364
+AR010063,Fray Mamerto Esquiú,Fray Mamerto Esquiu,fray-mamerto-esquiu-ar010063,AR010063,0,-28.338,-65.732
+AR010070,La Paz,La Paz,la-paz-ar010070,AR010070,0,-33.753,-67.24
+AR010077,Paclin,Paclin,paclin-ar010077,AR010077,0,-28.097,-65.663
+AR010084,Poman,Poman,poman-ar010084,AR010084,0,-28.15,-66.332
+AR010091,Santa María,Santa Maria,santa-maria-ar010091,AR010091,0,-26.91,-66.256
+AR010098,Santa Rosa,Santa Rosa,santa-rosa-ar010098,AR010098,0,-33.628,-68.002
+AR010105,Tinogasta,Tinogasta,tinogasta-ar010105,AR010105,0,-27.486,-67.913
+AR010112,Valle Viejo,Valle Viejo,valle-viejo-ar010112,AR010112,0,-28.584,-65.709

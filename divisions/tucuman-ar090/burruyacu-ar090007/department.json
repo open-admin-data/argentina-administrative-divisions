@@ -1,0 +1,47 @@
+{
+  "id": "AR090007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Burruyacú",
+    "en": "Burruyacu",
+    "slug": "burruyacu-ar090007"
+  },
+  "code": {
+    "id": "AR090007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR090",
+    "level": 1,
+    "name": {
+      "local": "Tucumán",
+      "en": "Tucuman",
+      "slug": "tucuman-ar090"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.526",
+    "lon": "-64.813"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "AR078007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Corpen Aike",
+      "en": "Corpen Aike",
+      "slug": "corpen-aike-ar078007"
+    },
+    "code": {
+      "id": "AR078007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR078",
+        "level": 1,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-ar078"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-50.04",
+      "lon": "-69.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR078014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Deseado",
+      "en": "Deseado",
+      "slug": "deseado-ar078014"
+    },
+    "code": {
+      "id": "AR078014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR078",
+        "level": 1,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-ar078"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-47.194",
+      "lon": "-68.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR078021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Güer Aike",
+      "en": "Guer Aike",
+      "slug": "guer-aike-ar078021"
+    },
+    "code": {
+      "id": "AR078021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR078",
+        "level": 1,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-ar078"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-45.481",
+      "lon": "-69.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR078028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lago Argentino",
+      "en": "Lago Argentino",
+      "slug": "lago-argentino-ar078028"
+    },
+    "code": {
+      "id": "AR078028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR078",
+        "level": 1,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-ar078"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-49.794",
+      "lon": "-72.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR078035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lago Buenos Aires",
+      "en": "Lago Buenos Aires",
+      "slug": "lago-buenos-aires-ar078035"
+    },
+    "code": {
+      "id": "AR078035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR078",
+        "level": 1,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-ar078"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-46.703",
+      "lon": "-70.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR078042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Magallanes",
+      "en": "Magallanes",
+      "slug": "magallanes-ar078042"
+    },
+    "code": {
+      "id": "AR078042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR078",
+        "level": 1,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-ar078"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-48.92",
+      "lon": "-68.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR078049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Río Chico",
+      "en": "Rio Chico",
+      "slug": "rio-chico-ar078049"
+    },
+    "code": {
+      "id": "AR078049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR078",
+        "level": 1,
+        "name": {
+          "local": "Santa Cruz",
+          "en": "Santa Cruz",
+          "slug": "santa-cruz-ar078"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.444",
+      "lon": "-65.752"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

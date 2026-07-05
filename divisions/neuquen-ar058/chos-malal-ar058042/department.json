@@ -1,0 +1,47 @@
+{
+  "id": "AR058042",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Chos Malal",
+    "en": "Chos Malal",
+    "slug": "chos-malal-ar058042"
+  },
+  "code": {
+    "id": "AR058042",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR058",
+    "level": 1,
+    "name": {
+      "local": "Neuquén",
+      "en": "Neuquen",
+      "slug": "neuquen-ar058"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR058",
+      "level": 1,
+      "name": {
+        "local": "Neuquén",
+        "en": "Neuquen",
+        "slug": "neuquen-ar058"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-36.898",
+    "lon": "-70.282"
+  },
+  "metadata": {},
+  "source": {}
+}

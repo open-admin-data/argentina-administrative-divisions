@@ -1,0 +1,47 @@
+{
+  "id": "AR082133",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Vera",
+    "en": "Vera",
+    "slug": "vera-ar082133"
+  },
+  "code": {
+    "id": "AR082133",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR082",
+    "level": 1,
+    "name": {
+      "local": "Santa Fe",
+      "en": "Santa Fe",
+      "slug": "santa-fe-ar082"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR082",
+      "level": 1,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-ar082"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.783",
+    "lon": "-60.468"
+  },
+  "metadata": {},
+  "source": {}
+}

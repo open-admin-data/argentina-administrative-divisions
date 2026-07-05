@@ -1,0 +1,47 @@
+{
+  "id": "AR034056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Pirane",
+    "en": "Pirane",
+    "slug": "pirane-ar034056"
+  },
+  "code": {
+    "id": "AR034056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR034",
+    "level": 1,
+    "name": {
+      "local": "Formosa",
+      "en": "Formosa",
+      "slug": "formosa-ar034"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.78",
+    "lon": "-59.275"
+  },
+  "metadata": {},
+  "source": {}
+}

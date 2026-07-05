@@ -1,0 +1,47 @@
+{
+  "id": "AR070105",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Sarmiento",
+    "en": "Sarmiento",
+    "slug": "sarmiento-ar070105"
+  },
+  "code": {
+    "id": "AR070105",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR070",
+    "level": 1,
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ar070"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.037",
+    "lon": "-63.51"
+  },
+  "metadata": {},
+  "source": {}
+}

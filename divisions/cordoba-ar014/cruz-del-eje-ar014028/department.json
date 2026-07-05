@@ -1,0 +1,47 @@
+{
+  "id": "AR014028",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Cruz del Eje",
+    "en": "Cruz del Eje",
+    "slug": "cruz-del-eje-ar014028"
+  },
+  "code": {
+    "id": "AR014028",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR014",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ar014"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.665",
+    "lon": "-65.122"
+  },
+  "metadata": {},
+  "source": {}
+}

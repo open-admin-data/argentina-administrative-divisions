@@ -1,0 +1,19 @@
+# Tierra del Fuego — Argentina Administrative Divisions
+
+> 2 departments, 0 localitys
+> Code: AR094
+> Coordinates: -54.452, -67.315
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Río Grande (Rio Grande)
+
+Code: AR094007, Coordinates: -54.112, -68.073
+Localitys: 0
+
+### Ushuaia
+
+Code: AR094014, Coordinates: -54.793, -66.558
+Localitys: 0
+

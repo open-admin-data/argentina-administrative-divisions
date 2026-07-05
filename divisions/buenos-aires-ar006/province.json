@@ -1,0 +1,34 @@
+{
+  "id": "AR006",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Buenos Aires",
+    "en": "Buenos Aires",
+    "slug": "buenos-aires-ar006"
+  },
+  "code": {
+    "id": "AR006",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 134,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.479",
+    "lon": "-60.536"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/buenos-aires-ar006/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

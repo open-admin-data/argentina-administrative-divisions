@@ -1,0 +1,47 @@
+{
+  "id": "AR046014",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Capital",
+    "en": "Capital",
+    "slug": "capital-ar046014"
+  },
+  "code": {
+    "id": "AR046014",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR046",
+    "level": 1,
+    "name": {
+      "local": "La Rioja",
+      "en": "La Rioja",
+      "slug": "la-rioja-ar046"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.83",
+    "lon": "-65.217"
+  },
+  "metadata": {},
+  "source": {}
+}

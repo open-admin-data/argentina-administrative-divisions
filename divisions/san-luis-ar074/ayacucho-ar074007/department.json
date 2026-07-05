@@ -1,0 +1,47 @@
+{
+  "id": "AR074007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Ayacucho",
+    "en": "Ayacucho",
+    "slug": "ayacucho-ar074007"
+  },
+  "code": {
+    "id": "AR074007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR074",
+    "level": 1,
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-ar074"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-37.039",
+    "lon": "-58.561"
+  },
+  "metadata": {},
+  "source": {}
+}

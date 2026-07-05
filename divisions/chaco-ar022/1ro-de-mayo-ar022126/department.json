@@ -1,0 +1,47 @@
+{
+  "id": "AR022126",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "1ro. de Mayo",
+    "en": "1ro. de Mayo",
+    "slug": "1ro-de-mayo-ar022126"
+  },
+  "code": {
+    "id": "AR022126",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR022",
+    "level": 1,
+    "name": {
+      "local": "Chaco",
+      "en": "Chaco",
+      "slug": "chaco-ar022"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.781",
+    "lon": "-61.402"
+  },
+  "metadata": {},
+  "source": {}
+}

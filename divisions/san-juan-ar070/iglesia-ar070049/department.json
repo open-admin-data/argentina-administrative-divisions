@@ -1,0 +1,47 @@
+{
+  "id": "AR070049",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Iglesia",
+    "en": "Iglesia",
+    "slug": "iglesia-ar070049"
+  },
+  "code": {
+    "id": "AR070049",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR070",
+    "level": 1,
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ar070"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.487",
+    "lon": "-69.484"
+  },
+  "metadata": {},
+  "source": {}
+}

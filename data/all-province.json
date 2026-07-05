@@ -1,0 +1,818 @@
+[
+  {
+    "id": "AR022",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chaco",
+      "en": "Chaco",
+      "slug": "chaco-ar022"
+    },
+    "code": {
+      "id": "AR022",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 25,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.781",
+      "lon": "-61.402"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/chaco-ar022/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR006",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    },
+    "code": {
+      "id": "AR006",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 134,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.479",
+      "lon": "-60.536"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/buenos-aires-ar006/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR054",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Misiones",
+      "en": "Misiones",
+      "slug": "misiones-ar054"
+    },
+    "code": {
+      "id": "AR054",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 17,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.112",
+      "lon": "-59.914"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/misiones-ar054/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR062",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Río negro",
+      "en": "Rio negro",
+      "slug": "rio-negro-ar062"
+    },
+    "code": {
+      "id": "AR062",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 13,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.298",
+      "lon": "-64.303"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/rio-negro-ar062/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR070",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ar070"
+    },
+    "code": {
+      "id": "AR070",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 19,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.516",
+      "lon": "-65.431"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/san-juan-ar070/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR082",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Santa Fe",
+      "en": "Santa Fe",
+      "slug": "santa-fe-ar082"
+    },
+    "code": {
+      "id": "AR082",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 19,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.36",
+      "lon": "-61.991"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/santa-fe-ar082/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR086",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Santiago del Estero",
+      "en": "Santiago del Estero",
+      "slug": "santiago-del-estero-ar086"
+    },
+    "code": {
+      "id": "AR086",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 27,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.023",
+      "lon": "-63.957"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/santiago-del-estero-ar086/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR058",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Neuquén",
+      "en": "Neuquen",
+      "slug": "neuquen-ar058"
+    },
+    "code": {
+      "id": "AR058",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 16,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.379",
+      "lon": "-70.029"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/neuquen-ar058/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR010",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Catamarca",
+      "en": "Catamarca",
+      "slug": "catamarca-ar010"
+    },
+    "code": {
+      "id": "AR010",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 16,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.157",
+      "lon": "-65.275"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/catamarca-ar010/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR066",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Salta",
+      "en": "Salta",
+      "slug": "salta-ar066"
+    },
+    "code": {
+      "id": "AR066",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 23,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.22",
+      "lon": "-64.998"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/salta-ar066/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR094",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tierra del Fuego",
+      "en": "Tierra del Fuego",
+      "slug": "tierra-del-fuego-ar094"
+    },
+    "code": {
+      "id": "AR094",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 2,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-54.452",
+      "lon": "-67.315"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/tierra-del-fuego-ar094/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR046",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "La Rioja",
+      "en": "La Rioja",
+      "slug": "la-rioja-ar046"
+    },
+    "code": {
+      "id": "AR046",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 18,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.086",
+      "lon": "-64.924"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/la-rioja-ar046/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR042",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "La Pampa",
+      "en": "La Pampa",
+      "slug": "la-pampa-ar042"
+    },
+    "code": {
+      "id": "AR042",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 22,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.254",
+      "lon": "-64.695"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/la-pampa-ar042/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR074",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-ar074"
+    },
+    "code": {
+      "id": "AR074",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 9,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.393",
+      "lon": "-63.003"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/san-luis-ar074/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR018",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Corrientes",
+      "en": "Corrientes",
+      "slug": "corrientes-ar018"
+    },
+    "code": {
+      "id": "AR018",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 25,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.911",
+      "lon": "-60.598"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/corrientes-ar018/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR034",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Formosa",
+      "en": "Formosa",
+      "slug": "formosa-ar034"
+    },
+    "code": {
+      "id": "AR034",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 9,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.197",
+      "lon": "-59.667"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/formosa-ar034/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR026",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chubut",
+      "en": "Chubut",
+      "slug": "chubut-ar026"
+    },
+    "code": {
+      "id": "AR026",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 15,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-40.865",
+      "lon": "-67.601"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/chubut-ar026/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR090",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Tucumán",
+      "en": "Tucuman",
+      "slug": "tucuman-ar090"
+    },
+    "code": {
+      "id": "AR090",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 17,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.903",
+      "lon": "-65.169"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/tucuman-ar090/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR014",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ar014"
+    },
+    "code": {
+      "id": "AR014",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 26,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.287",
+      "lon": "-63.762"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/cordoba-ar014/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR050",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "slug": "mendoza-ar050"
+    },
+    "code": {
+      "id": "AR050",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 18,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.266",
+      "lon": "-64.954"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/mendoza-ar050/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR038",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Jujuy",
+      "en": "Jujuy",
+      "slug": "jujuy-ar038"
+    },
+    "code": {
+      "id": "AR038",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 16,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.187",
+      "lon": "-64.52"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/jujuy-ar038/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR030",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Entre Ríos",
+      "en": "Entre Rios",
+      "slug": "entre-rios-ar030"
+    },
+    "code": {
+      "id": "AR030",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 17,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.954",
+      "lon": "-60.131"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/entre-rios-ar030/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR002",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ciudad de Buenos Aires",
+      "en": "Ciudad de Buenos Aires",
+      "slug": "ciudad-de-buenos-aires-ar002"
+    },
+    "code": {
+      "id": "AR002",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 15,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.613",
+      "lon": "-58.446"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/ciudad-de-buenos-aires-ar002/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  },
+  {
+    "id": "AR078",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-ar078"
+    },
+    "code": {
+      "id": "AR078",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "department": 7,
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-45.481",
+      "lon": "-69.428"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ar/provinces/santa-cruz-ar078/",
+      "api": "https://openadmindata.org/api/ar/"
+    }
+  }
+]

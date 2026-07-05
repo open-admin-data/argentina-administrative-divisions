@@ -1,0 +1,425 @@
+[
+  {
+    "id": "AR034007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Bermejo",
+      "en": "Bermejo",
+      "slug": "bermejo-ar034007"
+    },
+    "code": {
+      "id": "AR034007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR034",
+        "level": 1,
+        "name": {
+          "local": "Formosa",
+          "en": "Formosa",
+          "slug": "formosa-ar034"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.088",
+      "lon": "-61.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR034014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Formosa",
+      "en": "Formosa",
+      "slug": "formosa-ar034014"
+    },
+    "code": {
+      "id": "AR034014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR034",
+        "level": 1,
+        "name": {
+          "local": "Formosa",
+          "en": "Formosa",
+          "slug": "formosa-ar034"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.905",
+      "lon": "-58.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR034021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Laishi",
+      "en": "Laishi",
+      "slug": "laishi-ar034021"
+    },
+    "code": {
+      "id": "AR034021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR034",
+        "level": 1,
+        "name": {
+          "local": "Formosa",
+          "en": "Formosa",
+          "slug": "formosa-ar034"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.553",
+      "lon": "-58.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR034028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Matacos",
+      "en": "Matacos",
+      "slug": "matacos-ar034028"
+    },
+    "code": {
+      "id": "AR034028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR034",
+        "level": 1,
+        "name": {
+          "local": "Formosa",
+          "en": "Formosa",
+          "slug": "formosa-ar034"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.857",
+      "lon": "-62.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR034035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Patiño",
+      "en": "Patino",
+      "slug": "patino-ar034035"
+    },
+    "code": {
+      "id": "AR034035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR034",
+        "level": 1,
+        "name": {
+          "local": "Formosa",
+          "en": "Formosa",
+          "slug": "formosa-ar034"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.197",
+      "lon": "-59.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR034042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pilagás",
+      "en": "Pilagas",
+      "slug": "pilagas-ar034042"
+    },
+    "code": {
+      "id": "AR034042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR034",
+        "level": 1,
+        "name": {
+          "local": "Formosa",
+          "en": "Formosa",
+          "slug": "formosa-ar034"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.115",
+      "lon": "-58.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR034049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pilcomayo",
+      "en": "Pilcomayo",
+      "slug": "pilcomayo-ar034049"
+    },
+    "code": {
+      "id": "AR034049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR034",
+        "level": 1,
+        "name": {
+          "local": "Formosa",
+          "en": "Formosa",
+          "slug": "formosa-ar034"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.322",
+      "lon": "-58.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR034056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pirane",
+      "en": "Pirane",
+      "slug": "pirane-ar034056"
+    },
+    "code": {
+      "id": "AR034056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR034",
+        "level": 1,
+        "name": {
+          "local": "Formosa",
+          "en": "Formosa",
+          "slug": "formosa-ar034"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.78",
+      "lon": "-59.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR034063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ramón Lista",
+      "en": "Ramon Lista",
+      "slug": "ramon-lista-ar034063"
+    },
+    "code": {
+      "id": "AR034063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR034",
+        "level": 1,
+        "name": {
+          "local": "Formosa",
+          "en": "Formosa",
+          "slug": "formosa-ar034"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.213",
+      "lon": "-62.107"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

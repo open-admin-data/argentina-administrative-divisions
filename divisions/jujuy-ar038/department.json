@@ -1,0 +1,754 @@
+[
+  {
+    "id": "AR038007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cochinoca",
+      "en": "Cochinoca",
+      "slug": "cochinoca-ar038007"
+    },
+    "code": {
+      "id": "AR038007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.904",
+      "lon": "-65.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Dr. Manuel Belgrano",
+      "en": "Dr. Manuel Belgrano",
+      "slug": "dr-manuel-belgrano-ar038021"
+    },
+    "code": {
+      "id": "AR038021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.187",
+      "lon": "-64.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "El Carmen",
+      "en": "El Carmen",
+      "slug": "el-carmen-ar038014"
+    },
+    "code": {
+      "id": "AR038014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.457",
+      "lon": "-65.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Humahuaca",
+      "en": "Humahuaca",
+      "slug": "humahuaca-ar038028"
+    },
+    "code": {
+      "id": "AR038028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.092",
+      "lon": "-65.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ledesma",
+      "en": "Ledesma",
+      "slug": "ledesma-ar038035"
+    },
+    "code": {
+      "id": "AR038035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.83",
+      "lon": "-64.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Palpalá",
+      "en": "Palpala",
+      "slug": "palpala-ar038042"
+    },
+    "code": {
+      "id": "AR038042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.195",
+      "lon": "-65.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rinconada",
+      "en": "Rinconada",
+      "slug": "rinconada-ar038049"
+    },
+    "code": {
+      "id": "AR038049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.631",
+      "lon": "-66.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-ar038056"
+    },
+    "code": {
+      "id": "AR038056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-40.722",
+      "lon": "-65.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-ar038063"
+    },
+    "code": {
+      "id": "AR038063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.784",
+      "lon": "-59.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Santa Bárbara",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-ar038070"
+    },
+    "code": {
+      "id": "AR038070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.997",
+      "lon": "-64.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Santa Catalina",
+      "en": "Santa Catalina",
+      "slug": "santa-catalina-ar038077"
+    },
+    "code": {
+      "id": "AR038077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.087",
+      "lon": "-66.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Susques",
+      "en": "Susques",
+      "slug": "susques-ar038084"
+    },
+    "code": {
+      "id": "AR038084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.503",
+      "lon": "-66.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038094",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tilcara",
+      "en": "Tilcara",
+      "slug": "tilcara-ar038094"
+    },
+    "code": {
+      "id": "AR038094",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.55",
+      "lon": "-65.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tumbaya",
+      "en": "Tumbaya",
+      "slug": "tumbaya-ar038098"
+    },
+    "code": {
+      "id": "AR038098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.663",
+      "lon": "-65.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Valle Grande",
+      "en": "Valle Grande",
+      "slug": "valle-grande-ar038105"
+    },
+    "code": {
+      "id": "AR038105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.486",
+      "lon": "-65.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR038112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Yaví",
+      "en": "Yavi",
+      "slug": "yavi-ar038112"
+    },
+    "code": {
+      "id": "AR038112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR038",
+        "level": 1,
+        "name": {
+          "local": "Jujuy",
+          "en": "Jujuy",
+          "slug": "jujuy-ar038"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.282",
+      "lon": "-65.558"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

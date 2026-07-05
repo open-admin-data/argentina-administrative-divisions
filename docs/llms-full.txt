@@ -1,0 +1,59 @@
+# Argentina Administrative Divisions — Full Reference
+
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Per-Province Data Files
+
+- [Chaco](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/chaco-ar022.txt) — 25 departments, 0 localitys
+- [Buenos Aires](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/buenos-aires-ar006.txt) — 134 departments, 0 localitys
+- [Misiones](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/misiones-ar054.txt) — 17 departments, 0 localitys
+- [Rio negro](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/rio-negro-ar062.txt) — 13 departments, 0 localitys
+- [San Juan](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/san-juan-ar070.txt) — 19 departments, 0 localitys
+- [Santa Fe](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/santa-fe-ar082.txt) — 19 departments, 0 localitys
+- [Santiago del Estero](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/santiago-del-estero-ar086.txt) — 27 departments, 0 localitys
+- [Neuquen](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/neuquen-ar058.txt) — 16 departments, 0 localitys
+- [Catamarca](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/catamarca-ar010.txt) — 16 departments, 0 localitys
+- [Salta](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/salta-ar066.txt) — 23 departments, 0 localitys
+- [Tierra del Fuego](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/tierra-del-fuego-ar094.txt) — 2 departments, 0 localitys
+- [La Rioja](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/la-rioja-ar046.txt) — 18 departments, 0 localitys
+- [La Pampa](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/la-pampa-ar042.txt) — 22 departments, 0 localitys
+- [San Luis](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/san-luis-ar074.txt) — 9 departments, 0 localitys
+- [Corrientes](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/corrientes-ar018.txt) — 25 departments, 0 localitys
+- [Formosa](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/formosa-ar034.txt) — 9 departments, 0 localitys
+- [Chubut](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/chubut-ar026.txt) — 15 departments, 0 localitys
+- [Tucuman](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/tucuman-ar090.txt) — 17 departments, 0 localitys
+- [Cordoba](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/cordoba-ar014.txt) — 26 departments, 0 localitys
+- [Mendoza](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/mendoza-ar050.txt) — 18 departments, 0 localitys
+- [Jujuy](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/jujuy-ar038.txt) — 16 departments, 0 localitys
+- [Entre Rios](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/entre-rios-ar030.txt) — 17 departments, 0 localitys
+- [Ciudad de Buenos Aires](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/ciudad-de-buenos-aires-ar002.txt) — 15 departments, 0 localitys
+- [Santa Cruz](https://github.com/open-admin-data/argentina-administrative-divisions/blob/main/docs/llms-full/santa-cruz-ar078.txt) — 7 departments, 0 localitys
+
+## Summary
+
+| Province | Departments | Localitys | 
+|---|---|---|
+| Chaco | 25 | 0 | 
+| Buenos Aires | 134 | 0 | 
+| Misiones | 17 | 0 | 
+| Rio negro | 13 | 0 | 
+| San Juan | 19 | 0 | 
+| Santa Fe | 19 | 0 | 
+| Santiago del Estero | 27 | 0 | 
+| Neuquen | 16 | 0 | 
+| Catamarca | 16 | 0 | 
+| Salta | 23 | 0 | 
+| Tierra del Fuego | 2 | 0 | 
+| La Rioja | 18 | 0 | 
+| La Pampa | 22 | 0 | 
+| San Luis | 9 | 0 | 
+| Corrientes | 25 | 0 | 
+| Formosa | 9 | 0 | 
+| Chubut | 15 | 0 | 
+| Tucuman | 17 | 0 | 
+| Cordoba | 26 | 0 | 
+| Mendoza | 18 | 0 | 
+| Jujuy | 16 | 0 | 
+| Entre Rios | 17 | 0 | 
+| Ciudad de Buenos Aires | 15 | 0 | 
+| Santa Cruz | 7 | 0 | 

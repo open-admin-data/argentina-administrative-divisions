@@ -1,0 +1,47 @@
+{
+  "id": "AR026007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Biedma",
+    "en": "Biedma",
+    "slug": "biedma-ar026007"
+  },
+  "code": {
+    "id": "AR026007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR026",
+    "level": 1,
+    "name": {
+      "local": "Chubut",
+      "en": "Chubut",
+      "slug": "chubut-ar026"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-42.425",
+    "lon": "-65.317"
+  },
+  "metadata": {},
+  "source": {}
+}

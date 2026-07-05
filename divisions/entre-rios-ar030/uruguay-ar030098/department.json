@@ -1,0 +1,47 @@
+{
+  "id": "AR030098",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Uruguay",
+    "en": "Uruguay",
+    "slug": "uruguay-ar030098"
+  },
+  "code": {
+    "id": "AR030098",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR030",
+    "level": 1,
+    "name": {
+      "local": "Entre Ríos",
+      "en": "Entre Rios",
+      "slug": "entre-rios-ar030"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.39",
+    "lon": "-58.501"
+  },
+  "metadata": {},
+  "source": {}
+}

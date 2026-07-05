@@ -1,0 +1,47 @@
+{
+  "id": "AR066126",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Orán",
+    "en": "Oran",
+    "slug": "oran-ar066126"
+  },
+  "code": {
+    "id": "AR066126",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR066",
+    "level": 1,
+    "name": {
+      "local": "Salta",
+      "en": "Salta",
+      "slug": "salta-ar066"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.757",
+    "lon": "-63.809"
+  },
+  "metadata": {},
+  "source": {}
+}

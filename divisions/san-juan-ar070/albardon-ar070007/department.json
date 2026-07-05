@@ -1,0 +1,47 @@
+{
+  "id": "AR070007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Albardón",
+    "en": "Albardon",
+    "slug": "albardon-ar070007"
+  },
+  "code": {
+    "id": "AR070007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR070",
+    "level": 1,
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ar070"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.195",
+    "lon": "-68.437"
+  },
+  "metadata": {},
+  "source": {}
+}

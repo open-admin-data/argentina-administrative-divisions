@@ -1,0 +1,99 @@
+# La Rioja — Argentina Administrative Divisions
+
+> 18 departments, 0 localitys
+> Code: AR046
+> Coordinates: -30.086, -64.924
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Arauco
+
+Code: AR046007, Coordinates: -28.489, -66.713
+Localitys: 0
+
+### Capital
+
+Code: AR046014, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### Castro Barros
+
+Code: AR046021, Coordinates: -28.84, -66.923
+Localitys: 0
+
+### Chamical
+
+Code: AR046035, Coordinates: -30.144, -65.956
+Localitys: 0
+
+### Chilecito
+
+Code: AR046042, Coordinates: -29.4, -67.428
+Localitys: 0
+
+### Coronel Felipe Varela
+
+Code: AR046028, Coordinates: -29.444, -68.34
+Localitys: 0
+
+### Famatina
+
+Code: AR046049, Coordinates: -28.695, -67.565
+Localitys: 0
+
+### General Angel V. Peñaloza (General Angel V. Penaloza)
+
+Code: AR046056, Coordinates: -30.086, -64.924
+Localitys: 0
+
+### General Belgrano
+
+Code: AR046063, Coordinates: -30.57, -65.923
+Localitys: 0
+
+### General Juan F.Quiroga
+
+Code: AR046070, Coordinates: -30.837, -66.859
+Localitys: 0
+
+### General Lamadrid
+
+Code: AR046077, Coordinates: -28.832, -68.711
+Localitys: 0
+
+### General Ocampo
+
+Code: AR046084, Coordinates: -31.01, -66.058
+Localitys: 0
+
+### General San Martín (General San Martin)
+
+Code: AR046091, Coordinates: -31.6, -66.022
+Localitys: 0
+
+### Independencia
+
+Code: AR046105, Coordinates: -30.161, -67.268
+Localitys: 0
+
+### Rosario Vera Peñaloza (Rosario Vera Penaloza)
+
+Code: AR046112, Coordinates: -30.086, -64.924
+Localitys: 0
+
+### San Blas de los Sauces
+
+Code: AR046119, Coordinates: -28.512, -67.134
+Localitys: 0
+
+### Sanagasta
+
+Code: AR046126, Coordinates: -29.17, -67.068
+Localitys: 0
+
+### Vinchina
+
+Code: AR046098, Coordinates: -28.331, -68.525
+Localitys: 0
+

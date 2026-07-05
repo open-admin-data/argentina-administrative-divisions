@@ -1,0 +1,94 @@
+# Entre Rios — Argentina Administrative Divisions
+
+> 17 departments, 0 localitys
+> Code: AR030
+> Coordinates: -31.954, -60.131
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Colón (Colon)
+
+Code: AR030008, Coordinates: -32.017, -58.369
+Localitys: 0
+
+### Concordia
+
+Code: AR030015, Coordinates: -31.261, -58.194
+Localitys: 0
+
+### Diamante
+
+Code: AR030021, Coordinates: -32.172, -60.511
+Localitys: 0
+
+### Federación (Federacion)
+
+Code: AR030028, Coordinates: -30.714, -58.164
+Localitys: 0
+
+### Federal
+
+Code: AR030035, Coordinates: -30.924, -58.85
+Localitys: 0
+
+### Feliciano
+
+Code: AR030042, Coordinates: -30.428, -58.708
+Localitys: 0
+
+### Gualeguay
+
+Code: AR030049, Coordinates: -32.893, -59.55
+Localitys: 0
+
+### Gualeguaychú (Gualeguaychu)
+
+Code: AR030056, Coordinates: -33.053, -58.806
+Localitys: 0
+
+### Islas del Ibicuy
+
+Code: AR030063, Coordinates: -33.637, -59.03
+Localitys: 0
+
+### La Paz
+
+Code: AR030070, Coordinates: -33.753, -67.24
+Localitys: 0
+
+### Nogoya
+
+Code: AR030077, Coordinates: -32.193, -59.789
+Localitys: 0
+
+### Paraná (Parana)
+
+Code: AR030084, Coordinates: -31.67, -60.04
+Localitys: 0
+
+### San Salvador
+
+Code: AR030088, Coordinates: -31.604, -58.405
+Localitys: 0
+
+### Tala
+
+Code: AR030091, Coordinates: -32.324, -59.299
+Localitys: 0
+
+### Uruguay
+
+Code: AR030098, Coordinates: -32.39, -58.501
+Localitys: 0
+
+### Victoria
+
+Code: AR030105, Coordinates: -32.755, -60.273
+Localitys: 0
+
+### Villaguay
+
+Code: AR030113, Coordinates: -31.711, -59.046
+Localitys: 0
+

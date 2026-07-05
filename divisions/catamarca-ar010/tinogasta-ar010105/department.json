@@ -1,0 +1,47 @@
+{
+  "id": "AR010105",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tinogasta",
+    "en": "Tinogasta",
+    "slug": "tinogasta-ar010105"
+  },
+  "code": {
+    "id": "AR010105",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR010",
+    "level": 1,
+    "name": {
+      "local": "Catamarca",
+      "en": "Catamarca",
+      "slug": "catamarca-ar010"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.486",
+    "lon": "-67.913"
+  },
+  "metadata": {},
+  "source": {}
+}

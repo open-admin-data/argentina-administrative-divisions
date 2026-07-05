@@ -1,0 +1,47 @@
+{
+  "id": "AR018014",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Berón de Astrada",
+    "en": "Beron de Astrada",
+    "slug": "beron-de-astrada-ar018014"
+  },
+  "code": {
+    "id": "AR018014",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR018",
+    "level": 1,
+    "name": {
+      "local": "Corrientes",
+      "en": "Corrientes",
+      "slug": "corrientes-ar018"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.474",
+    "lon": "-57.581"
+  },
+  "metadata": {},
+  "source": {}
+}

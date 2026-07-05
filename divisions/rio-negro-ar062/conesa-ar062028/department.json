@@ -1,0 +1,47 @@
+{
+  "id": "AR062028",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Conesa",
+    "en": "Conesa",
+    "slug": "conesa-ar062028"
+  },
+  "code": {
+    "id": "AR062028",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR062",
+    "level": 1,
+    "name": {
+      "local": "Río negro",
+      "en": "Rio negro",
+      "slug": "rio-negro-ar062"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-40.155",
+    "lon": "-64.303"
+  },
+  "metadata": {},
+  "source": {}
+}

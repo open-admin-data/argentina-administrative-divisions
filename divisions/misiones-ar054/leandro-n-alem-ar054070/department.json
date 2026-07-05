@@ -1,0 +1,47 @@
+{
+  "id": "AR054070",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Leandro N. Alem",
+    "en": "Leandro N. Alem",
+    "slug": "leandro-n-alem-ar054070"
+  },
+  "code": {
+    "id": "AR054070",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR054",
+    "level": 1,
+    "name": {
+      "local": "Misiones",
+      "en": "Misiones",
+      "slug": "misiones-ar054"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.627",
+    "lon": "-55.381"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,613 @@
+[
+  {
+    "id": "AR062091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "25 de Mayo",
+      "en": "25 de Mayo",
+      "slug": "25-de-mayo-ar062091"
+    },
+    "code": {
+      "id": "AR062091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.014",
+      "lon": "-67.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "9 de Julio",
+      "en": "9 de Julio",
+      "slug": "9-de-julio-ar062049"
+    },
+    "code": {
+      "id": "AR062049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.835",
+      "lon": "-61.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Adolfo Alsina",
+      "en": "Adolfo Alsina",
+      "slug": "adolfo-alsina-ar062007"
+    },
+    "code": {
+      "id": "AR062007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.18",
+      "lon": "-63.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Avellaneda",
+      "en": "Avellaneda",
+      "slug": "avellaneda-ar062014"
+    },
+    "code": {
+      "id": "AR062014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.482",
+      "lon": "-63.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Bariloche",
+      "en": "Bariloche",
+      "slug": "bariloche-ar062021"
+    },
+    "code": {
+      "id": "AR062021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-41.515",
+      "lon": "-71.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Conesa",
+      "en": "Conesa",
+      "slug": "conesa-ar062028"
+    },
+    "code": {
+      "id": "AR062028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-40.155",
+      "lon": "-64.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "El Cuy",
+      "en": "El Cuy",
+      "slug": "el-cuy-ar062035"
+    },
+    "code": {
+      "id": "AR062035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-39.541",
+      "lon": "-68.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Roca",
+      "en": "General Roca",
+      "slug": "general-roca-ar062042"
+    },
+    "code": {
+      "id": "AR062042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.666",
+      "lon": "-67.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ñorquinco",
+      "en": "norquinco",
+      "slug": "norquinco-ar062056"
+    },
+    "code": {
+      "id": "AR062056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.298",
+      "lon": "-64.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pichi Mahuída",
+      "en": "Pichi Mahuida",
+      "slug": "pichi-mahuida-ar062063"
+    },
+    "code": {
+      "id": "AR062063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-39.378",
+      "lon": "-64.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pilnaniyeu",
+      "en": "Pilnaniyeu",
+      "slug": "pilnaniyeu-ar062070"
+    },
+    "code": {
+      "id": "AR062070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.298",
+      "lon": "-64.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-ar062077"
+    },
+    "code": {
+      "id": "AR062077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-40.722",
+      "lon": "-65.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR062084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Valcheta",
+      "en": "Valcheta",
+      "slug": "valcheta-ar062084"
+    },
+    "code": {
+      "id": "AR062084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR062",
+        "level": 1,
+        "name": {
+          "local": "Río negro",
+          "en": "Rio negro",
+          "slug": "rio-negro-ar062"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-40.98",
+      "lon": "-66.319"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "AR034028",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Matacos",
+    "en": "Matacos",
+    "slug": "matacos-ar034028"
+  },
+  "code": {
+    "id": "AR034028",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR034",
+    "level": 1,
+    "name": {
+      "local": "Formosa",
+      "en": "Formosa",
+      "slug": "formosa-ar034"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.857",
+    "lon": "-62.09"
+  },
+  "metadata": {},
+  "source": {}
+}

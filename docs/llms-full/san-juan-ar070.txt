@@ -1,0 +1,104 @@
+# San Juan — Argentina Administrative Divisions
+
+> 19 departments, 0 localitys
+> Code: AR070
+> Coordinates: -31.516, -65.431
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### 25 de Mayo
+
+Code: AR070126, Coordinates: -32.014, -67.759
+Localitys: 0
+
+### 9 de julio
+
+Code: AR070063, Coordinates: -28.835, -61.398
+Localitys: 0
+
+### Albardón (Albardon)
+
+Code: AR070007, Coordinates: -31.195, -68.437
+Localitys: 0
+
+### Angaco
+
+Code: AR070014, Coordinates: -31.185, -68.117
+Localitys: 0
+
+### Calingasta
+
+Code: AR070021, Coordinates: -31.481, -69.822
+Localitys: 0
+
+### Capital
+
+Code: AR070028, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### Caucete
+
+Code: AR070035, Coordinates: -31.49, -67.626
+Localitys: 0
+
+### Chimbas
+
+Code: AR070042, Coordinates: -31.475, -68.519
+Localitys: 0
+
+### Iglesia
+
+Code: AR070049, Coordinates: -29.487, -69.484
+Localitys: 0
+
+### Jáchal (Jachal)
+
+Code: AR070056, Coordinates: -30.424, -68.419
+Localitys: 0
+
+### Pocito
+
+Code: AR070070, Coordinates: -31.745, -68.585
+Localitys: 0
+
+### Rawson
+
+Code: AR070077, Coordinates: -31.678, -68.469
+Localitys: 0
+
+### Rivadavia
+
+Code: AR070084, Coordinates: -29.989, -62.317
+Localitys: 0
+
+### San Martín (San Martin)
+
+Code: AR070091, Coordinates: -28.194, -63.825
+Localitys: 0
+
+### Santa Lucía (Santa Lucia)
+
+Code: AR070098, Coordinates: -31.519, -68.461
+Localitys: 0
+
+### Sarmiento
+
+Code: AR070105, Coordinates: -28.037, -63.51
+Localitys: 0
+
+### Ullum
+
+Code: AR070112, Coordinates: -31.08, -68.954
+Localitys: 0
+
+### Valle Fértil (Valle Fertil)
+
+Code: AR070119, Coordinates: -30.697, -67.521
+Localitys: 0
+
+### Zonda
+
+Code: AR070133, Coordinates: -31.7, -68.936
+Localitys: 0
+

@@ -1,0 +1,47 @@
+{
+  "id": "AR066119",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Molinos",
+    "en": "Molinos",
+    "slug": "molinos-ar066119"
+  },
+  "code": {
+    "id": "AR066119",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR066",
+    "level": 1,
+    "name": {
+      "local": "Salta",
+      "en": "Salta",
+      "slug": "salta-ar066"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.363",
+    "lon": "-66.367"
+  },
+  "metadata": {},
+  "source": {}
+}

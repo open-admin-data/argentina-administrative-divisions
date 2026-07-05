@@ -1,0 +1,47 @@
+{
+  "id": "AR046028",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Coronel Felipe Varela",
+    "en": "Coronel Felipe Varela",
+    "slug": "coronel-felipe-varela-ar046028"
+  },
+  "code": {
+    "id": "AR046028",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR046",
+    "level": 1,
+    "name": {
+      "local": "La Rioja",
+      "en": "La Rioja",
+      "slug": "la-rioja-ar046"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.444",
+    "lon": "-68.34"
+  },
+  "metadata": {},
+  "source": {}
+}

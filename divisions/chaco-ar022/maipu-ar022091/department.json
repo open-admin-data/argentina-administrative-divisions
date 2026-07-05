@@ -1,0 +1,47 @@
+{
+  "id": "AR022091",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Maipú",
+    "en": "Maipu",
+    "slug": "maipu-ar022091"
+  },
+  "code": {
+    "id": "AR022091",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR022",
+    "level": 1,
+    "name": {
+      "local": "Chaco",
+      "en": "Chaco",
+      "slug": "chaco-ar022"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.338",
+    "lon": "-60.417"
+  },
+  "metadata": {},
+  "source": {}
+}

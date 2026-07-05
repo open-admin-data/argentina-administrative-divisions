@@ -1,0 +1,34 @@
+{
+  "id": "AR010",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Catamarca",
+    "en": "Catamarca",
+    "slug": "catamarca-ar010"
+  },
+  "code": {
+    "id": "AR010",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 16,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.157",
+    "lon": "-65.275"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/catamarca-ar010/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

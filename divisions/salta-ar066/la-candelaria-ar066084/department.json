@@ -1,0 +1,47 @@
+{
+  "id": "AR066084",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "La Candelaria",
+    "en": "La Candelaria",
+    "slug": "la-candelaria-ar066084"
+  },
+  "code": {
+    "id": "AR066084",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR066",
+    "level": 1,
+    "name": {
+      "local": "Salta",
+      "en": "Salta",
+      "slug": "salta-ar066"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.099",
+    "lon": "-65.187"
+  },
+  "metadata": {},
+  "source": {}
+}

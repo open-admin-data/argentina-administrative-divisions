@@ -1,0 +1,47 @@
+{
+  "id": "AR038105",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Valle Grande",
+    "en": "Valle Grande",
+    "slug": "valle-grande-ar038105"
+  },
+  "code": {
+    "id": "AR038105",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR038",
+    "level": 1,
+    "name": {
+      "local": "Jujuy",
+      "en": "Jujuy",
+      "slug": "jujuy-ar038"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.486",
+    "lon": "-65.014"
+  },
+  "metadata": {},
+  "source": {}
+}

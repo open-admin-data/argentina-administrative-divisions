@@ -1,0 +1,47 @@
+{
+  "id": "AR046056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "General Angel V. Peñaloza",
+    "en": "General Angel V. Penaloza",
+    "slug": "general-angel-v-penaloza-ar046056"
+  },
+  "code": {
+    "id": "AR046056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR046",
+    "level": 1,
+    "name": {
+      "local": "La Rioja",
+      "en": "La Rioja",
+      "slug": "la-rioja-ar046"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.086",
+    "lon": "-64.924"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR090042",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Juan B. Alberdi",
+    "en": "Juan B. Alberdi",
+    "slug": "juan-b-alberdi-ar090042"
+  },
+  "code": {
+    "id": "AR090042",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR090",
+    "level": 1,
+    "name": {
+      "local": "Tucumán",
+      "en": "Tucuman",
+      "slug": "tucuman-ar090"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.903",
+    "lon": "-65.169"
+  },
+  "metadata": {},
+  "source": {}
+}

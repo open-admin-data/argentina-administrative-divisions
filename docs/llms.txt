@@ -1,0 +1,100 @@
+# Argentina Administrative Divisions
+
+> Open dataset of Argentina's administrative hierarchy:
+> 24 provinces, 525 departments, 2,381 localitys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total provinces: 24
+- Total departments: 525
+- Total localitys: 2,381
+- Coordinates: included (all levels)
+- Last updated: 2026-07-05
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All provinces (JSON)](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/data/all-province.json)
+- [All departments (JSON)](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/data/all-department.json)
+- [All localitys (JSON)](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/data/all-locality.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/data/schema.json)
+
+## Browse by Province
+
+- [Chaco](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/chaco-ar022/) — 25 departments, 0 localitys
+- [Buenos Aires](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/buenos-aires-ar006/) — 134 departments, 0 localitys
+- [Misiones](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/misiones-ar054/) — 17 departments, 0 localitys
+- [Rio negro](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/rio-negro-ar062/) — 13 departments, 0 localitys
+- [San Juan](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/san-juan-ar070/) — 19 departments, 0 localitys
+- [Santa Fe](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/santa-fe-ar082/) — 19 departments, 0 localitys
+- [Santiago del Estero](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/santiago-del-estero-ar086/) — 27 departments, 0 localitys
+- [Neuquen](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/neuquen-ar058/) — 16 departments, 0 localitys
+- [Catamarca](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/catamarca-ar010/) — 16 departments, 0 localitys
+- [Salta](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/salta-ar066/) — 23 departments, 0 localitys
+- [Tierra del Fuego](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/tierra-del-fuego-ar094/) — 2 departments, 0 localitys
+- [La Rioja](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/la-rioja-ar046/) — 18 departments, 0 localitys
+- [La Pampa](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/la-pampa-ar042/) — 22 departments, 0 localitys
+- [San Luis](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/san-luis-ar074/) — 9 departments, 0 localitys
+- [Corrientes](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/corrientes-ar018/) — 25 departments, 0 localitys
+- [Formosa](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/formosa-ar034/) — 9 departments, 0 localitys
+- [Chubut](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/chubut-ar026/) — 15 departments, 0 localitys
+- [Tucuman](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/tucuman-ar090/) — 17 departments, 0 localitys
+- [Cordoba](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/cordoba-ar014/) — 26 departments, 0 localitys
+- [Mendoza](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/mendoza-ar050/) — 18 departments, 0 localitys
+- [Jujuy](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/jujuy-ar038/) — 16 departments, 0 localitys
+- [Entre Rios](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/entre-rios-ar030/) — 17 departments, 0 localitys
+- [Ciudad de Buenos Aires](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/ciudad-de-buenos-aires-ar002/) — 15 departments, 0 localitys
+- [Santa Cruz](https://github.com/open-admin-data/argentina-administrative-divisions/tree/main/divisions/santa-cruz-ar078/) — 7 departments, 0 localitys
+
+## Per-Province Full Data
+
+- [Chaco](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/chaco-ar022.txt)
+- [Buenos Aires](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/buenos-aires-ar006.txt)
+- [Misiones](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/misiones-ar054.txt)
+- [Rio negro](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/rio-negro-ar062.txt)
+- [San Juan](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/san-juan-ar070.txt)
+- [Santa Fe](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/santa-fe-ar082.txt)
+- [Santiago del Estero](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/santiago-del-estero-ar086.txt)
+- [Neuquen](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/neuquen-ar058.txt)
+- [Catamarca](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/catamarca-ar010.txt)
+- [Salta](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/salta-ar066.txt)
+- [Tierra del Fuego](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/tierra-del-fuego-ar094.txt)
+- [La Rioja](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/la-rioja-ar046.txt)
+- [La Pampa](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/la-pampa-ar042.txt)
+- [San Luis](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/san-luis-ar074.txt)
+- [Corrientes](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/corrientes-ar018.txt)
+- [Formosa](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/formosa-ar034.txt)
+- [Chubut](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/chubut-ar026.txt)
+- [Tucuman](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/tucuman-ar090.txt)
+- [Cordoba](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/cordoba-ar014.txt)
+- [Mendoza](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/mendoza-ar050.txt)
+- [Jujuy](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/jujuy-ar038.txt)
+- [Entre Rios](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/entre-rios-ar030.txt)
+- [Ciudad de Buenos Aires](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/ciudad-de-buenos-aires-ar002.txt)
+- [Santa Cruz](https://raw.githubusercontent.com/open-admin-data/argentina-administrative-divisions/main/docs/llms-full/santa-cruz-ar078.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (province), 2 (department), 3 (locality)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Argentina Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/argentina-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

@@ -1,0 +1,47 @@
+{
+  "id": "AR038049",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Rinconada",
+    "en": "Rinconada",
+    "slug": "rinconada-ar038049"
+  },
+  "code": {
+    "id": "AR038049",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR038",
+    "level": 1,
+    "name": {
+      "local": "Jujuy",
+      "en": "Jujuy",
+      "slug": "jujuy-ar038"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-22.631",
+    "lon": "-66.666"
+  },
+  "metadata": {},
+  "source": {}
+}

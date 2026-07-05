@@ -1,0 +1,47 @@
+{
+  "id": "AR002056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Comuna 8",
+    "en": "Comuna 8",
+    "slug": "comuna-8-ar002056"
+  },
+  "code": {
+    "id": "AR002056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR002",
+    "level": 1,
+    "name": {
+      "local": "Ciudad de Buenos Aires",
+      "en": "Ciudad de Buenos Aires",
+      "slug": "ciudad-de-buenos-aires-ar002"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR002",
+      "level": 1,
+      "name": {
+        "local": "Ciudad de Buenos Aires",
+        "en": "Ciudad de Buenos Aires",
+        "slug": "ciudad-de-buenos-aires-ar002"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.678",
+    "lon": "-58.462"
+  },
+  "metadata": {},
+  "source": {}
+}

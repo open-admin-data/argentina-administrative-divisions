@@ -1,0 +1,19 @@
+id,name.local,name.en,name.slug,code.id,children_count.locality,geo.lat,geo.lon
+AR050007,Capital,Capital,capital-ar050007,AR050007,0,-26.83,-65.217
+AR050014,General Alvear,General Alvear,general-alvear-ar050014,AR050014,0,-36.023,-60.223
+AR050021,Godoy Cruz,Godoy Cruz,godoy-cruz-ar050021,AR050021,0,-32.928,-68.883
+AR050028,Guaymallén,Guaymallen,guaymallen-ar050028,AR050028,0,-32.894,-68.721
+AR050035,Junín,Junin,junin-ar050035,AR050035,0,-33.124,-68.458
+AR050042,La Paz,La Paz,la-paz-ar050042,AR050042,0,-33.753,-67.24
+AR050049,Las Heras,Las Heras,las-heras-ar050049,AR050049,0,-32.394,-69.211
+AR050056,Lavalle,Lavalle,lavalle-ar050056,AR050056,0,-28.921,-58.903
+AR050063,Luján de Cuyo,Lujan de Cuyo,lujan-de-cuyo-ar050063,AR050063,0,-32.851,-69.454
+AR050070,Maipú,Maipu,maipu-ar050070,AR050070,0,-26.338,-60.417
+AR050077,Malargüe,Malargue,malargue-ar050077,AR050077,0,-31.266,-64.954
+AR050084,Rivadavia,Rivadavia,rivadavia-ar050084,AR050084,0,-29.989,-62.317
+AR050091,San Carlos,San Carlos,san-carlos-ar050091,AR050091,0,-25.778,-66.141
+AR050098,San Martín,San Martin,san-martin-ar050098,AR050098,0,-28.194,-63.825
+AR050105,San Rafael,San Rafael,san-rafael-ar050105,AR050105,0,-34.849,-68.357
+AR050112,Santa Rosa,Santa Rosa,santa-rosa-ar050112,AR050112,0,-33.628,-68.002
+AR050119,Tunuyán,Tunuyan,tunuyan-ar050119,AR050119,0,-33.625,-69.499
+AR050126,Tupungato,Tupungato,tupungato-ar050126,AR050126,0,-33.264,-69.309

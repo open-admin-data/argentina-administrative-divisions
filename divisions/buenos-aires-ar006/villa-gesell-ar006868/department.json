@@ -1,0 +1,47 @@
+{
+  "id": "AR006868",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Villa Gesell",
+    "en": "Villa Gesell",
+    "slug": "villa-gesell-ar006868"
+  },
+  "code": {
+    "id": "AR006868",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR006",
+    "level": 1,
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-37.396",
+    "lon": "-57.079"
+  },
+  "metadata": {},
+  "source": {}
+}

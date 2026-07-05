@@ -1,0 +1,801 @@
+[
+  {
+    "id": "AR054119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "25 de Mayo",
+      "en": "25 de Mayo",
+      "slug": "25-de-mayo-ar054119"
+    },
+    "code": {
+      "id": "AR054119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.014",
+      "lon": "-67.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Apostoles",
+      "en": "Apostoles",
+      "slug": "apostoles-ar054007"
+    },
+    "code": {
+      "id": "AR054007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.854",
+      "lon": "-55.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cainguás",
+      "en": "Cainguas",
+      "slug": "cainguas-ar054014"
+    },
+    "code": {
+      "id": "AR054014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.125",
+      "lon": "-54.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Candelaria",
+      "en": "Candelaria",
+      "slug": "candelaria-ar054021"
+    },
+    "code": {
+      "id": "AR054021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.446",
+      "lon": "-55.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar054028"
+    },
+    "code": {
+      "id": "AR054028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Concepción",
+      "en": "Concepcion",
+      "slug": "concepcion-ar054035"
+    },
+    "code": {
+      "id": "AR054035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.907",
+      "lon": "-55.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "El Dorado",
+      "en": "El Dorado",
+      "slug": "el-dorado-ar054042"
+    },
+    "code": {
+      "id": "AR054042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.315",
+      "lon": "-54.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Manuel Belgrano",
+      "en": "General Manuel Belgrano",
+      "slug": "general-manuel-belgrano-ar054049"
+    },
+    "code": {
+      "id": "AR054049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26",
+      "lon": "-54.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Guaraní",
+      "en": "Guarani",
+      "slug": "guarani-ar054056"
+    },
+    "code": {
+      "id": "AR054056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.026",
+      "lon": "-54.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Iguazú",
+      "en": "Iguazu",
+      "slug": "iguazu-ar054063"
+    },
+    "code": {
+      "id": "AR054063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.897",
+      "lon": "-54.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Leandro N. Alem",
+      "en": "Leandro N. Alem",
+      "slug": "leandro-n-alem-ar054070"
+    },
+    "code": {
+      "id": "AR054070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.627",
+      "lon": "-55.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Libertador General San Martín",
+      "en": "Libertador General San Martin",
+      "slug": "libertador-general-san-martin-ar054077"
+    },
+    "code": {
+      "id": "AR054077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.589",
+      "lon": "-65.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Montecarlo",
+      "en": "Montecarlo",
+      "slug": "montecarlo-ar054084"
+    },
+    "code": {
+      "id": "AR054084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.653",
+      "lon": "-54.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Oberá",
+      "en": "Obera",
+      "slug": "obera-ar054091"
+    },
+    "code": {
+      "id": "AR054091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.445",
+      "lon": "-55.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Ignacio",
+      "en": "San Ignacio",
+      "slug": "san-ignacio-ar054098"
+    },
+    "code": {
+      "id": "AR054098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.17",
+      "lon": "-55.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Javier",
+      "en": "San Javier",
+      "slug": "san-javier-ar054105"
+    },
+    "code": {
+      "id": "AR054105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.12",
+      "lon": "-59.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR054112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-ar054112"
+    },
+    "code": {
+      "id": "AR054112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR054",
+        "level": 1,
+        "name": {
+          "local": "Misiones",
+          "en": "Misiones",
+          "slug": "misiones-ar054"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.784",
+      "lon": "-59.784"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

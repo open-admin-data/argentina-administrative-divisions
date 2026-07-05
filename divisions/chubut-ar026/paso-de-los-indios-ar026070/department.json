@@ -1,0 +1,47 @@
+{
+  "id": "AR026070",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Paso de los Indios",
+    "en": "Paso de los Indios",
+    "slug": "paso-de-los-indios-ar026070"
+  },
+  "code": {
+    "id": "AR026070",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR026",
+    "level": 1,
+    "name": {
+      "local": "Chubut",
+      "en": "Chubut",
+      "slug": "chubut-ar026"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-40.865",
+    "lon": "-67.601"
+  },
+  "metadata": {},
+  "source": {}
+}

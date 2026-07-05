@@ -1,0 +1,754 @@
+[
+  {
+    "id": "AR010007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ambato",
+      "en": "Ambato",
+      "slug": "ambato-ar010007"
+    },
+    "code": {
+      "id": "AR010007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.987",
+      "lon": "-65.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ancasti",
+      "en": "Ancasti",
+      "slug": "ancasti-ar010014"
+    },
+    "code": {
+      "id": "AR010014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.877",
+      "lon": "-65.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Andalgalá",
+      "en": "Andalgala",
+      "slug": "andalgala-ar010021"
+    },
+    "code": {
+      "id": "AR010021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.556",
+      "lon": "-66.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Antofagasta de la Sierra",
+      "en": "Antofagasta de la Sierra",
+      "slug": "antofagasta-de-la-sierra-ar010028"
+    },
+    "code": {
+      "id": "AR010028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.953",
+      "lon": "-67.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Belén",
+      "en": "Belen",
+      "slug": "belen-ar010035"
+    },
+    "code": {
+      "id": "AR010035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.145",
+      "lon": "-66.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capayán",
+      "en": "Capayan",
+      "slug": "capayan-ar010042"
+    },
+    "code": {
+      "id": "AR010042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.939",
+      "lon": "-65.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar010049"
+    },
+    "code": {
+      "id": "AR010049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "El Alto",
+      "en": "El Alto",
+      "slug": "el-alto-ar010056"
+    },
+    "code": {
+      "id": "AR010056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.421",
+      "lon": "-65.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Fray Mamerto Esquiú",
+      "en": "Fray Mamerto Esquiu",
+      "slug": "fray-mamerto-esquiu-ar010063"
+    },
+    "code": {
+      "id": "AR010063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.338",
+      "lon": "-65.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Paz",
+      "en": "La Paz",
+      "slug": "la-paz-ar010070"
+    },
+    "code": {
+      "id": "AR010070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.753",
+      "lon": "-67.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Paclin",
+      "en": "Paclin",
+      "slug": "paclin-ar010077"
+    },
+    "code": {
+      "id": "AR010077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.097",
+      "lon": "-65.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Poman",
+      "en": "Poman",
+      "slug": "poman-ar010084"
+    },
+    "code": {
+      "id": "AR010084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.15",
+      "lon": "-66.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Santa María",
+      "en": "Santa Maria",
+      "slug": "santa-maria-ar010091"
+    },
+    "code": {
+      "id": "AR010091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.91",
+      "lon": "-66.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-ar010098"
+    },
+    "code": {
+      "id": "AR010098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.628",
+      "lon": "-68.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tinogasta",
+      "en": "Tinogasta",
+      "slug": "tinogasta-ar010105"
+    },
+    "code": {
+      "id": "AR010105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.486",
+      "lon": "-67.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR010112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Valle Viejo",
+      "en": "Valle Viejo",
+      "slug": "valle-viejo-ar010112"
+    },
+    "code": {
+      "id": "AR010112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR010",
+      "level": 1,
+      "name": {
+        "local": "Catamarca",
+        "en": "Catamarca",
+        "slug": "catamarca-ar010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR010",
+        "level": 1,
+        "name": {
+          "local": "Catamarca",
+          "en": "Catamarca",
+          "slug": "catamarca-ar010"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.584",
+      "lon": "-65.709"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

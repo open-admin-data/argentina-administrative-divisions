@@ -1,0 +1,34 @@
+{
+  "id": "AR086",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Santiago del Estero",
+    "en": "Santiago del Estero",
+    "slug": "santiago-del-estero-ar086"
+  },
+  "code": {
+    "id": "AR086",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 27,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.023",
+    "lon": "-63.957"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/santiago-del-estero-ar086/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

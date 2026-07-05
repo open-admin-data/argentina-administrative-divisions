@@ -1,0 +1,47 @@
+{
+  "id": "AR046070",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "General Juan F.Quiroga",
+    "en": "General Juan F.Quiroga",
+    "slug": "general-juan-f-quiroga-ar046070"
+  },
+  "code": {
+    "id": "AR046070",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR046",
+    "level": 1,
+    "name": {
+      "local": "La Rioja",
+      "en": "La Rioja",
+      "slug": "la-rioja-ar046"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.837",
+    "lon": "-66.859"
+  },
+  "metadata": {},
+  "source": {}
+}

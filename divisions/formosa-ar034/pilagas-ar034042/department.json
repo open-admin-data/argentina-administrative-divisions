@@ -1,0 +1,47 @@
+{
+  "id": "AR034042",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Pilagás",
+    "en": "Pilagas",
+    "slug": "pilagas-ar034042"
+  },
+  "code": {
+    "id": "AR034042",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR034",
+    "level": 1,
+    "name": {
+      "local": "Formosa",
+      "en": "Formosa",
+      "slug": "formosa-ar034"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR034",
+      "level": 1,
+      "name": {
+        "local": "Formosa",
+        "en": "Formosa",
+        "slug": "formosa-ar034"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.115",
+    "lon": "-58.654"
+  },
+  "metadata": {},
+  "source": {}
+}

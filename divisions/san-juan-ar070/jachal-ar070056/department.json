@@ -1,0 +1,47 @@
+{
+  "id": "AR070056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Jáchal",
+    "en": "Jachal",
+    "slug": "jachal-ar070056"
+  },
+  "code": {
+    "id": "AR070056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR070",
+    "level": 1,
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ar070"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.424",
+    "lon": "-68.419"
+  },
+  "metadata": {},
+  "source": {}
+}

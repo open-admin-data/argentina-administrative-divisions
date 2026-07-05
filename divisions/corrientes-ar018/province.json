@@ -1,0 +1,34 @@
+{
+  "id": "AR018",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Corrientes",
+    "en": "Corrientes",
+    "slug": "corrientes-ar018"
+  },
+  "code": {
+    "id": "AR018",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 25,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.911",
+    "lon": "-60.598"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/corrientes-ar018/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

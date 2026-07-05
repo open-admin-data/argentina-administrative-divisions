@@ -1,0 +1,34 @@
+{
+  "id": "AR054",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Misiones",
+    "en": "Misiones",
+    "slug": "misiones-ar054"
+  },
+  "code": {
+    "id": "AR054",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 17,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.112",
+    "lon": "-59.914"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/misiones-ar054/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

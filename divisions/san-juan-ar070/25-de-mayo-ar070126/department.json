@@ -1,0 +1,47 @@
+{
+  "id": "AR070126",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "25 de Mayo",
+    "en": "25 de Mayo",
+    "slug": "25-de-mayo-ar070126"
+  },
+  "code": {
+    "id": "AR070126",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR070",
+    "level": 1,
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ar070"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR070",
+      "level": 1,
+      "name": {
+        "local": "San Juan",
+        "en": "San Juan",
+        "slug": "san-juan-ar070"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.014",
+    "lon": "-67.759"
+  },
+  "metadata": {},
+  "source": {}
+}

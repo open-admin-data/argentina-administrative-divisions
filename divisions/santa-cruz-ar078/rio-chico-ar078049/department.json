@@ -1,0 +1,47 @@
+{
+  "id": "AR078049",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Río Chico",
+    "en": "Rio Chico",
+    "slug": "rio-chico-ar078049"
+  },
+  "code": {
+    "id": "AR078049",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR078",
+    "level": 1,
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-ar078"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR078",
+      "level": 1,
+      "name": {
+        "local": "Santa Cruz",
+        "en": "Santa Cruz",
+        "slug": "santa-cruz-ar078"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.444",
+    "lon": "-65.752"
+  },
+  "metadata": {},
+  "source": {}
+}

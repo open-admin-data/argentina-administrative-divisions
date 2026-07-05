@@ -1,0 +1,47 @@
+{
+  "id": "AR006728",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "San Andrés de Giles",
+    "en": "San Andres de Giles",
+    "slug": "san-andres-de-giles-ar006728"
+  },
+  "code": {
+    "id": "AR006728",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR006",
+    "level": 1,
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.444",
+    "lon": "-59.472"
+  },
+  "metadata": {},
+  "source": {}
+}

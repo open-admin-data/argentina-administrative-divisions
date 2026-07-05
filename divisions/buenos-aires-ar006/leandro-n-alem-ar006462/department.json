@@ -1,0 +1,47 @@
+{
+  "id": "AR006462",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Leandro N. Alem",
+    "en": "Leandro N. Alem",
+    "slug": "leandro-n-alem-ar006462"
+  },
+  "code": {
+    "id": "AR006462",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR006",
+    "level": 1,
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.627",
+    "lon": "-55.381"
+  },
+  "metadata": {},
+  "source": {}
+}

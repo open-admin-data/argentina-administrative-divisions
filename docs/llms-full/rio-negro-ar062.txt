@@ -1,0 +1,74 @@
+# Rio negro — Argentina Administrative Divisions
+
+> 13 departments, 0 localitys
+> Code: AR062
+> Coordinates: -35.298, -64.303
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### 25 de Mayo
+
+Code: AR062091, Coordinates: -32.014, -67.759
+Localitys: 0
+
+### 9 de Julio
+
+Code: AR062049, Coordinates: -28.835, -61.398
+Localitys: 0
+
+### Adolfo Alsina
+
+Code: AR062007, Coordinates: -37.18, -63.06
+Localitys: 0
+
+### Avellaneda
+
+Code: AR062014, Coordinates: -28.482, -63.227
+Localitys: 0
+
+### Bariloche
+
+Code: AR062021, Coordinates: -41.515, -71.532
+Localitys: 0
+
+### Conesa
+
+Code: AR062028, Coordinates: -40.155, -64.303
+Localitys: 0
+
+### El Cuy
+
+Code: AR062035, Coordinates: -39.541, -68.326
+Localitys: 0
+
+### General Roca
+
+Code: AR062042, Coordinates: -38.666, -67.621
+Localitys: 0
+
+### Ñorquinco (norquinco)
+
+Code: AR062056, Coordinates: -35.298, -64.303
+Localitys: 0
+
+### Pichi Mahuída (Pichi Mahuida)
+
+Code: AR062063, Coordinates: -39.378, -64.383
+Localitys: 0
+
+### Pilnaniyeu
+
+Code: AR062070, Coordinates: -35.298, -64.303
+Localitys: 0
+
+### San Antonio
+
+Code: AR062077, Coordinates: -40.722, -65.441
+Localitys: 0
+
+### Valcheta
+
+Code: AR062084, Coordinates: -40.98, -66.319
+Localitys: 0
+

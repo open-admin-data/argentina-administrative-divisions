@@ -1,0 +1,6300 @@
+[
+  {
+    "id": "AR006854",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "25 de Mayo",
+      "en": "25 de Mayo",
+      "slug": "25-de-mayo-ar006854"
+    },
+    "code": {
+      "id": "AR006854",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.014",
+      "lon": "-67.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006588",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "9 de Julio",
+      "en": "9 de Julio",
+      "slug": "9-de-julio-ar006588"
+    },
+    "code": {
+      "id": "AR006588",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.835",
+      "lon": "-61.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Adolfo Alsina",
+      "en": "Adolfo Alsina",
+      "slug": "adolfo-alsina-ar006007"
+    },
+    "code": {
+      "id": "AR006007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.18",
+      "lon": "-63.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Adolfo Gonzáles Chaves",
+      "en": "Adolfo Gonzales Chaves",
+      "slug": "adolfo-gonzales-chaves-ar006014"
+    },
+    "code": {
+      "id": "AR006014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.935",
+      "lon": "-60.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Alberti",
+      "en": "Alberti",
+      "slug": "alberti-ar006021"
+    },
+    "code": {
+      "id": "AR006021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.036",
+      "lon": "-60.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Almirante Brown",
+      "en": "Almirante Brown",
+      "slug": "almirante-brown-ar006028"
+    },
+    "code": {
+      "id": "AR006028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.84",
+      "lon": "-58.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Arrecifes",
+      "en": "Arrecifes",
+      "slug": "arrecifes-ar006077"
+    },
+    "code": {
+      "id": "AR006077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.979",
+      "lon": "-60.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Avellaneda",
+      "en": "Avellaneda",
+      "slug": "avellaneda-ar006035"
+    },
+    "code": {
+      "id": "AR006035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.482",
+      "lon": "-63.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-ar006042"
+    },
+    "code": {
+      "id": "AR006042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.039",
+      "lon": "-58.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Azul",
+      "en": "Azul",
+      "slug": "azul-ar006049"
+    },
+    "code": {
+      "id": "AR006049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.805",
+      "lon": "-59.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Bahía Blanca",
+      "en": "Bahia Blanca",
+      "slug": "bahia-blanca-ar006056"
+    },
+    "code": {
+      "id": "AR006056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.622",
+      "lon": "-62.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Balcarce",
+      "en": "Balcarce",
+      "slug": "balcarce-ar006063"
+    },
+    "code": {
+      "id": "AR006063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.751",
+      "lon": "-58.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Baradero",
+      "en": "Baradero",
+      "slug": "baradero-ar006070"
+    },
+    "code": {
+      "id": "AR006070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.949",
+      "lon": "-59.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Benito Juárez",
+      "en": "Benito Juarez",
+      "slug": "benito-juarez-ar006084"
+    },
+    "code": {
+      "id": "AR006084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.606",
+      "lon": "-59.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Berazategui",
+      "en": "Berazategui",
+      "slug": "berazategui-ar006091"
+    },
+    "code": {
+      "id": "AR006091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.805",
+      "lon": "-58.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Berisso",
+      "en": "Berisso",
+      "slug": "berisso-ar006098"
+    },
+    "code": {
+      "id": "AR006098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.904",
+      "lon": "-57.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ar006105"
+    },
+    "code": {
+      "id": "AR006105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.319",
+      "lon": "-61.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Bragado",
+      "en": "Bragado",
+      "slug": "bragado-ar006112"
+    },
+    "code": {
+      "id": "AR006112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.125",
+      "lon": "-60.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Brandsen",
+      "en": "Brandsen",
+      "slug": "brandsen-ar006119"
+    },
+    "code": {
+      "id": "AR006119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.222",
+      "lon": "-58.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Campana",
+      "en": "Campana",
+      "slug": "campana-ar006126"
+    },
+    "code": {
+      "id": "AR006126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.16",
+      "lon": "-58.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006134",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cañuelas",
+      "en": "Canuelas",
+      "slug": "canuelas-ar006134"
+    },
+    "code": {
+      "id": "AR006134",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.479",
+      "lon": "-60.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006140",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capitán Sarmiento",
+      "en": "Capitan Sarmiento",
+      "slug": "capitan-sarmiento-ar006140"
+    },
+    "code": {
+      "id": "AR006140",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.153",
+      "lon": "-59.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006147",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Carlos Casares",
+      "en": "Carlos Casares",
+      "slug": "carlos-casares-ar006147"
+    },
+    "code": {
+      "id": "AR006147",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.809",
+      "lon": "-61.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006154",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Carlos Tejedor",
+      "en": "Carlos Tejedor",
+      "slug": "carlos-tejedor-ar006154"
+    },
+    "code": {
+      "id": "AR006154",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.384",
+      "lon": "-62.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006161",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Carmen de Areco",
+      "en": "Carmen de Areco",
+      "slug": "carmen-de-areco-ar006161"
+    },
+    "code": {
+      "id": "AR006161",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.397",
+      "lon": "-59.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006168",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Castelli",
+      "en": "Castelli",
+      "slug": "castelli-ar006168"
+    },
+    "code": {
+      "id": "AR006168",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.985",
+      "lon": "-57.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006210",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chacabuco",
+      "en": "Chacabuco",
+      "slug": "chacabuco-ar006210"
+    },
+    "code": {
+      "id": "AR006210",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.718",
+      "lon": "-65.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006218",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chascomús",
+      "en": "Chascomus",
+      "slug": "chascomus-ar006218"
+    },
+    "code": {
+      "id": "AR006218",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.677",
+      "lon": "-57.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006224",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chivilcoy",
+      "en": "Chivilcoy",
+      "slug": "chivilcoy-ar006224"
+    },
+    "code": {
+      "id": "AR006224",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.905",
+      "lon": "-59.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006175",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Colón",
+      "en": "Colon",
+      "slug": "colon-ar006175"
+    },
+    "code": {
+      "id": "AR006175",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.017",
+      "lon": "-58.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006182",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Coronel de Marina L. Rosales",
+      "en": "Coronel de Marina L. Rosales",
+      "slug": "coronel-de-marina-l-rosales-ar006182"
+    },
+    "code": {
+      "id": "AR006182",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.479",
+      "lon": "-60.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006189",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Coronel Dorrego",
+      "en": "Coronel Dorrego",
+      "slug": "coronel-dorrego-ar006189"
+    },
+    "code": {
+      "id": "AR006189",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.621",
+      "lon": "-61.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006196",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Coronel Pringles",
+      "en": "Coronel Pringles",
+      "slug": "coronel-pringles-ar006196"
+    },
+    "code": {
+      "id": "AR006196",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.083",
+      "lon": "-61.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006203",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Coronel Suárez",
+      "en": "Coronel Suarez",
+      "slug": "coronel-suarez-ar006203"
+    },
+    "code": {
+      "id": "AR006203",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.536",
+      "lon": "-61.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006231",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Daireaux",
+      "en": "Daireaux",
+      "slug": "daireaux-ar006231"
+    },
+    "code": {
+      "id": "AR006231",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.69",
+      "lon": "-61.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006238",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Dolores",
+      "en": "Dolores",
+      "slug": "dolores-ar006238"
+    },
+    "code": {
+      "id": "AR006238",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.43",
+      "lon": "-57.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006245",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ensenada",
+      "en": "Ensenada",
+      "slug": "ensenada-ar006245"
+    },
+    "code": {
+      "id": "AR006245",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.839",
+      "lon": "-57.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006252",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Escobar",
+      "en": "Escobar",
+      "slug": "escobar-ar006252"
+    },
+    "code": {
+      "id": "AR006252",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.345",
+      "lon": "-58.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006260",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Esteban Echeverría",
+      "en": "Esteban Echeverria",
+      "slug": "esteban-echeverria-ar006260"
+    },
+    "code": {
+      "id": "AR006260",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.832",
+      "lon": "-58.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006266",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Exaltación de la Cruz",
+      "en": "Exaltacion de la Cruz",
+      "slug": "exaltacion-de-la-cruz-ar006266"
+    },
+    "code": {
+      "id": "AR006266",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.314",
+      "lon": "-59.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006270",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ezeiza",
+      "en": "Ezeiza",
+      "slug": "ezeiza-ar006270"
+    },
+    "code": {
+      "id": "AR006270",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.874",
+      "lon": "-58.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006274",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Florencio Varela",
+      "en": "Florencio Varela",
+      "slug": "florencio-varela-ar006274"
+    },
+    "code": {
+      "id": "AR006274",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.854",
+      "lon": "-58.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006277",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Florentino Ameghino",
+      "en": "Florentino Ameghino",
+      "slug": "florentino-ameghino-ar006277"
+    },
+    "code": {
+      "id": "AR006277",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-44.439",
+      "lon": "-66.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006280",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Alvarado",
+      "en": "General Alvarado",
+      "slug": "general-alvarado-ar006280"
+    },
+    "code": {
+      "id": "AR006280",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.203",
+      "lon": "-58.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006287",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Alvear",
+      "en": "General Alvear",
+      "slug": "general-alvear-ar006287"
+    },
+    "code": {
+      "id": "AR006287",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.023",
+      "lon": "-60.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006294",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Arenales",
+      "en": "General Arenales",
+      "slug": "general-arenales-ar006294"
+    },
+    "code": {
+      "id": "AR006294",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.25",
+      "lon": "-61.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006301",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Belgrano",
+      "en": "General Belgrano",
+      "slug": "general-belgrano-ar006301"
+    },
+    "code": {
+      "id": "AR006301",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.57",
+      "lon": "-65.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006308",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Guido",
+      "en": "General Guido",
+      "slug": "general-guido-ar006308"
+    },
+    "code": {
+      "id": "AR006308",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.667",
+      "lon": "-57.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006315",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Juan Madariaga",
+      "en": "General Juan Madariaga",
+      "slug": "general-juan-madariaga-ar006315"
+    },
+    "code": {
+      "id": "AR006315",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.21",
+      "lon": "-57.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006322",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General La Madrid",
+      "en": "General La Madrid",
+      "slug": "general-la-madrid-ar006322"
+    },
+    "code": {
+      "id": "AR006322",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.832",
+      "lon": "-68.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006329",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Las Heras",
+      "en": "General Las Heras",
+      "slug": "general-las-heras-ar006329"
+    },
+    "code": {
+      "id": "AR006329",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.905",
+      "lon": "-58.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006336",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Lavalle",
+      "en": "General Lavalle",
+      "slug": "general-lavalle-ar006336"
+    },
+    "code": {
+      "id": "AR006336",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.636",
+      "lon": "-56.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006343",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Paz",
+      "en": "General Paz",
+      "slug": "general-paz-ar006343"
+    },
+    "code": {
+      "id": "AR006343",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.689",
+      "lon": "-57.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006351",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Pinto",
+      "en": "General Pinto",
+      "slug": "general-pinto-ar006351"
+    },
+    "code": {
+      "id": "AR006351",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.693",
+      "lon": "-62.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006357",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Pueyrredón",
+      "en": "General Pueyrredon",
+      "slug": "general-pueyrredon-ar006357"
+    },
+    "code": {
+      "id": "AR006357",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.955",
+      "lon": "-57.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006364",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Rodríguez",
+      "en": "General Rodriguez",
+      "slug": "general-rodriguez-ar006364"
+    },
+    "code": {
+      "id": "AR006364",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.66",
+      "lon": "-58.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006371",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General San Martín",
+      "en": "General San Martin",
+      "slug": "general-san-martin-ar006371"
+    },
+    "code": {
+      "id": "AR006371",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.6",
+      "lon": "-66.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006385",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Viamonte",
+      "en": "General Viamonte",
+      "slug": "general-viamonte-ar006385"
+    },
+    "code": {
+      "id": "AR006385",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.009",
+      "lon": "-61.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006392",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Villegas",
+      "en": "General Villegas",
+      "slug": "general-villegas-ar006392"
+    },
+    "code": {
+      "id": "AR006392",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.772",
+      "lon": "-62.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006399",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Guaminí",
+      "en": "Guamini",
+      "slug": "guamini-ar006399"
+    },
+    "code": {
+      "id": "AR006399",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.894",
+      "lon": "-62.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006406",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Hipólito Yrigoyen",
+      "en": "Hipolito Yrigoyen",
+      "slug": "hipolito-yrigoyen-ar006406"
+    },
+    "code": {
+      "id": "AR006406",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.281",
+      "lon": "-61.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006408",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Hurlingham",
+      "en": "Hurlingham",
+      "slug": "hurlingham-ar006408"
+    },
+    "code": {
+      "id": "AR006408",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.598",
+      "lon": "-58.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006410",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ituzaingó",
+      "en": "Ituzaingo",
+      "slug": "ituzaingo-ar006410"
+    },
+    "code": {
+      "id": "AR006410",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.635",
+      "lon": "-58.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006412",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "José C. Paz",
+      "en": "Jose C. Paz",
+      "slug": "jose-c-paz-ar006412"
+    },
+    "code": {
+      "id": "AR006412",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.516",
+      "lon": "-58.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006413",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Junín",
+      "en": "Junin",
+      "slug": "junin-ar006413"
+    },
+    "code": {
+      "id": "AR006413",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.124",
+      "lon": "-68.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006420",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Costa",
+      "en": "La Costa",
+      "slug": "la-costa-ar006420"
+    },
+    "code": {
+      "id": "AR006420",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.913",
+      "lon": "-56.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006427",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Matanza",
+      "en": "La Matanza",
+      "slug": "la-matanza-ar006427"
+    },
+    "code": {
+      "id": "AR006427",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.705",
+      "lon": "-58.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006441",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Plata",
+      "en": "La Plata",
+      "slug": "la-plata-ar006441"
+    },
+    "code": {
+      "id": "AR006441",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.015",
+      "lon": "-57.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006434",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lanús",
+      "en": "Lanus",
+      "slug": "lanus-ar006434"
+    },
+    "code": {
+      "id": "AR006434",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.706",
+      "lon": "-58.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006448",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Laprida",
+      "en": "Laprida",
+      "slug": "laprida-ar006448"
+    },
+    "code": {
+      "id": "AR006448",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.524",
+      "lon": "-60.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006455",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Las Flores",
+      "en": "Las Flores",
+      "slug": "las-flores-ar006455"
+    },
+    "code": {
+      "id": "AR006455",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.01",
+      "lon": "-59.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006462",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Leandro N. Alem",
+      "en": "Leandro N. Alem",
+      "slug": "leandro-n-alem-ar006462"
+    },
+    "code": {
+      "id": "AR006462",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.627",
+      "lon": "-55.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006469",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lincoln",
+      "en": "Lincoln",
+      "slug": "lincoln-ar006469"
+    },
+    "code": {
+      "id": "AR006469",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.143",
+      "lon": "-61.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006476",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lobería",
+      "en": "Loberia",
+      "slug": "loberia-ar006476"
+    },
+    "code": {
+      "id": "AR006476",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.101",
+      "lon": "-58.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006483",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lobos",
+      "en": "Lobos",
+      "slug": "lobos-ar006483"
+    },
+    "code": {
+      "id": "AR006483",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.221",
+      "lon": "-59.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006490",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lomas de Zamora",
+      "en": "Lomas de Zamora",
+      "slug": "lomas-de-zamora-ar006490"
+    },
+    "code": {
+      "id": "AR006490",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.762",
+      "lon": "-58.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006497",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Luján",
+      "en": "Lujan",
+      "slug": "lujan-ar006497"
+    },
+    "code": {
+      "id": "AR006497",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.554",
+      "lon": "-59.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006505",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Magdalena",
+      "en": "Magdalena",
+      "slug": "magdalena-ar006505"
+    },
+    "code": {
+      "id": "AR006505",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.122",
+      "lon": "-57.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006511",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Maipú",
+      "en": "Maipu",
+      "slug": "maipu-ar006511"
+    },
+    "code": {
+      "id": "AR006511",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.338",
+      "lon": "-60.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006515",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Malvinas Argentinas",
+      "en": "Malvinas Argentinas",
+      "slug": "malvinas-argentinas-ar006515"
+    },
+    "code": {
+      "id": "AR006515",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.487",
+      "lon": "-58.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006518",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Mar Chiquita",
+      "en": "Mar Chiquita",
+      "slug": "mar-chiquita-ar006518"
+    },
+    "code": {
+      "id": "AR006518",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.469",
+      "lon": "-57.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006525",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Marcos Paz",
+      "en": "Marcos Paz",
+      "slug": "marcos-paz-ar006525"
+    },
+    "code": {
+      "id": "AR006525",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.802",
+      "lon": "-58.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006532",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Mercedes",
+      "en": "Mercedes",
+      "slug": "mercedes-ar006532"
+    },
+    "code": {
+      "id": "AR006532",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.695",
+      "lon": "-59.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006539",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Merlo",
+      "en": "Merlo",
+      "slug": "merlo-ar006539"
+    },
+    "code": {
+      "id": "AR006539",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.709",
+      "lon": "-58.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006547",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Monte",
+      "en": "Monte",
+      "slug": "monte-ar006547"
+    },
+    "code": {
+      "id": "AR006547",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.503",
+      "lon": "-58.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006553",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Monte Hermoso",
+      "en": "Monte Hermoso",
+      "slug": "monte-hermoso-ar006553"
+    },
+    "code": {
+      "id": "AR006553",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.971",
+      "lon": "-61.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006560",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Moreno",
+      "en": "Moreno",
+      "slug": "moreno-ar006560"
+    },
+    "code": {
+      "id": "AR006560",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.3",
+      "lon": "-62.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006568",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Morón",
+      "en": "Moron",
+      "slug": "moron-ar006568"
+    },
+    "code": {
+      "id": "AR006568",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.658",
+      "lon": "-58.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006574",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Navarro",
+      "en": "Navarro",
+      "slug": "navarro-ar006574"
+    },
+    "code": {
+      "id": "AR006574",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.025",
+      "lon": "-59.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006581",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Necochea",
+      "en": "Necochea",
+      "slug": "necochea-ar006581"
+    },
+    "code": {
+      "id": "AR006581",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.435",
+      "lon": "-59.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006595",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Olavarría",
+      "en": "Olavarria",
+      "slug": "olavarria-ar006595"
+    },
+    "code": {
+      "id": "AR006595",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.772",
+      "lon": "-60.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006602",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Patagones",
+      "en": "Patagones",
+      "slug": "patagones-ar006602"
+    },
+    "code": {
+      "id": "AR006602",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-40.184",
+      "lon": "-62.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006609",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pehuajó",
+      "en": "Pehuajo",
+      "slug": "pehuajo-ar006609"
+    },
+    "code": {
+      "id": "AR006609",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.881",
+      "lon": "-61.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006616",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pellegrini",
+      "en": "Pellegrini",
+      "slug": "pellegrini-ar006616"
+    },
+    "code": {
+      "id": "AR006616",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.305",
+      "lon": "-64.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006623",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pergamino",
+      "en": "Pergamino",
+      "slug": "pergamino-ar006623"
+    },
+    "code": {
+      "id": "AR006623",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.875",
+      "lon": "-60.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006630",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pila",
+      "en": "Pila",
+      "slug": "pila-ar006630"
+    },
+    "code": {
+      "id": "AR006630",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.217",
+      "lon": "-58.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006638",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pilar",
+      "en": "Pilar",
+      "slug": "pilar-ar006638"
+    },
+    "code": {
+      "id": "AR006638",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.465",
+      "lon": "-58.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006644",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pinamar",
+      "en": "Pinamar",
+      "slug": "pinamar-ar006644"
+    },
+    "code": {
+      "id": "AR006644",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.124",
+      "lon": "-56.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006648",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Presidente Perón",
+      "en": "Presidente Peron",
+      "slug": "presidente-peron-ar006648"
+    },
+    "code": {
+      "id": "AR006648",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.939",
+      "lon": "-58.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006651",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Puán",
+      "en": "Puan",
+      "slug": "puan-ar006651"
+    },
+    "code": {
+      "id": "AR006651",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.091",
+      "lon": "-63.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006655",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Punta Indio",
+      "en": "Punta Indio",
+      "slug": "punta-indio-ar006655"
+    },
+    "code": {
+      "id": "AR006655",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.421",
+      "lon": "-57.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006658",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Quilmes",
+      "en": "Quilmes",
+      "slug": "quilmes-ar006658"
+    },
+    "code": {
+      "id": "AR006658",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.729",
+      "lon": "-58.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006665",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ramallo",
+      "en": "Ramallo",
+      "slug": "ramallo-ar006665"
+    },
+    "code": {
+      "id": "AR006665",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.59",
+      "lon": "-60.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006672",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rauch",
+      "en": "Rauch",
+      "slug": "rauch-ar006672"
+    },
+    "code": {
+      "id": "AR006672",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.536",
+      "lon": "-58.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006679",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rivadavia",
+      "en": "Rivadavia",
+      "slug": "rivadavia-ar006679"
+    },
+    "code": {
+      "id": "AR006679",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.989",
+      "lon": "-62.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006686",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rojas",
+      "en": "Rojas",
+      "slug": "rojas-ar006686"
+    },
+    "code": {
+      "id": "AR006686",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.219",
+      "lon": "-60.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006693",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Roque Pérez",
+      "en": "Roque Perez",
+      "slug": "roque-perez-ar006693"
+    },
+    "code": {
+      "id": "AR006693",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.509",
+      "lon": "-59.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006700",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Saavedra",
+      "en": "Saavedra",
+      "slug": "saavedra-ar006700"
+    },
+    "code": {
+      "id": "AR006700",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.769",
+      "lon": "-62.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006707",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Saladillo",
+      "en": "Saladillo",
+      "slug": "saladillo-ar006707"
+    },
+    "code": {
+      "id": "AR006707",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.654",
+      "lon": "-59.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006721",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Salliqueló",
+      "en": "Salliquelo",
+      "slug": "salliquelo-ar006721"
+    },
+    "code": {
+      "id": "AR006721",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.669",
+      "lon": "-63.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006714",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Salto",
+      "en": "Salto",
+      "slug": "salto-ar006714"
+    },
+    "code": {
+      "id": "AR006714",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.293",
+      "lon": "-60.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006728",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Andrés de Giles",
+      "en": "San Andres de Giles",
+      "slug": "san-andres-de-giles-ar006728"
+    },
+    "code": {
+      "id": "AR006728",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.444",
+      "lon": "-59.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006735",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Antonio de Areco",
+      "en": "San Antonio de Areco",
+      "slug": "san-antonio-de-areco-ar006735"
+    },
+    "code": {
+      "id": "AR006735",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.231",
+      "lon": "-59.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006742",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Cayetano",
+      "en": "San Cayetano",
+      "slug": "san-cayetano-ar006742"
+    },
+    "code": {
+      "id": "AR006742",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.332",
+      "lon": "-59.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006749",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-ar006749"
+    },
+    "code": {
+      "id": "AR006749",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.145",
+      "lon": "-58.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006756",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Isidro",
+      "en": "San Isidro",
+      "slug": "san-isidro-ar006756"
+    },
+    "code": {
+      "id": "AR006756",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.491",
+      "lon": "-58.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006760",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-ar006760"
+    },
+    "code": {
+      "id": "AR006760",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.833",
+      "lon": "-57.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006763",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Nicolás",
+      "en": "San Nicolas",
+      "slug": "san-nicolas-ar006763"
+    },
+    "code": {
+      "id": "AR006763",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.505",
+      "lon": "-60.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006770",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-ar006770"
+    },
+    "code": {
+      "id": "AR006770",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.784",
+      "lon": "-59.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006778",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Vicente",
+      "en": "San Vicente",
+      "slug": "san-vicente-ar006778"
+    },
+    "code": {
+      "id": "AR006778",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.102",
+      "lon": "-58.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006784",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Suipacha",
+      "en": "Suipacha",
+      "slug": "suipacha-ar006784"
+    },
+    "code": {
+      "id": "AR006784",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.786",
+      "lon": "-59.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006791",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tandil",
+      "en": "Tandil",
+      "slug": "tandil-ar006791"
+    },
+    "code": {
+      "id": "AR006791",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.334",
+      "lon": "-59.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006798",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tapalqué",
+      "en": "Tapalque",
+      "slug": "tapalque-ar006798"
+    },
+    "code": {
+      "id": "AR006798",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.47",
+      "lon": "-60.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006805",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tigre",
+      "en": "Tigre",
+      "slug": "tigre-ar006805"
+    },
+    "code": {
+      "id": "AR006805",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.366",
+      "lon": "-58.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006812",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tordillo",
+      "en": "Tordillo",
+      "slug": "tordillo-ar006812"
+    },
+    "code": {
+      "id": "AR006812",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.379",
+      "lon": "-57.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006819",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tornquist",
+      "en": "Tornquist",
+      "slug": "tornquist-ar006819"
+    },
+    "code": {
+      "id": "AR006819",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.183",
+      "lon": "-62.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006826",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Trenque Lauquen",
+      "en": "Trenque Lauquen",
+      "slug": "trenque-lauquen-ar006826"
+    },
+    "code": {
+      "id": "AR006826",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.079",
+      "lon": "-62.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006833",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tres Arroyos",
+      "en": "Tres Arroyos",
+      "slug": "tres-arroyos-ar006833"
+    },
+    "code": {
+      "id": "AR006833",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.565",
+      "lon": "-60.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006840",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tres de Febrero",
+      "en": "Tres de Febrero",
+      "slug": "tres-de-febrero-ar006840"
+    },
+    "code": {
+      "id": "AR006840",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.612",
+      "lon": "-58.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006847",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tres Lomas",
+      "en": "Tres Lomas",
+      "slug": "tres-lomas-ar006847"
+    },
+    "code": {
+      "id": "AR006847",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.506",
+      "lon": "-62.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006861",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Vicente López",
+      "en": "Vicente Lopez",
+      "slug": "vicente-lopez-ar006861"
+    },
+    "code": {
+      "id": "AR006861",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.526",
+      "lon": "-58.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006868",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Villa Gesell",
+      "en": "Villa Gesell",
+      "slug": "villa-gesell-ar006868"
+    },
+    "code": {
+      "id": "AR006868",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.396",
+      "lon": "-57.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006875",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Villarino",
+      "en": "Villarino",
+      "slug": "villarino-ar006875"
+    },
+    "code": {
+      "id": "AR006875",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-39.052",
+      "lon": "-62.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR006882",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Zárate",
+      "en": "Zarate",
+      "slug": "zarate-ar006882"
+    },
+    "code": {
+      "id": "AR006882",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR006",
+        "level": 1,
+        "name": {
+          "local": "Buenos Aires",
+          "en": "Buenos Aires",
+          "slug": "buenos-aires-ar006"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.019",
+      "lon": "-59.129"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

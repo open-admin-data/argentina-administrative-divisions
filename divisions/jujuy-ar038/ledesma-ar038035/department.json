@@ -1,0 +1,47 @@
+{
+  "id": "AR038035",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Ledesma",
+    "en": "Ledesma",
+    "slug": "ledesma-ar038035"
+  },
+  "code": {
+    "id": "AR038035",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR038",
+    "level": 1,
+    "name": {
+      "local": "Jujuy",
+      "en": "Jujuy",
+      "slug": "jujuy-ar038"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.83",
+    "lon": "-64.793"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR058021",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Catan Lil",
+    "en": "Catan Lil",
+    "slug": "catan-lil-ar058021"
+  },
+  "code": {
+    "id": "AR058021",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR058",
+    "level": 1,
+    "name": {
+      "local": "Neuquén",
+      "en": "Neuquen",
+      "slug": "neuquen-ar058"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR058",
+      "level": 1,
+      "name": {
+        "local": "Neuquén",
+        "en": "Neuquen",
+        "slug": "neuquen-ar058"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-39.407",
+    "lon": "-70.441"
+  },
+  "metadata": {},
+  "source": {}
+}

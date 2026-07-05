@@ -1,0 +1,34 @@
+{
+  "id": "AR046",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "La Rioja",
+    "en": "La Rioja",
+    "slug": "la-rioja-ar046"
+  },
+  "code": {
+    "id": "AR046",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 18,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.086",
+    "lon": "-64.924"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/la-rioja-ar046/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR006490",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Lomas de Zamora",
+    "en": "Lomas de Zamora",
+    "slug": "lomas-de-zamora-ar006490"
+  },
+  "code": {
+    "id": "AR006490",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR006",
+    "level": 1,
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-ar006"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR006",
+      "level": 1,
+      "name": {
+        "local": "Buenos Aires",
+        "en": "Buenos Aires",
+        "slug": "buenos-aires-ar006"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.762",
+    "lon": "-58.43"
+  },
+  "metadata": {},
+  "source": {}
+}

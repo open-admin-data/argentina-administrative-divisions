@@ -1,0 +1,47 @@
+{
+  "id": "AR062007",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Adolfo Alsina",
+    "en": "Adolfo Alsina",
+    "slug": "adolfo-alsina-ar062007"
+  },
+  "code": {
+    "id": "AR062007",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR062",
+    "level": 1,
+    "name": {
+      "local": "Río negro",
+      "en": "Rio negro",
+      "slug": "rio-negro-ar062"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-37.18",
+    "lon": "-63.06"
+  },
+  "metadata": {},
+  "source": {}
+}

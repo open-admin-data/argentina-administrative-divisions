@@ -1,0 +1,47 @@
+{
+  "id": "AR090105",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tafí Viejo",
+    "en": "Tafi Viejo",
+    "slug": "tafi-viejo-ar090105"
+  },
+  "code": {
+    "id": "AR090105",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR090",
+    "level": 1,
+    "name": {
+      "local": "Tucumán",
+      "en": "Tucuman",
+      "slug": "tucuman-ar090"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR090",
+      "level": 1,
+      "name": {
+        "local": "Tucumán",
+        "en": "Tucuman",
+        "slug": "tucuman-ar090"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.648",
+    "lon": "-65.556"
+  },
+  "metadata": {},
+  "source": {}
+}

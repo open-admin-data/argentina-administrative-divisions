@@ -1,0 +1,34 @@
+{
+  "id": "AR026",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chubut",
+    "en": "Chubut",
+    "slug": "chubut-ar026"
+  },
+  "code": {
+    "id": "AR026",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 15,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-40.865",
+    "lon": "-67.601"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/chubut-ar026/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

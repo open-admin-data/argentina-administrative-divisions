@@ -1,0 +1,47 @@
+{
+  "id": "AR074014",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Belgrano",
+    "en": "Belgrano",
+    "slug": "belgrano-ar074014"
+  },
+  "code": {
+    "id": "AR074014",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR074",
+    "level": 1,
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-ar074"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.102",
+    "lon": "-62.141"
+  },
+  "metadata": {},
+  "source": {}
+}

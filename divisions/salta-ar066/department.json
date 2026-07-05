@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "AR066007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Anta",
+      "en": "Anta",
+      "slug": "anta-ar066007"
+    },
+    "code": {
+      "id": "AR066007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.765",
+      "lon": "-63.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cachi",
+      "en": "Cachi",
+      "slug": "cachi-ar066014"
+    },
+    "code": {
+      "id": "AR066014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.099",
+      "lon": "-66.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cafayate",
+      "en": "Cafayate",
+      "slug": "cafayate-ar066021"
+    },
+    "code": {
+      "id": "AR066021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.163",
+      "lon": "-65.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar066028"
+    },
+    "code": {
+      "id": "AR066028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cerrillos",
+      "en": "Cerrillos",
+      "slug": "cerrillos-ar066035"
+    },
+    "code": {
+      "id": "AR066035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.986",
+      "lon": "-65.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chicoana",
+      "en": "Chicoana",
+      "slug": "chicoana-ar066042"
+    },
+    "code": {
+      "id": "AR066042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "-65.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Güemes",
+      "en": "General Guemes",
+      "slug": "general-guemes-ar066049"
+    },
+    "code": {
+      "id": "AR066049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.018",
+      "lon": "-61.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General José de San Martín",
+      "en": "General Jose de San Martin",
+      "slug": "general-jose-de-san-martin-ar066056"
+    },
+    "code": {
+      "id": "AR066056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.679",
+      "lon": "-63.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Guachipas",
+      "en": "Guachipas",
+      "slug": "guachipas-ar066063"
+    },
+    "code": {
+      "id": "AR066063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.746",
+      "lon": "-65.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Iruya",
+      "en": "Iruya",
+      "slug": "iruya-ar066070"
+    },
+    "code": {
+      "id": "AR066070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.799",
+      "lon": "-64.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Caldera",
+      "en": "La Caldera",
+      "slug": "la-caldera-ar066077"
+    },
+    "code": {
+      "id": "AR066077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.578",
+      "lon": "-65.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Candelaria",
+      "en": "La Candelaria",
+      "slug": "la-candelaria-ar066084"
+    },
+    "code": {
+      "id": "AR066084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.099",
+      "lon": "-65.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Poma",
+      "en": "La Poma",
+      "slug": "la-poma-ar066091"
+    },
+    "code": {
+      "id": "AR066091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.766",
+      "lon": "-66.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Viña",
+      "en": "La Vina",
+      "slug": "la-vina-ar066098"
+    },
+    "code": {
+      "id": "AR066098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.22",
+      "lon": "-64.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Los Andes",
+      "en": "Los Andes",
+      "slug": "los-andes-ar066105"
+    },
+    "code": {
+      "id": "AR066105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.64",
+      "lon": "-67.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Metán",
+      "en": "Metan",
+      "slug": "metan-ar066112"
+    },
+    "code": {
+      "id": "AR066112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.369",
+      "lon": "-64.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Molinos",
+      "en": "Molinos",
+      "slug": "molinos-ar066119"
+    },
+    "code": {
+      "id": "AR066119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.363",
+      "lon": "-66.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Orán",
+      "en": "Oran",
+      "slug": "oran-ar066126"
+    },
+    "code": {
+      "id": "AR066126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.757",
+      "lon": "-63.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066133",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rivadavia",
+      "en": "Rivadavia",
+      "slug": "rivadavia-ar066133"
+    },
+    "code": {
+      "id": "AR066133",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.989",
+      "lon": "-62.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066140",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rosario de la Frontera",
+      "en": "Rosario de la Frontera",
+      "slug": "rosario-de-la-frontera-ar066140"
+    },
+    "code": {
+      "id": "AR066140",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.872",
+      "lon": "-64.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066147",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rosario de Lerma",
+      "en": "Rosario de Lerma",
+      "slug": "rosario-de-lerma-ar066147"
+    },
+    "code": {
+      "id": "AR066147",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.414",
+      "lon": "-65.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066154",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Carlos",
+      "en": "San Carlos",
+      "slug": "san-carlos-ar066154"
+    },
+    "code": {
+      "id": "AR066154",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.778",
+      "lon": "-66.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR066161",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Santa Victoria",
+      "en": "Santa Victoria",
+      "slug": "santa-victoria-ar066161"
+    },
+    "code": {
+      "id": "AR066161",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR066",
+      "level": 1,
+      "name": {
+        "local": "Salta",
+        "en": "Salta",
+        "slug": "salta-ar066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR066",
+        "level": 1,
+        "name": {
+          "local": "Salta",
+          "en": "Salta",
+          "slug": "salta-ar066"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.333",
+      "lon": "-65.019"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

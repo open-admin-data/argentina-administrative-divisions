@@ -1,0 +1,26 @@
+# Copo
+
+[Home](../../../) &gt; [Santiago del Estero](../) > **Copo**
+
+Copo is a department in Argentina, under Santiago del Estero.
+
+## Overview
+
+| Item | Details |
+|------|---------|
+| Localitys | 0 |
+| Code | AR086056 |
+| Coordinates | -25.951, -62.743 |
+| Parent | Santiago del Estero |
+
+*No locality data available.*
+
+## Data Files
+
+- [department.json](department.json) — Department metadata
+- [locality.json](locality.json) — All localitys (JSON)
+- [locality.csv](locality.csv) — CSV format
+
+---
+
+<- Back to [Santiago del Estero](../)

@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "AR018007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Bella Vista",
+      "en": "Bella Vista",
+      "slug": "bella-vista-ar018007"
+    },
+    "code": {
+      "id": "AR018007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.453",
+      "lon": "-58.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Berón de Astrada",
+      "en": "Beron de Astrada",
+      "slug": "beron-de-astrada-ar018014"
+    },
+    "code": {
+      "id": "AR018014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.474",
+      "lon": "-57.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar018021"
+    },
+    "code": {
+      "id": "AR018021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Concepción",
+      "en": "Concepcion",
+      "slug": "concepcion-ar018028"
+    },
+    "code": {
+      "id": "AR018028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.907",
+      "lon": "-55.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Curuzú Cuatiá",
+      "en": "Curuzu Cuatia",
+      "slug": "curuzu-cuatia-ar018035"
+    },
+    "code": {
+      "id": "AR018035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.651",
+      "lon": "-58.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Empedrado",
+      "en": "Empedrado",
+      "slug": "empedrado-ar018042"
+    },
+    "code": {
+      "id": "AR018042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.815",
+      "lon": "-58.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Esquina",
+      "en": "Esquina",
+      "slug": "esquina-ar018049"
+    },
+    "code": {
+      "id": "AR018049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.029",
+      "lon": "-59.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Alvear",
+      "en": "General Alvear",
+      "slug": "general-alvear-ar018056"
+    },
+    "code": {
+      "id": "AR018056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.023",
+      "lon": "-60.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Paz",
+      "en": "General Paz",
+      "slug": "general-paz-ar018063"
+    },
+    "code": {
+      "id": "AR018063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.689",
+      "lon": "-57.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Goya",
+      "en": "Goya",
+      "slug": "goya-ar018070"
+    },
+    "code": {
+      "id": "AR018070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.452",
+      "lon": "-59.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Itatí",
+      "en": "Itati",
+      "slug": "itati-ar018077"
+    },
+    "code": {
+      "id": "AR018077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.332",
+      "lon": "-58.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ituzaingó",
+      "en": "Ituzaingo",
+      "slug": "ituzaingo-ar018084"
+    },
+    "code": {
+      "id": "AR018084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.635",
+      "lon": "-58.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lavalle",
+      "en": "Lavalle",
+      "slug": "lavalle-ar018091"
+    },
+    "code": {
+      "id": "AR018091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.921",
+      "lon": "-58.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Mburucuyá",
+      "en": "Mburucuya",
+      "slug": "mburucuya-ar018098"
+    },
+    "code": {
+      "id": "AR018098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.992",
+      "lon": "-58.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Mercedes",
+      "en": "Mercedes",
+      "slug": "mercedes-ar018105"
+    },
+    "code": {
+      "id": "AR018105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.695",
+      "lon": "-59.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Monte Caseros",
+      "en": "Monte Caseros",
+      "slug": "monte-caseros-ar018112"
+    },
+    "code": {
+      "id": "AR018112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.239",
+      "lon": "-57.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Paso de los Libres",
+      "en": "Paso de los Libres",
+      "slug": "paso-de-los-libres-ar018119"
+    },
+    "code": {
+      "id": "AR018119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.536",
+      "lon": "-57.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Saladas",
+      "en": "Saladas",
+      "slug": "saladas-ar018126"
+    },
+    "code": {
+      "id": "AR018126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.187",
+      "lon": "-58.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018133",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Cosme",
+      "en": "San Cosme",
+      "slug": "san-cosme-ar018133"
+    },
+    "code": {
+      "id": "AR018133",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.349",
+      "lon": "-58.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018140",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Luis del Palmar",
+      "en": "San Luis del Palmar",
+      "slug": "san-luis-del-palmar-ar018140"
+    },
+    "code": {
+      "id": "AR018140",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.567",
+      "lon": "-58.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018147",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Martín",
+      "en": "San Martin",
+      "slug": "san-martin-ar018147"
+    },
+    "code": {
+      "id": "AR018147",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.194",
+      "lon": "-63.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018154",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-ar018154"
+    },
+    "code": {
+      "id": "AR018154",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.833",
+      "lon": "-57.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018161",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Roque",
+      "en": "San Roque",
+      "slug": "san-roque-ar018161"
+    },
+    "code": {
+      "id": "AR018161",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.718",
+      "lon": "-58.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018168",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Santo Tomé",
+      "en": "Santo Tome",
+      "slug": "santo-tome-ar018168"
+    },
+    "code": {
+      "id": "AR018168",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.197",
+      "lon": "-56.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR018175",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Sauce",
+      "en": "Sauce",
+      "slug": "sauce-ar018175"
+    },
+    "code": {
+      "id": "AR018175",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR018",
+        "level": 1,
+        "name": {
+          "local": "Corrientes",
+          "en": "Corrientes",
+          "slug": "corrientes-ar018"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.007",
+      "lon": "-58.768"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

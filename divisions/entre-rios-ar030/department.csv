@@ -1,0 +1,18 @@
+id,name.local,name.en,name.slug,code.id,children_count.locality,geo.lat,geo.lon
+AR030008,Colón,Colon,colon-ar030008,AR030008,0,-32.017,-58.369
+AR030015,Concordia,Concordia,concordia-ar030015,AR030015,0,-31.261,-58.194
+AR030021,Diamante,Diamante,diamante-ar030021,AR030021,0,-32.172,-60.511
+AR030028,Federación,Federacion,federacion-ar030028,AR030028,0,-30.714,-58.164
+AR030035,Federal,Federal,federal-ar030035,AR030035,0,-30.924,-58.85
+AR030042,Feliciano,Feliciano,feliciano-ar030042,AR030042,0,-30.428,-58.708
+AR030049,Gualeguay,Gualeguay,gualeguay-ar030049,AR030049,0,-32.893,-59.55
+AR030056,Gualeguaychú,Gualeguaychu,gualeguaychu-ar030056,AR030056,0,-33.053,-58.806
+AR030063,Islas del Ibicuy,Islas del Ibicuy,islas-del-ibicuy-ar030063,AR030063,0,-33.637,-59.03
+AR030070,La Paz,La Paz,la-paz-ar030070,AR030070,0,-33.753,-67.24
+AR030077,Nogoya,Nogoya,nogoya-ar030077,AR030077,0,-32.193,-59.789
+AR030084,Paraná,Parana,parana-ar030084,AR030084,0,-31.67,-60.04
+AR030088,San Salvador,San Salvador,san-salvador-ar030088,AR030088,0,-31.604,-58.405
+AR030091,Tala,Tala,tala-ar030091,AR030091,0,-32.324,-59.299
+AR030098,Uruguay,Uruguay,uruguay-ar030098,AR030098,0,-32.39,-58.501
+AR030105,Victoria,Victoria,victoria-ar030105,AR030105,0,-32.755,-60.273
+AR030113,Villaguay,Villaguay,villaguay-ar030113,AR030113,0,-31.711,-59.046

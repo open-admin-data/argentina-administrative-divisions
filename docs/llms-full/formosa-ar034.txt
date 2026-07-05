@@ -1,0 +1,54 @@
+# Formosa — Argentina Administrative Divisions
+
+> 9 departments, 0 localitys
+> Code: AR034
+> Coordinates: -25.197, -59.667
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Bermejo
+
+Code: AR034007, Coordinates: -24.088, -61.332
+Localitys: 0
+
+### Formosa
+
+Code: AR034014, Coordinates: -25.905, -58.325
+Localitys: 0
+
+### Laishi
+
+Code: AR034021, Coordinates: -26.553, -58.426
+Localitys: 0
+
+### Matacos
+
+Code: AR034028, Coordinates: -23.857, -62.09
+Localitys: 0
+
+### Patiño (Patino)
+
+Code: AR034035, Coordinates: -25.197, -59.667
+Localitys: 0
+
+### Pilagás (Pilagas)
+
+Code: AR034042, Coordinates: -25.115, -58.654
+Localitys: 0
+
+### Pilcomayo
+
+Code: AR034049, Coordinates: -25.322, -58.055
+Localitys: 0
+
+### Pirane
+
+Code: AR034056, Coordinates: -25.78, -59.275
+Localitys: 0
+
+### Ramón Lista (Ramon Lista)
+
+Code: AR034063, Coordinates: -23.213, -62.107
+Localitys: 0
+

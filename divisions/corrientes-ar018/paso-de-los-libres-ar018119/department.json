@@ -1,0 +1,47 @@
+{
+  "id": "AR018119",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Paso de los Libres",
+    "en": "Paso de los Libres",
+    "slug": "paso-de-los-libres-ar018119"
+  },
+  "code": {
+    "id": "AR018119",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR018",
+    "level": 1,
+    "name": {
+      "local": "Corrientes",
+      "en": "Corrientes",
+      "slug": "corrientes-ar018"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.536",
+    "lon": "-57.221"
+  },
+  "metadata": {},
+  "source": {}
+}

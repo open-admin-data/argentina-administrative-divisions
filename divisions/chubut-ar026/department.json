@@ -1,0 +1,707 @@
+[
+  {
+    "id": "AR026007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Biedma",
+      "en": "Biedma",
+      "slug": "biedma-ar026007"
+    },
+    "code": {
+      "id": "AR026007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-42.425",
+      "lon": "-65.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cushamen",
+      "en": "Cushamen",
+      "slug": "cushamen-ar026014"
+    },
+    "code": {
+      "id": "AR026014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-42.429",
+      "lon": "-70.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Escalante",
+      "en": "Escalante",
+      "slug": "escalante-ar026021"
+    },
+    "code": {
+      "id": "AR026021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-45.228",
+      "lon": "-67.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Florentino Ameghino",
+      "en": "Florentino Ameghino",
+      "slug": "florentino-ameghino-ar026028"
+    },
+    "code": {
+      "id": "AR026028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-44.439",
+      "lon": "-66.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Futaleufú",
+      "en": "Futaleufu",
+      "slug": "futaleufu-ar026035"
+    },
+    "code": {
+      "id": "AR026035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-43.199",
+      "lon": "-71.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Gaiman",
+      "en": "Gaiman",
+      "slug": "gaiman-ar026042"
+    },
+    "code": {
+      "id": "AR026042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-43.323",
+      "lon": "-66.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Gastre",
+      "en": "Gastre",
+      "slug": "gastre-ar026049"
+    },
+    "code": {
+      "id": "AR026049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-42.716",
+      "lon": "-68.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Languiñeo",
+      "en": "Languineo",
+      "slug": "languineo-ar026056"
+    },
+    "code": {
+      "id": "AR026056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-40.865",
+      "lon": "-67.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Martires",
+      "en": "Martires",
+      "slug": "martires-ar026063"
+    },
+    "code": {
+      "id": "AR026063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-43.856",
+      "lon": "-67.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Paso de los Indios",
+      "en": "Paso de los Indios",
+      "slug": "paso-de-los-indios-ar026070"
+    },
+    "code": {
+      "id": "AR026070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-40.865",
+      "lon": "-67.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rawson",
+      "en": "Rawson",
+      "slug": "rawson-ar026077"
+    },
+    "code": {
+      "id": "AR026077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.678",
+      "lon": "-68.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Río Senguer",
+      "en": "Rio Senguer",
+      "slug": "rio-senguer-ar026084"
+    },
+    "code": {
+      "id": "AR026084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-45.333",
+      "lon": "-70.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Sarmiento",
+      "en": "Sarmiento",
+      "slug": "sarmiento-ar026091"
+    },
+    "code": {
+      "id": "AR026091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.037",
+      "lon": "-63.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tehuelches",
+      "en": "Tehuelches",
+      "slug": "tehuelches-ar026098"
+    },
+    "code": {
+      "id": "AR026098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-44.22",
+      "lon": "-70.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR026105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Telsen",
+      "en": "Telsen",
+      "slug": "telsen-ar026105"
+    },
+    "code": {
+      "id": "AR026105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR026",
+        "level": 1,
+        "name": {
+          "local": "Chubut",
+          "en": "Chubut",
+          "slug": "chubut-ar026"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-42.443",
+      "lon": "-67.176"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

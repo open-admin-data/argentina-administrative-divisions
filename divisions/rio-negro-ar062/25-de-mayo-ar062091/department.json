@@ -1,0 +1,47 @@
+{
+  "id": "AR062091",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "25 de Mayo",
+    "en": "25 de Mayo",
+    "slug": "25-de-mayo-ar062091"
+  },
+  "code": {
+    "id": "AR062091",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR062",
+    "level": 1,
+    "name": {
+      "local": "Río negro",
+      "en": "Rio negro",
+      "slug": "rio-negro-ar062"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR062",
+      "level": 1,
+      "name": {
+        "local": "Río negro",
+        "en": "Rio negro",
+        "slug": "rio-negro-ar062"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.014",
+    "lon": "-67.759"
+  },
+  "metadata": {},
+  "source": {}
+}

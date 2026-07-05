@@ -1,0 +1,47 @@
+{
+  "id": "AR046112",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Rosario Vera Peñaloza",
+    "en": "Rosario Vera Penaloza",
+    "slug": "rosario-vera-penaloza-ar046112"
+  },
+  "code": {
+    "id": "AR046112",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR046",
+    "level": 1,
+    "name": {
+      "local": "La Rioja",
+      "en": "La Rioja",
+      "slug": "la-rioja-ar046"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR046",
+      "level": 1,
+      "name": {
+        "local": "La Rioja",
+        "en": "La Rioja",
+        "slug": "la-rioja-ar046"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.086",
+    "lon": "-64.924"
+  },
+  "metadata": {},
+  "source": {}
+}

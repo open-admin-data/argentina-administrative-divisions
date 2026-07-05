@@ -1,0 +1,47 @@
+{
+  "id": "AR022039",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "2 de Abril",
+    "en": "2 de Abril",
+    "slug": "2-de-abril-ar022039"
+  },
+  "code": {
+    "id": "AR022039",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR022",
+    "level": 1,
+    "name": {
+      "local": "Chaco",
+      "en": "Chaco",
+      "slug": "chaco-ar022"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.638",
+    "lon": "-61.381"
+  },
+  "metadata": {},
+  "source": {}
+}

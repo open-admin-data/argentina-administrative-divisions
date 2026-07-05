@@ -1,0 +1,134 @@
+# Corrientes — Argentina Administrative Divisions
+
+> 25 departments, 0 localitys
+> Code: AR018
+> Coordinates: -29.911, -60.598
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Bella Vista
+
+Code: AR018007, Coordinates: -28.453, -58.887
+Localitys: 0
+
+### Berón de Astrada (Beron de Astrada)
+
+Code: AR018014, Coordinates: -27.474, -57.581
+Localitys: 0
+
+### Capital
+
+Code: AR018021, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### Concepción (Concepcion)
+
+Code: AR018028, Coordinates: -27.907, -55.463
+Localitys: 0
+
+### Curuzú Cuatiá (Curuzu Cuatia)
+
+Code: AR018035, Coordinates: -29.651, -58.278
+Localitys: 0
+
+### Empedrado
+
+Code: AR018042, Coordinates: -27.815, -58.663
+Localitys: 0
+
+### Esquina
+
+Code: AR018049, Coordinates: -30.029, -59.237
+Localitys: 0
+
+### General Alvear
+
+Code: AR018056, Coordinates: -36.023, -60.223
+Localitys: 0
+
+### General Paz
+
+Code: AR018063, Coordinates: -27.689, -57.815
+Localitys: 0
+
+### Goya
+
+Code: AR018070, Coordinates: -29.452, -59.275
+Localitys: 0
+
+### Itatí (Itati)
+
+Code: AR018077, Coordinates: -27.332, -58.177
+Localitys: 0
+
+### Ituzaingó (Ituzaingo)
+
+Code: AR018084, Coordinates: -34.635, -58.688
+Localitys: 0
+
+### Lavalle
+
+Code: AR018091, Coordinates: -28.921, -58.903
+Localitys: 0
+
+### Mburucuyá (Mburucuya)
+
+Code: AR018098, Coordinates: -27.992, -58.205
+Localitys: 0
+
+### Mercedes
+
+Code: AR018105, Coordinates: -34.695, -59.403
+Localitys: 0
+
+### Monte Caseros
+
+Code: AR018112, Coordinates: -30.239, -57.818
+Localitys: 0
+
+### Paso de los Libres
+
+Code: AR018119, Coordinates: -29.536, -57.221
+Localitys: 0
+
+### Saladas
+
+Code: AR018126, Coordinates: -28.187, -58.618
+Localitys: 0
+
+### San Cosme
+
+Code: AR018133, Coordinates: -27.349, -58.544
+Localitys: 0
+
+### San Luis del Palmar
+
+Code: AR018140, Coordinates: -27.567, -58.313
+Localitys: 0
+
+### San Martín (San Martin)
+
+Code: AR018147, Coordinates: -28.194, -63.825
+Localitys: 0
+
+### San Miguel
+
+Code: AR018154, Coordinates: -27.833, -57.465
+Localitys: 0
+
+### San Roque
+
+Code: AR018161, Coordinates: -28.718, -58.7
+Localitys: 0
+
+### Santo Tomé (Santo Tome)
+
+Code: AR018168, Coordinates: -28.197, -56.157
+Localitys: 0
+
+### Sauce
+
+Code: AR018175, Coordinates: -30.007, -58.768
+Localitys: 0
+

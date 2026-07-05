@@ -1,0 +1,124 @@
+# Salta — Argentina Administrative Divisions
+
+> 23 departments, 0 localitys
+> Code: AR066
+> Coordinates: -27.22, -64.998
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Anta
+
+Code: AR066007, Coordinates: -24.765, -63.756
+Localitys: 0
+
+### Cachi
+
+Code: AR066014, Coordinates: -25.099, -66.074
+Localitys: 0
+
+### Cafayate
+
+Code: AR066021, Coordinates: -26.163, -65.855
+Localitys: 0
+
+### Capital
+
+Code: AR066028, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### Cerrillos
+
+Code: AR066035, Coordinates: -24.986, -65.408
+Localitys: 0
+
+### Chicoana
+
+Code: AR066042, Coordinates: -25.112, -65.63
+Localitys: 0
+
+### General Güemes (General Guemes)
+
+Code: AR066049, Coordinates: -25.018, -61.755
+Localitys: 0
+
+### General José de San Martín (General Jose de San Martin)
+
+Code: AR066056, Coordinates: -22.679, -63.67
+Localitys: 0
+
+### Guachipas
+
+Code: AR066063, Coordinates: -25.746, -65.461
+Localitys: 0
+
+### Iruya
+
+Code: AR066070, Coordinates: -22.799, -64.923
+Localitys: 0
+
+### La Caldera
+
+Code: AR066077, Coordinates: -24.578, -65.441
+Localitys: 0
+
+### La Candelaria
+
+Code: AR066084, Coordinates: -26.099, -65.187
+Localitys: 0
+
+### La Poma
+
+Code: AR066091, Coordinates: -23.766, -66.186
+Localitys: 0
+
+### La Viña (La Vina)
+
+Code: AR066098, Coordinates: -27.22, -64.998
+Localitys: 0
+
+### Los Andes
+
+Code: AR066105, Coordinates: -24.64, -67.34
+Localitys: 0
+
+### Metán (Metan)
+
+Code: AR066112, Coordinates: -25.369, -64.402
+Localitys: 0
+
+### Molinos
+
+Code: AR066119, Coordinates: -25.363, -66.367
+Localitys: 0
+
+### Orán (Oran)
+
+Code: AR066126, Coordinates: -23.757, -63.809
+Localitys: 0
+
+### Rivadavia
+
+Code: AR066133, Coordinates: -29.989, -62.317
+Localitys: 0
+
+### Rosario de la Frontera
+
+Code: AR066140, Coordinates: -25.872, -64.672
+Localitys: 0
+
+### Rosario de Lerma
+
+Code: AR066147, Coordinates: -24.414, -65.916
+Localitys: 0
+
+### San Carlos
+
+Code: AR066154, Coordinates: -25.778, -66.141
+Localitys: 0
+
+### Santa Victoria
+
+Code: AR066161, Coordinates: -22.333, -65.019
+Localitys: 0
+

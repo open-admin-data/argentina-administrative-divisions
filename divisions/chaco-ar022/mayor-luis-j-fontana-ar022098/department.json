@@ -1,0 +1,47 @@
+{
+  "id": "AR022098",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Mayor Luis J. Fontana",
+    "en": "Mayor Luis J. Fontana",
+    "slug": "mayor-luis-j-fontana-ar022098"
+  },
+  "code": {
+    "id": "AR022098",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR022",
+    "level": 1,
+    "name": {
+      "local": "Chaco",
+      "en": "Chaco",
+      "slug": "chaco-ar022"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.683",
+    "lon": "-60.733"
+  },
+  "metadata": {},
+  "source": {}
+}

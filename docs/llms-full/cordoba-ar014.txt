@@ -1,0 +1,139 @@
+# Cordoba — Argentina Administrative Divisions
+
+> 26 departments, 0 localitys
+> Code: AR014
+> Coordinates: -31.287, -63.762
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Calamuchita
+
+Code: AR014007, Coordinates: -32.194, -64.637
+Localitys: 0
+
+### Capital
+
+Code: AR014014, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### Colón (Colon)
+
+Code: AR014021, Coordinates: -32.017, -58.369
+Localitys: 0
+
+### Cruz del Eje
+
+Code: AR014028, Coordinates: -30.665, -65.122
+Localitys: 0
+
+### General Roca
+
+Code: AR014035, Coordinates: -38.666, -67.621
+Localitys: 0
+
+### General San Martín (General San Martin)
+
+Code: AR014042, Coordinates: -31.6, -66.022
+Localitys: 0
+
+### Ischilín (Ischilin)
+
+Code: AR014049, Coordinates: -30.365, -64.654
+Localitys: 0
+
+### Juárez Celman (Juarez Celman)
+
+Code: AR014056, Coordinates: -33.45, -63.562
+Localitys: 0
+
+### Marcos Juárez (Marcos Juarez)
+
+Code: AR014063, Coordinates: -33.037, -62.229
+Localitys: 0
+
+### Minas
+
+Code: AR014070, Coordinates: -36.888, -70.791
+Localitys: 0
+
+### Pocho
+
+Code: AR014077, Coordinates: -31.43, -65.434
+Localitys: 0
+
+### Presidente Roque Sáenz Peña (Presidente Roque Saenz Pena)
+
+Code: AR014084, Coordinates: -31.287, -63.762
+Localitys: 0
+
+### Punilla
+
+Code: AR014091, Coordinates: -31.272, -64.576
+Localitys: 0
+
+### Río Cuarto (Rio Cuarto)
+
+Code: AR014098, Coordinates: -33.4, -64.57
+Localitys: 0
+
+### Río Primero (Rio Primero)
+
+Code: AR014105, Coordinates: -31.003, -63.433
+Localitys: 0
+
+### Río Seco (Rio Seco)
+
+Code: AR014112, Coordinates: -30.005, -63.218
+Localitys: 0
+
+### Río Segundo (Rio Segundo)
+
+Code: AR014119, Coordinates: -31.717, -63.475
+Localitys: 0
+
+### San Alberto
+
+Code: AR014126, Coordinates: -31.683, -65.027
+Localitys: 0
+
+### San Javier
+
+Code: AR014133, Coordinates: -30.12, -59.857
+Localitys: 0
+
+### San Justo
+
+Code: AR014140, Coordinates: -30.233, -60.423
+Localitys: 0
+
+### Santa María (Santa Maria)
+
+Code: AR014147, Coordinates: -26.91, -66.256
+Localitys: 0
+
+### Sobremonte
+
+Code: AR014154, Coordinates: -29.763, -64.138
+Localitys: 0
+
+### Tercero Arriba
+
+Code: AR014161, Coordinates: -32.257, -63.737
+Localitys: 0
+
+### Totoral
+
+Code: AR014168, Coordinates: -30.724, -63.912
+Localitys: 0
+
+### Tulumba
+
+Code: AR014175, Coordinates: -30.251, -63.943
+Localitys: 0
+
+### Unión (Union)
+
+Code: AR014182, Coordinates: -32.889, -62.807
+Localitys: 0
+

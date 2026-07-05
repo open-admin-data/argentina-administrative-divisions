@@ -1,0 +1,47 @@
+{
+  "id": "AR086063",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Choya",
+    "en": "Choya",
+    "slug": "choya-ar086063"
+  },
+  "code": {
+    "id": "AR086063",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR086",
+    "level": 1,
+    "name": {
+      "local": "Santiago del Estero",
+      "en": "Santiago del Estero",
+      "slug": "santiago-del-estero-ar086"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR086",
+      "level": 1,
+      "name": {
+        "local": "Santiago del Estero",
+        "en": "Santiago del Estero",
+        "slug": "santiago-del-estero-ar086"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.549",
+    "lon": "-64.859"
+  },
+  "metadata": {},
+  "source": {}
+}

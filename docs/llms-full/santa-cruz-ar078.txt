@@ -1,0 +1,44 @@
+# Santa Cruz — Argentina Administrative Divisions
+
+> 7 departments, 0 localitys
+> Code: AR078
+> Coordinates: -45.481, -69.428
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Corpen Aike
+
+Code: AR078007, Coordinates: -50.04, -69.621
+Localitys: 0
+
+### Deseado
+
+Code: AR078014, Coordinates: -47.194, -68.432
+Localitys: 0
+
+### Güer Aike (Guer Aike)
+
+Code: AR078021, Coordinates: -45.481, -69.428
+Localitys: 0
+
+### Lago Argentino
+
+Code: AR078028, Coordinates: -49.794, -72.166
+Localitys: 0
+
+### Lago Buenos Aires
+
+Code: AR078035, Coordinates: -46.703, -70.422
+Localitys: 0
+
+### Magallanes
+
+Code: AR078042, Coordinates: -48.92, -68.467
+Localitys: 0
+
+### Río Chico (Rio Chico)
+
+Code: AR078049, Coordinates: -27.444, -65.752
+Localitys: 0
+

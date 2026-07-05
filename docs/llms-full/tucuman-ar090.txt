@@ -1,0 +1,94 @@
+# Tucuman — Argentina Administrative Divisions
+
+> 17 departments, 0 localitys
+> Code: AR090
+> Coordinates: -28.903, -65.169
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Burruyacú (Burruyacu)
+
+Code: AR090007, Coordinates: -26.526, -64.813
+Localitys: 0
+
+### Capital
+
+Code: AR090084, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### Chicligasta
+
+Code: AR090021, Coordinates: -27.256, -65.891
+Localitys: 0
+
+### Cruz Alta
+
+Code: AR090014, Coordinates: -26.915, -64.975
+Localitys: 0
+
+### Famallá (Famalla)
+
+Code: AR090028, Coordinates: -28.903, -65.169
+Localitys: 0
+
+### Graneros
+
+Code: AR090035, Coordinates: -27.736, -65.227
+Localitys: 0
+
+### Juan B. Alberdi
+
+Code: AR090042, Coordinates: -28.903, -65.169
+Localitys: 0
+
+### La Cocha
+
+Code: AR090049, Coordinates: -27.79, -65.598
+Localitys: 0
+
+### Leales
+
+Code: AR090056, Coordinates: -27.209, -65.081
+Localitys: 0
+
+### Lules
+
+Code: AR090063, Coordinates: -26.89, -65.355
+Localitys: 0
+
+### Monteros
+
+Code: AR090070, Coordinates: -27.109, -65.612
+Localitys: 0
+
+### Río Chico (Rio Chico)
+
+Code: AR090077, Coordinates: -27.444, -65.752
+Localitys: 0
+
+### Simoca
+
+Code: AR090091, Coordinates: -27.408, -65.316
+Localitys: 0
+
+### Tafí del Valle (Tafi del Valle)
+
+Code: AR090098, Coordinates: -26.479, -65.908
+Localitys: 0
+
+### Tafí Viejo (Tafi Viejo)
+
+Code: AR090105, Coordinates: -26.648, -65.556
+Localitys: 0
+
+### Trancas
+
+Code: AR090112, Coordinates: -26.332, -65.412
+Localitys: 0
+
+### Yerba Buena
+
+Code: AR090119, Coordinates: -26.783, -65.32
+Localitys: 0
+

@@ -1,0 +1,47 @@
+{
+  "id": "AR054049",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "General Manuel Belgrano",
+    "en": "General Manuel Belgrano",
+    "slug": "general-manuel-belgrano-ar054049"
+  },
+  "code": {
+    "id": "AR054049",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR054",
+    "level": 1,
+    "name": {
+      "local": "Misiones",
+      "en": "Misiones",
+      "slug": "misiones-ar054"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26",
+    "lon": "-54.01"
+  },
+  "metadata": {},
+  "source": {}
+}

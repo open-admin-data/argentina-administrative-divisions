@@ -1,0 +1,47 @@
+{
+  "id": "AR026098",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Tehuelches",
+    "en": "Tehuelches",
+    "slug": "tehuelches-ar026098"
+  },
+  "code": {
+    "id": "AR026098",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR026",
+    "level": 1,
+    "name": {
+      "local": "Chubut",
+      "en": "Chubut",
+      "slug": "chubut-ar026"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR026",
+      "level": 1,
+      "name": {
+        "local": "Chubut",
+        "en": "Chubut",
+        "slug": "chubut-ar026"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-44.22",
+    "lon": "-70.577"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,89 @@
+# Jujuy — Argentina Administrative Divisions
+
+> 16 departments, 0 localitys
+> Code: AR038
+> Coordinates: -25.187, -64.52
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Cochinoca
+
+Code: AR038007, Coordinates: -22.904, -65.944
+Localitys: 0
+
+### Dr. Manuel Belgrano
+
+Code: AR038021, Coordinates: -25.187, -64.52
+Localitys: 0
+
+### El Carmen
+
+Code: AR038014, Coordinates: -24.457, -65.04
+Localitys: 0
+
+### Humahuaca
+
+Code: AR038028, Coordinates: -23.092, -65.404
+Localitys: 0
+
+### Ledesma
+
+Code: AR038035, Coordinates: -23.83, -64.793
+Localitys: 0
+
+### Palpalá (Palpala)
+
+Code: AR038042, Coordinates: -24.195, -65.144
+Localitys: 0
+
+### Rinconada
+
+Code: AR038049, Coordinates: -22.631, -66.666
+Localitys: 0
+
+### San Antonio
+
+Code: AR038056, Coordinates: -40.722, -65.441
+Localitys: 0
+
+### San Pedro
+
+Code: AR038063, Coordinates: -33.784, -59.784
+Localitys: 0
+
+### Santa Bárbara (Santa Barbara)
+
+Code: AR038070, Coordinates: -23.997, -64.408
+Localitys: 0
+
+### Santa Catalina
+
+Code: AR038077, Coordinates: -22.087, -66.119
+Localitys: 0
+
+### Susques
+
+Code: AR038084, Coordinates: -23.503, -66.717
+Localitys: 0
+
+### Tilcara
+
+Code: AR038094, Coordinates: -23.55, -65.315
+Localitys: 0
+
+### Tumbaya
+
+Code: AR038098, Coordinates: -23.663, -65.721
+Localitys: 0
+
+### Valle Grande
+
+Code: AR038105, Coordinates: -23.486, -65.014
+Localitys: 0
+
+### Yaví (Yavi)
+
+Code: AR038112, Coordinates: -22.282, -65.558
+Localitys: 0
+

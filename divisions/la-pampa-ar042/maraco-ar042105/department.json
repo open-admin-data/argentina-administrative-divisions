@@ -1,0 +1,47 @@
+{
+  "id": "AR042105",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Maracó",
+    "en": "Maraco",
+    "slug": "maraco-ar042105"
+  },
+  "code": {
+    "id": "AR042105",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR042",
+    "level": 1,
+    "name": {
+      "local": "La Pampa",
+      "en": "La Pampa",
+      "slug": "la-pampa-ar042"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR042",
+      "level": 1,
+      "name": {
+        "local": "La Pampa",
+        "en": "La Pampa",
+        "slug": "la-pampa-ar042"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-35.685",
+    "lon": "-63.66"
+  },
+  "metadata": {},
+  "source": {}
+}

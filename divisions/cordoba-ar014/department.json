@@ -1,0 +1,1224 @@
+[
+  {
+    "id": "AR014007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Calamuchita",
+      "en": "Calamuchita",
+      "slug": "calamuchita-ar014007"
+    },
+    "code": {
+      "id": "AR014007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.194",
+      "lon": "-64.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar014014"
+    },
+    "code": {
+      "id": "AR014014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Colón",
+      "en": "Colon",
+      "slug": "colon-ar014021"
+    },
+    "code": {
+      "id": "AR014021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.017",
+      "lon": "-58.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Cruz del Eje",
+      "en": "Cruz del Eje",
+      "slug": "cruz-del-eje-ar014028"
+    },
+    "code": {
+      "id": "AR014028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.665",
+      "lon": "-65.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Roca",
+      "en": "General Roca",
+      "slug": "general-roca-ar014035"
+    },
+    "code": {
+      "id": "AR014035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.666",
+      "lon": "-67.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General San Martín",
+      "en": "General San Martin",
+      "slug": "general-san-martin-ar014042"
+    },
+    "code": {
+      "id": "AR014042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.6",
+      "lon": "-66.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ischilín",
+      "en": "Ischilin",
+      "slug": "ischilin-ar014049"
+    },
+    "code": {
+      "id": "AR014049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.365",
+      "lon": "-64.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Juárez Celman",
+      "en": "Juarez Celman",
+      "slug": "juarez-celman-ar014056"
+    },
+    "code": {
+      "id": "AR014056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.45",
+      "lon": "-63.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Marcos Juárez",
+      "en": "Marcos Juarez",
+      "slug": "marcos-juarez-ar014063"
+    },
+    "code": {
+      "id": "AR014063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.037",
+      "lon": "-62.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Minas",
+      "en": "Minas",
+      "slug": "minas-ar014070"
+    },
+    "code": {
+      "id": "AR014070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.888",
+      "lon": "-70.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Pocho",
+      "en": "Pocho",
+      "slug": "pocho-ar014077"
+    },
+    "code": {
+      "id": "AR014077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.43",
+      "lon": "-65.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Presidente Roque Sáenz Peña",
+      "en": "Presidente Roque Saenz Pena",
+      "slug": "presidente-roque-saenz-pena-ar014084"
+    },
+    "code": {
+      "id": "AR014084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.287",
+      "lon": "-63.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Punilla",
+      "en": "Punilla",
+      "slug": "punilla-ar014091"
+    },
+    "code": {
+      "id": "AR014091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.272",
+      "lon": "-64.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Río Cuarto",
+      "en": "Rio Cuarto",
+      "slug": "rio-cuarto-ar014098"
+    },
+    "code": {
+      "id": "AR014098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.4",
+      "lon": "-64.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Río Primero",
+      "en": "Rio Primero",
+      "slug": "rio-primero-ar014105"
+    },
+    "code": {
+      "id": "AR014105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.003",
+      "lon": "-63.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Río Seco",
+      "en": "Rio Seco",
+      "slug": "rio-seco-ar014112"
+    },
+    "code": {
+      "id": "AR014112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.005",
+      "lon": "-63.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Río Segundo",
+      "en": "Rio Segundo",
+      "slug": "rio-segundo-ar014119"
+    },
+    "code": {
+      "id": "AR014119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.717",
+      "lon": "-63.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Alberto",
+      "en": "San Alberto",
+      "slug": "san-alberto-ar014126"
+    },
+    "code": {
+      "id": "AR014126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.683",
+      "lon": "-65.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014133",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Javier",
+      "en": "San Javier",
+      "slug": "san-javier-ar014133"
+    },
+    "code": {
+      "id": "AR014133",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.12",
+      "lon": "-59.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014140",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Justo",
+      "en": "San Justo",
+      "slug": "san-justo-ar014140"
+    },
+    "code": {
+      "id": "AR014140",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.233",
+      "lon": "-60.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014147",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Santa María",
+      "en": "Santa Maria",
+      "slug": "santa-maria-ar014147"
+    },
+    "code": {
+      "id": "AR014147",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.91",
+      "lon": "-66.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014154",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Sobremonte",
+      "en": "Sobremonte",
+      "slug": "sobremonte-ar014154"
+    },
+    "code": {
+      "id": "AR014154",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.763",
+      "lon": "-64.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014161",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tercero Arriba",
+      "en": "Tercero Arriba",
+      "slug": "tercero-arriba-ar014161"
+    },
+    "code": {
+      "id": "AR014161",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.257",
+      "lon": "-63.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014168",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Totoral",
+      "en": "Totoral",
+      "slug": "totoral-ar014168"
+    },
+    "code": {
+      "id": "AR014168",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.724",
+      "lon": "-63.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014175",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tulumba",
+      "en": "Tulumba",
+      "slug": "tulumba-ar014175"
+    },
+    "code": {
+      "id": "AR014175",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.251",
+      "lon": "-63.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR014182",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Unión",
+      "en": "Union",
+      "slug": "union-ar014182"
+    },
+    "code": {
+      "id": "AR014182",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR014",
+        "level": 1,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ar014"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.889",
+      "lon": "-62.807"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

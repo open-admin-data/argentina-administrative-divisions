@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "AR022036",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "12 de Octubre",
+      "en": "12 de Octubre",
+      "slug": "12-de-octubre-ar022036"
+    },
+    "code": {
+      "id": "AR022036",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.295",
+      "lon": "-61.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "1ro. de Mayo",
+      "en": "1ro. de Mayo",
+      "slug": "1ro-de-mayo-ar022126"
+    },
+    "code": {
+      "id": "AR022126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.781",
+      "lon": "-61.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022039",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "2 de Abril",
+      "en": "2 de Abril",
+      "slug": "2-de-abril-ar022039"
+    },
+    "code": {
+      "id": "AR022039",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.638",
+      "lon": "-61.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022168",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "25 de Mayo",
+      "en": "25 de Mayo",
+      "slug": "25-de-mayo-ar022168"
+    },
+    "code": {
+      "id": "AR022168",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.014",
+      "lon": "-67.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "9 de Julio",
+      "en": "9 de Julio",
+      "slug": "9-de-julio-ar022105"
+    },
+    "code": {
+      "id": "AR022105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.835",
+      "lon": "-61.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Almirante Brown",
+      "en": "Almirante Brown",
+      "slug": "almirante-brown-ar022007"
+    },
+    "code": {
+      "id": "AR022007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.84",
+      "lon": "-58.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Bermejo",
+      "en": "Bermejo",
+      "slug": "bermejo-ar022014"
+    },
+    "code": {
+      "id": "AR022014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.088",
+      "lon": "-61.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chacabuco",
+      "en": "Chacabuco",
+      "slug": "chacabuco-ar022028"
+    },
+    "code": {
+      "id": "AR022028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.718",
+      "lon": "-65.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Comandante Fernández",
+      "en": "Comandante Fernandez",
+      "slug": "comandante-fernandez-ar022021"
+    },
+    "code": {
+      "id": "AR022021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.786",
+      "lon": "-60.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022043",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Fray Justo Santa María de Oro",
+      "en": "Fray Justo Santa Maria de Oro",
+      "slug": "fray-justo-santa-maria-de-oro-ar022043"
+    },
+    "code": {
+      "id": "AR022043",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.9",
+      "lon": "-61.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Belgrano",
+      "en": "General Belgrano",
+      "slug": "general-belgrano-ar022049"
+    },
+    "code": {
+      "id": "AR022049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.57",
+      "lon": "-65.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Donovan",
+      "en": "General Donovan",
+      "slug": "general-donovan-ar022056"
+    },
+    "code": {
+      "id": "AR022056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.166",
+      "lon": "-59.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Güemes",
+      "en": "General Guemes",
+      "slug": "general-guemes-ar022063"
+    },
+    "code": {
+      "id": "AR022063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.018",
+      "lon": "-61.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ar022070"
+    },
+    "code": {
+      "id": "AR022070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.161",
+      "lon": "-67.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Libertad",
+      "en": "Libertad",
+      "slug": "libertad-ar022077"
+    },
+    "code": {
+      "id": "AR022077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.338",
+      "lon": "-59.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Libertador General San Martín",
+      "en": "Libertador General San Martin",
+      "slug": "libertador-general-san-martin-ar022084"
+    },
+    "code": {
+      "id": "AR022084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.589",
+      "lon": "-65.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Maipú",
+      "en": "Maipu",
+      "slug": "maipu-ar022091"
+    },
+    "code": {
+      "id": "AR022091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.338",
+      "lon": "-60.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Mayor Luis J. Fontana",
+      "en": "Mayor Luis J. Fontana",
+      "slug": "mayor-luis-j-fontana-ar022098"
+    },
+    "code": {
+      "id": "AR022098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.683",
+      "lon": "-60.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "O'Higgins",
+      "en": "O'Higgins",
+      "slug": "o-higgins-ar022112"
+    },
+    "code": {
+      "id": "AR022112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.263",
+      "lon": "-60.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Presidencia de la Plaza",
+      "en": "Presidencia de la Plaza",
+      "slug": "presidencia-de-la-plaza-ar022119"
+    },
+    "code": {
+      "id": "AR022119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.084",
+      "lon": "-59.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022133",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Quitilipi",
+      "en": "Quitilipi",
+      "slug": "quitilipi-ar022133"
+    },
+    "code": {
+      "id": "AR022133",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.575",
+      "lon": "-60.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022140",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-ar022140"
+    },
+    "code": {
+      "id": "AR022140",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.145",
+      "lon": "-58.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022147",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Lorenzo",
+      "en": "San Lorenzo",
+      "slug": "san-lorenzo-ar022147"
+    },
+    "code": {
+      "id": "AR022147",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.357",
+      "lon": "-60.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022154",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Sargento Cabral",
+      "en": "Sargento Cabral",
+      "slug": "sargento-cabral-ar022154"
+    },
+    "code": {
+      "id": "AR022154",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.894",
+      "lon": "-59.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR022161",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tapenagá",
+      "en": "Tapenaga",
+      "slug": "tapenaga-ar022161"
+    },
+    "code": {
+      "id": "AR022161",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR022",
+        "level": 1,
+        "name": {
+          "local": "Chaco",
+          "en": "Chaco",
+          "slug": "chaco-ar022"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.662",
+      "lon": "-59.851"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

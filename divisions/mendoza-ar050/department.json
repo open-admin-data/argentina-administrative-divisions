@@ -1,0 +1,848 @@
+[
+  {
+    "id": "AR050007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Capital",
+      "en": "Capital",
+      "slug": "capital-ar050007"
+    },
+    "code": {
+      "id": "AR050007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "-65.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Alvear",
+      "en": "General Alvear",
+      "slug": "general-alvear-ar050014"
+    },
+    "code": {
+      "id": "AR050014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-36.023",
+      "lon": "-60.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Godoy Cruz",
+      "en": "Godoy Cruz",
+      "slug": "godoy-cruz-ar050021"
+    },
+    "code": {
+      "id": "AR050021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.928",
+      "lon": "-68.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Guaymallén",
+      "en": "Guaymallen",
+      "slug": "guaymallen-ar050028"
+    },
+    "code": {
+      "id": "AR050028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.894",
+      "lon": "-68.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Junín",
+      "en": "Junin",
+      "slug": "junin-ar050035"
+    },
+    "code": {
+      "id": "AR050035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.124",
+      "lon": "-68.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Paz",
+      "en": "La Paz",
+      "slug": "la-paz-ar050042"
+    },
+    "code": {
+      "id": "AR050042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.753",
+      "lon": "-67.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Las Heras",
+      "en": "Las Heras",
+      "slug": "las-heras-ar050049"
+    },
+    "code": {
+      "id": "AR050049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.394",
+      "lon": "-69.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Lavalle",
+      "en": "Lavalle",
+      "slug": "lavalle-ar050056"
+    },
+    "code": {
+      "id": "AR050056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.921",
+      "lon": "-58.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Luján de Cuyo",
+      "en": "Lujan de Cuyo",
+      "slug": "lujan-de-cuyo-ar050063"
+    },
+    "code": {
+      "id": "AR050063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.851",
+      "lon": "-69.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Maipú",
+      "en": "Maipu",
+      "slug": "maipu-ar050070"
+    },
+    "code": {
+      "id": "AR050070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.338",
+      "lon": "-60.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Malargüe",
+      "en": "Malargue",
+      "slug": "malargue-ar050077"
+    },
+    "code": {
+      "id": "AR050077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.266",
+      "lon": "-64.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Rivadavia",
+      "en": "Rivadavia",
+      "slug": "rivadavia-ar050084"
+    },
+    "code": {
+      "id": "AR050084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.989",
+      "lon": "-62.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Carlos",
+      "en": "San Carlos",
+      "slug": "san-carlos-ar050091"
+    },
+    "code": {
+      "id": "AR050091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.778",
+      "lon": "-66.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Martín",
+      "en": "San Martin",
+      "slug": "san-martin-ar050098"
+    },
+    "code": {
+      "id": "AR050098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.194",
+      "lon": "-63.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Rafael",
+      "en": "San Rafael",
+      "slug": "san-rafael-ar050105"
+    },
+    "code": {
+      "id": "AR050105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.849",
+      "lon": "-68.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050112",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-ar050112"
+    },
+    "code": {
+      "id": "AR050112",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.628",
+      "lon": "-68.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050119",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tunuyán",
+      "en": "Tunuyan",
+      "slug": "tunuyan-ar050119"
+    },
+    "code": {
+      "id": "AR050119",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.625",
+      "lon": "-69.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR050126",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tupungato",
+      "en": "Tupungato",
+      "slug": "tupungato-ar050126"
+    },
+    "code": {
+      "id": "AR050126",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR050",
+        "level": 1,
+        "name": {
+          "local": "Mendoza",
+          "en": "Mendoza",
+          "slug": "mendoza-ar050"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.264",
+      "lon": "-69.309"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

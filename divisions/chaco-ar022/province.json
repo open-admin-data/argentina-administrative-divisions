@@ -1,0 +1,34 @@
+{
+  "id": "AR022",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chaco",
+    "en": "Chaco",
+    "slug": "chaco-ar022"
+  },
+  "code": {
+    "id": "AR022",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 25,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.781",
+    "lon": "-61.402"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/chaco-ar022/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

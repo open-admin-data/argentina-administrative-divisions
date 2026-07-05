@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Argentina Administrative Divisions Dataset"
+version: "2026.07"
+date-released: "2026-07-05"
+url: "https://github.com/open-admin-data/argentina-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/argentina-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - argentina
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Argentina's administrative hierarchy:
+  24 provinces, 525 departments, 2,381 localitys.
+  Bilingual with coordinates and postal codes where available.

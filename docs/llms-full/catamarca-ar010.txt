@@ -1,0 +1,89 @@
+# Catamarca — Argentina Administrative Divisions
+
+> 16 departments, 0 localitys
+> Code: AR010
+> Coordinates: -29.157, -65.275
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Ambato
+
+Code: AR010007, Coordinates: -27.987, -65.926
+Localitys: 0
+
+### Ancasti
+
+Code: AR010014, Coordinates: -28.877, -65.501
+Localitys: 0
+
+### Andalgalá (Andalgala)
+
+Code: AR010021, Coordinates: -27.556, -66.365
+Localitys: 0
+
+### Antofagasta de la Sierra
+
+Code: AR010028, Coordinates: -25.953, -67.697
+Localitys: 0
+
+### Belén (Belen)
+
+Code: AR010035, Coordinates: -27.145, -66.931
+Localitys: 0
+
+### Capayán (Capayan)
+
+Code: AR010042, Coordinates: -28.939, -65.835
+Localitys: 0
+
+### Capital
+
+Code: AR010049, Coordinates: -26.83, -65.217
+Localitys: 0
+
+### El Alto
+
+Code: AR010056, Coordinates: -28.421, -65.364
+Localitys: 0
+
+### Fray Mamerto Esquiú (Fray Mamerto Esquiu)
+
+Code: AR010063, Coordinates: -28.338, -65.732
+Localitys: 0
+
+### La Paz
+
+Code: AR010070, Coordinates: -33.753, -67.24
+Localitys: 0
+
+### Paclin
+
+Code: AR010077, Coordinates: -28.097, -65.663
+Localitys: 0
+
+### Poman
+
+Code: AR010084, Coordinates: -28.15, -66.332
+Localitys: 0
+
+### Santa María (Santa Maria)
+
+Code: AR010091, Coordinates: -26.91, -66.256
+Localitys: 0
+
+### Santa Rosa
+
+Code: AR010098, Coordinates: -33.628, -68.002
+Localitys: 0
+
+### Tinogasta
+
+Code: AR010105, Coordinates: -27.486, -67.913
+Localitys: 0
+
+### Valle Viejo
+
+Code: AR010112, Coordinates: -28.584, -65.709
+Localitys: 0
+

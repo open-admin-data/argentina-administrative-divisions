@@ -1,0 +1,47 @@
+{
+  "id": "AR054119",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "25 de Mayo",
+    "en": "25 de Mayo",
+    "slug": "25-de-mayo-ar054119"
+  },
+  "code": {
+    "id": "AR054119",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR054",
+    "level": 1,
+    "name": {
+      "local": "Misiones",
+      "en": "Misiones",
+      "slug": "misiones-ar054"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR054",
+      "level": 1,
+      "name": {
+        "local": "Misiones",
+        "en": "Misiones",
+        "slug": "misiones-ar054"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.014",
+    "lon": "-67.759"
+  },
+  "metadata": {},
+  "source": {}
+}

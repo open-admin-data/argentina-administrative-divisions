@@ -1,0 +1,47 @@
+{
+  "id": "AR074035",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "General Pedernera",
+    "en": "General Pedernera",
+    "slug": "general-pedernera-ar074035"
+  },
+  "code": {
+    "id": "AR074035",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR074",
+    "level": 1,
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-ar074"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.908",
+    "lon": "-65.575"
+  },
+  "metadata": {},
+  "source": {}
+}

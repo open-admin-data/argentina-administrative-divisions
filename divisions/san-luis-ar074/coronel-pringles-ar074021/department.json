@@ -1,0 +1,47 @@
+{
+  "id": "AR074021",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Coronel Pringles",
+    "en": "Coronel Pringles",
+    "slug": "coronel-pringles-ar074021"
+  },
+  "code": {
+    "id": "AR074021",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR074",
+    "level": 1,
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-ar074"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-38.083",
+    "lon": "-61.303"
+  },
+  "metadata": {},
+  "source": {}
+}

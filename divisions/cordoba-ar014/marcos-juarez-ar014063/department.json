@@ -1,0 +1,47 @@
+{
+  "id": "AR014063",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Marcos Juárez",
+    "en": "Marcos Juarez",
+    "slug": "marcos-juarez-ar014063"
+  },
+  "code": {
+    "id": "AR014063",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR014",
+    "level": 1,
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ar014"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR014",
+      "level": 1,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ar014"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.037",
+    "lon": "-62.229"
+  },
+  "metadata": {},
+  "source": {}
+}

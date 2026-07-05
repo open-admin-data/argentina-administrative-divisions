@@ -1,0 +1,47 @@
+{
+  "id": "AR022168",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "25 de Mayo",
+    "en": "25 de Mayo",
+    "slug": "25-de-mayo-ar022168"
+  },
+  "code": {
+    "id": "AR022168",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR022",
+    "level": 1,
+    "name": {
+      "local": "Chaco",
+      "en": "Chaco",
+      "slug": "chaco-ar022"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.014",
+    "lon": "-67.759"
+  },
+  "metadata": {},
+  "source": {}
+}

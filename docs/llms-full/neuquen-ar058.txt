@@ -1,0 +1,89 @@
+# Neuquen — Argentina Administrative Divisions
+
+> 16 departments, 0 localitys
+> Code: AR058
+> Coordinates: -38.379, -70.029
+> Last updated: 2026-07-05. License: CC-BY-4.0.
+
+## Departments
+
+### Aluminé (Alumine)
+
+Code: AR058007, Coordinates: -39.141, -71.055
+Localitys: 0
+
+### Anelo
+
+Code: AR058014, Coordinates: -38.379, -70.029
+Localitys: 0
+
+### Catan Lil
+
+Code: AR058021, Coordinates: -39.407, -70.441
+Localitys: 0
+
+### Chos Malal
+
+Code: AR058042, Coordinates: -36.898, -70.282
+Localitys: 0
+
+### Collón Curá (Collon Cura)
+
+Code: AR058028, Coordinates: -40.096, -70.345
+Localitys: 0
+
+### Confluencia
+
+Code: AR058035, Coordinates: -38.832, -68.804
+Localitys: 0
+
+### Huiliches
+
+Code: AR058049, Coordinates: -39.778, -71.259
+Localitys: 0
+
+### Lacar
+
+Code: AR058056, Coordinates: -40.339, -71.173
+Localitys: 0
+
+### Loncopué (Loncopue)
+
+Code: AR058063, Coordinates: -38.058, -70.185
+Localitys: 0
+
+### Los Lagos
+
+Code: AR058070, Coordinates: -40.777, -71.488
+Localitys: 0
+
+### Minas
+
+Code: AR058077, Coordinates: -36.888, -70.791
+Localitys: 0
+
+### Ñorquín (norquin)
+
+Code: AR058084, Coordinates: -38.379, -70.029
+Localitys: 0
+
+### Pehuenches
+
+Code: AR058091, Coordinates: -37.432, -69.389
+Localitys: 0
+
+### Picún Leufú (Picun Leufu)
+
+Code: AR058098, Coordinates: -39.473, -69.486
+Localitys: 0
+
+### Picunches
+
+Code: AR058105, Coordinates: -38.616, -70.448
+Localitys: 0
+
+### Zapala
+
+Code: AR058112, Coordinates: -38.92, -69.796
+Localitys: 0
+

@@ -1,0 +1,47 @@
+{
+  "id": "AR018140",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "San Luis del Palmar",
+    "en": "San Luis del Palmar",
+    "slug": "san-luis-del-palmar-ar018140"
+  },
+  "code": {
+    "id": "AR018140",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR018",
+    "level": 1,
+    "name": {
+      "local": "Corrientes",
+      "en": "Corrientes",
+      "slug": "corrientes-ar018"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR018",
+      "level": 1,
+      "name": {
+        "local": "Corrientes",
+        "en": "Corrientes",
+        "slug": "corrientes-ar018"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.567",
+    "lon": "-58.313"
+  },
+  "metadata": {},
+  "source": {}
+}

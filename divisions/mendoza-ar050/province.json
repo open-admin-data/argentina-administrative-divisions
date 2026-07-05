@@ -1,0 +1,34 @@
+{
+  "id": "AR050",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Mendoza",
+    "en": "Mendoza",
+    "slug": "mendoza-ar050"
+  },
+  "code": {
+    "id": "AR050",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "department": 18,
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.266",
+    "lon": "-64.954"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ar/provinces/mendoza-ar050/",
+    "api": "https://openadmindata.org/api/ar/"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AR022021",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Comandante Fernández",
+    "en": "Comandante Fernandez",
+    "slug": "comandante-fernandez-ar022021"
+  },
+  "code": {
+    "id": "AR022021",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR022",
+    "level": 1,
+    "name": {
+      "local": "Chaco",
+      "en": "Chaco",
+      "slug": "chaco-ar022"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.786",
+    "lon": "-60.458"
+  },
+  "metadata": {},
+  "source": {}
+}

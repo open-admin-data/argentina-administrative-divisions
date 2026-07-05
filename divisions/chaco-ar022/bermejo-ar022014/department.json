@@ -1,0 +1,47 @@
+{
+  "id": "AR022014",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Bermejo",
+    "en": "Bermejo",
+    "slug": "bermejo-ar022014"
+  },
+  "code": {
+    "id": "AR022014",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR022",
+    "level": 1,
+    "name": {
+      "local": "Chaco",
+      "en": "Chaco",
+      "slug": "chaco-ar022"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR022",
+      "level": 1,
+      "name": {
+        "local": "Chaco",
+        "en": "Chaco",
+        "slug": "chaco-ar022"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.088",
+    "lon": "-61.332"
+  },
+  "metadata": {},
+  "source": {}
+}

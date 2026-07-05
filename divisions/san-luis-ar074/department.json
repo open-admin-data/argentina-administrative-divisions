@@ -1,0 +1,425 @@
+[
+  {
+    "id": "AR074007",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-ar074007"
+    },
+    "code": {
+      "id": "AR074007",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR074",
+        "level": 1,
+        "name": {
+          "local": "San Luis",
+          "en": "San Luis",
+          "slug": "san-luis-ar074"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-37.039",
+      "lon": "-58.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR074014",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Belgrano",
+      "en": "Belgrano",
+      "slug": "belgrano-ar074014"
+    },
+    "code": {
+      "id": "AR074014",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR074",
+        "level": 1,
+        "name": {
+          "local": "San Luis",
+          "en": "San Luis",
+          "slug": "san-luis-ar074"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.102",
+      "lon": "-62.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR074028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Chacabuco",
+      "en": "Chacabuco",
+      "slug": "chacabuco-ar074028"
+    },
+    "code": {
+      "id": "AR074028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR074",
+        "level": 1,
+        "name": {
+          "local": "San Luis",
+          "en": "San Luis",
+          "slug": "san-luis-ar074"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.718",
+      "lon": "-65.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR074021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Coronel Pringles",
+      "en": "Coronel Pringles",
+      "slug": "coronel-pringles-ar074021"
+    },
+    "code": {
+      "id": "AR074021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR074",
+        "level": 1,
+        "name": {
+          "local": "San Luis",
+          "en": "San Luis",
+          "slug": "san-luis-ar074"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-38.083",
+      "lon": "-61.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR074035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "General Pedernera",
+      "en": "General Pedernera",
+      "slug": "general-pedernera-ar074035"
+    },
+    "code": {
+      "id": "AR074035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR074",
+        "level": 1,
+        "name": {
+          "local": "San Luis",
+          "en": "San Luis",
+          "slug": "san-luis-ar074"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.908",
+      "lon": "-65.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR074042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Gobernador Dupuy",
+      "en": "Gobernador Dupuy",
+      "slug": "gobernador-dupuy-ar074042"
+    },
+    "code": {
+      "id": "AR074042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR074",
+        "level": 1,
+        "name": {
+          "local": "San Luis",
+          "en": "San Luis",
+          "slug": "san-luis-ar074"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-35.355",
+      "lon": "-65.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR074049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Junín",
+      "en": "Junin",
+      "slug": "junin-ar074049"
+    },
+    "code": {
+      "id": "AR074049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR074",
+        "level": 1,
+        "name": {
+          "local": "San Luis",
+          "en": "San Luis",
+          "slug": "san-luis-ar074"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.124",
+      "lon": "-68.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR074056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Capital",
+      "en": "La Capital",
+      "slug": "la-capital-ar074056"
+    },
+    "code": {
+      "id": "AR074056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR074",
+        "level": 1,
+        "name": {
+          "local": "San Luis",
+          "en": "San Luis",
+          "slug": "san-luis-ar074"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.331",
+      "lon": "-60.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR074063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Libertador General San Martín",
+      "en": "Libertador General San Martin",
+      "slug": "libertador-general-san-martin-ar074063"
+    },
+    "code": {
+      "id": "AR074063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR074",
+        "level": 1,
+        "name": {
+          "local": "San Luis",
+          "en": "San Luis",
+          "slug": "san-luis-ar074"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.589",
+      "lon": "-65.703"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

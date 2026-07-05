@@ -1,0 +1,47 @@
+{
+  "id": "AR050112",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Santa Rosa",
+    "en": "Santa Rosa",
+    "slug": "santa-rosa-ar050112"
+  },
+  "code": {
+    "id": "AR050112",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR050",
+    "level": 1,
+    "name": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "slug": "mendoza-ar050"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR050",
+      "level": 1,
+      "name": {
+        "local": "Mendoza",
+        "en": "Mendoza",
+        "slug": "mendoza-ar050"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.628",
+    "lon": "-68.002"
+  },
+  "metadata": {},
+  "source": {}
+}

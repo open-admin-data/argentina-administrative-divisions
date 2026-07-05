@@ -1,0 +1,47 @@
+{
+  "id": "AR038014",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "El Carmen",
+    "en": "El Carmen",
+    "slug": "el-carmen-ar038014"
+  },
+  "code": {
+    "id": "AR038014",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR038",
+    "level": 1,
+    "name": {
+      "local": "Jujuy",
+      "en": "Jujuy",
+      "slug": "jujuy-ar038"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR038",
+      "level": 1,
+      "name": {
+        "local": "Jujuy",
+        "en": "Jujuy",
+        "slug": "jujuy-ar038"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.457",
+    "lon": "-65.04"
+  },
+  "metadata": {},
+  "source": {}
+}

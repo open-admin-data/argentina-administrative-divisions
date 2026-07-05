@@ -1,0 +1,47 @@
+{
+  "id": "AR030056",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Gualeguaychú",
+    "en": "Gualeguaychu",
+    "slug": "gualeguaychu-ar030056"
+  },
+  "code": {
+    "id": "AR030056",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR030",
+    "level": 1,
+    "name": {
+      "local": "Entre Ríos",
+      "en": "Entre Rios",
+      "slug": "entre-rios-ar030"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.053",
+    "lon": "-58.806"
+  },
+  "metadata": {},
+  "source": {}
+}

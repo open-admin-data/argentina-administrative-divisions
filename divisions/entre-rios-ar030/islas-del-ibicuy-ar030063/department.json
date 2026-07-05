@@ -1,0 +1,47 @@
+{
+  "id": "AR030063",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Islas del Ibicuy",
+    "en": "Islas del Ibicuy",
+    "slug": "islas-del-ibicuy-ar030063"
+  },
+  "code": {
+    "id": "AR030063",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR030",
+    "level": 1,
+    "name": {
+      "local": "Entre Ríos",
+      "en": "Entre Rios",
+      "slug": "entre-rios-ar030"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.637",
+    "lon": "-59.03"
+  },
+  "metadata": {},
+  "source": {}
+}

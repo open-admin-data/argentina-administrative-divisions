@@ -1,0 +1,801 @@
+[
+  {
+    "id": "AR030008",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Colón",
+      "en": "Colon",
+      "slug": "colon-ar030008"
+    },
+    "code": {
+      "id": "AR030008",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.017",
+      "lon": "-58.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030015",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Concordia",
+      "en": "Concordia",
+      "slug": "concordia-ar030015"
+    },
+    "code": {
+      "id": "AR030015",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.261",
+      "lon": "-58.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030021",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Diamante",
+      "en": "Diamante",
+      "slug": "diamante-ar030021"
+    },
+    "code": {
+      "id": "AR030021",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.172",
+      "lon": "-60.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030028",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Federación",
+      "en": "Federacion",
+      "slug": "federacion-ar030028"
+    },
+    "code": {
+      "id": "AR030028",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.714",
+      "lon": "-58.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030035",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Federal",
+      "en": "Federal",
+      "slug": "federal-ar030035"
+    },
+    "code": {
+      "id": "AR030035",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.924",
+      "lon": "-58.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030042",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Feliciano",
+      "en": "Feliciano",
+      "slug": "feliciano-ar030042"
+    },
+    "code": {
+      "id": "AR030042",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.428",
+      "lon": "-58.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030049",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Gualeguay",
+      "en": "Gualeguay",
+      "slug": "gualeguay-ar030049"
+    },
+    "code": {
+      "id": "AR030049",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.893",
+      "lon": "-59.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030056",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Gualeguaychú",
+      "en": "Gualeguaychu",
+      "slug": "gualeguaychu-ar030056"
+    },
+    "code": {
+      "id": "AR030056",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.053",
+      "lon": "-58.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030063",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Islas del Ibicuy",
+      "en": "Islas del Ibicuy",
+      "slug": "islas-del-ibicuy-ar030063"
+    },
+    "code": {
+      "id": "AR030063",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.637",
+      "lon": "-59.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030070",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "La Paz",
+      "en": "La Paz",
+      "slug": "la-paz-ar030070"
+    },
+    "code": {
+      "id": "AR030070",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.753",
+      "lon": "-67.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030077",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Nogoya",
+      "en": "Nogoya",
+      "slug": "nogoya-ar030077"
+    },
+    "code": {
+      "id": "AR030077",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.193",
+      "lon": "-59.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030084",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Paraná",
+      "en": "Parana",
+      "slug": "parana-ar030084"
+    },
+    "code": {
+      "id": "AR030084",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.67",
+      "lon": "-60.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030088",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "San Salvador",
+      "en": "San Salvador",
+      "slug": "san-salvador-ar030088"
+    },
+    "code": {
+      "id": "AR030088",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.604",
+      "lon": "-58.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030091",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Tala",
+      "en": "Tala",
+      "slug": "tala-ar030091"
+    },
+    "code": {
+      "id": "AR030091",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.324",
+      "lon": "-59.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030098",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Uruguay",
+      "en": "Uruguay",
+      "slug": "uruguay-ar030098"
+    },
+    "code": {
+      "id": "AR030098",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.39",
+      "lon": "-58.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030105",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Victoria",
+      "en": "Victoria",
+      "slug": "victoria-ar030105"
+    },
+    "code": {
+      "id": "AR030105",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.755",
+      "lon": "-60.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AR030113",
+    "level": 2,
+    "level_name": {
+      "local": "Departamento",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Villaguay",
+      "en": "Villaguay",
+      "slug": "villaguay-ar030113"
+    },
+    "code": {
+      "id": "AR030113",
+      "iso": null
+    },
+    "parent": {
+      "id": "AR030",
+      "level": 1,
+      "name": {
+        "local": "Entre Ríos",
+        "en": "Entre Rios",
+        "slug": "entre-rios-ar030"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AR030",
+        "level": 1,
+        "name": {
+          "local": "Entre Ríos",
+          "en": "Entre Rios",
+          "slug": "entre-rios-ar030"
+        }
+      }
+    ],
+    "children_count": {
+      "locality": 0
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.711",
+      "lon": "-59.046"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "AR074063",
+  "level": 2,
+  "level_name": {
+    "local": "Departamento",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Libertador General San Martín",
+    "en": "Libertador General San Martin",
+    "slug": "libertador-general-san-martin-ar074063"
+  },
+  "code": {
+    "id": "AR074063",
+    "iso": null
+  },
+  "parent": {
+    "id": "AR074",
+    "level": 1,
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-ar074"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AR074",
+      "level": 1,
+      "name": {
+        "local": "San Luis",
+        "en": "San Luis",
+        "slug": "san-luis-ar074"
+      }
+    }
+  ],
+  "children_count": {
+    "locality": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.589",
+    "lon": "-65.703"
+  },
+  "metadata": {},
+  "source": {}
+}
