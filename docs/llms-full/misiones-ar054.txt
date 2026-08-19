@@ -3,7 +3,7 @@
 > 17 departments, 0 localitys
 > Code: AR054
 > Coordinates: -29.112, -59.914
-> Last updated: 2026-07-05. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Departments
 

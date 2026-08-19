@@ -12,9 +12,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-07-05 |
+| Last Updated | 2026-08-19 |
 | Website | [openadmindata.org/ar](https://openadmindata.org/ar/) |
 | API | [openadmindata.org/api/ar](https://openadmindata.org/api/ar/) |
+| National Anthem | [🎵 Listen & Download Argentina National Anthem MP3](https://onlygames.me/national-anthems/ar/) |
 
 ## Browse by Province
 

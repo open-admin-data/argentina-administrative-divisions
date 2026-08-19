@@ -3,7 +3,7 @@
 > 19 departments, 0 localitys
 > Code: AR082
 > Coordinates: -31.36, -61.991
-> Last updated: 2026-07-05. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Departments
 
