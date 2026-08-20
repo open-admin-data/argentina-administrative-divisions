@@ -3,7 +3,7 @@
 > 16 departments, 0 localitys
 > Code: AR058
 > Coordinates: -38.379, -70.029
-> Last updated: 2026-08-19. License: CC-BY-4.0.
+> Last updated: 2026-08-20. License: CC-BY-4.0.
 
 ## Departments
 
