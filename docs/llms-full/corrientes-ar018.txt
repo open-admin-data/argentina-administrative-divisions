@@ -3,7 +3,7 @@
 > 25 departments, 0 localitys
 > Code: AR018
 > Coordinates: -29.911, -60.598
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Departments
 

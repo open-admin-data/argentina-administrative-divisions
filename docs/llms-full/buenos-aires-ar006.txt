@@ -3,7 +3,7 @@
 > 134 departments, 0 localitys
 > Code: AR006
 > Coordinates: -34.479, -60.536
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Departments
 

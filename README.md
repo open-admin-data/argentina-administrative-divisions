@@ -12,11 +12,12 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-09-02 |
+| Last Updated | 2026-09-08 |
 | Website | [openadmindata.org/ar](https://openadmindata.org/ar/) |
 | API | [openadmindata.org/api/ar](https://openadmindata.org/api/ar/) |
 | Flag | [PNG](https://onlygames.me/flags-png/ar/) · [CDN](https://www.freeflags.org/cdn/) · [CSS](https://www.freeflags.org/css/) · [Collections](https://www.freeflags.org/collections/) |
 | National Anthem | [🎵 Listen & Download Argentina National Anthem MP3](https://onlygames.me/national-anthems/ar/) |
+| Statistics | [GDP](https://nationdata.org/gdp/country/arg) · [Population](https://nationdata.org/population/country/arg) — via [NationData.org](https://nationdata.org) |
 
 ## Browse by Province
 
